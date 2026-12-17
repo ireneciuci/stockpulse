@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T18:09:45.474705+00:00",
+ "generated_at": "2026-12-17T22:21:14.473720+00:00",
  "method": "Scorer agent: plain math, no AI. Turns analysed articles into a 0-100 News Score.\n\nFor every relevant article in the lookback window:\n    weight = time_decay(age) * source_weight * materiality\n    signal = sum(weight * sentiment) / (sum(weight) + PRIOR_STRENGTH)\n    score  = 50 + 50 * tanh(2 * signal)\n50 = neutral news flow. PRIOR_STRENGTH pulls stocks with only a few articles toward 50,\nso one stray headline can't send a quiet stock to 95.",
  "stocks": [
   {
    "ticker": "LLY",
    "name": "Eli Lilly",
    "sector": "Healthcare",
-   "score": 86.1,
-   "prev_score": 87.4,
+   "score": 85.9,
+   "prev_score": 87.3,
    "n_articles": 46,
    "n_scanned": 367,
-   "buzz": 10.9,
-   "price": 1324.55,
-   "change_5d": -3.32,
+   "buzz": 10.5,
+   "price": 1325.0,
+   "change_5d": -3.28,
    "prices": [
     [
      "2026-09-24",
@@ -252,13 +252,13 @@
     ],
     [
      "2026-12-17",
-     1324.55
+     1325.0
     ]
    ],
    "events": {
     "product": {
      "count": 24,
-     "impact": 4.77
+     "impact": 4.58
     },
     "other": {
      "count": 11,
@@ -266,15 +266,15 @@
     },
     "analyst_rating": {
      "count": 4,
-     "impact": 0.65
+     "impact": 0.62
     },
     "deal_mna": {
      "count": 2,
-     "impact": 0.25
+     "impact": 0.24
     },
     "capital_return": {
      "count": 3,
-     "impact": 0.6
+     "impact": 0.58
     },
     "filing_routine": {
      "count": 1,
@@ -361,7 +361,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Major new geographic market opportunity in China for obesity drug; billion-dollar potential",
-     "impact": 0.32,
+     "impact": 0.31,
      "driver": false
     },
     {
@@ -387,7 +387,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Four new obesity drug launches planned by 2030; extends competitive moat significantly",
-     "impact": 0.36,
+     "impact": 0.34,
      "driver": false
     },
     {
@@ -400,7 +400,7 @@
      "materiality": 1,
      "event": "analyst_rating",
      "reason": "Analyst comparison favoring LLY over JNJ; opinion-based valuation assessment",
-     "impact": 0.09,
+     "impact": 0.08,
      "driver": false
     },
     {
@@ -413,7 +413,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "LLY-backed Epana raises $118m for autoimmune therapies; demonstrates pipeline expansion",
-     "impact": 0.15,
+     "impact": 0.14,
      "driver": false
     },
     {
@@ -426,7 +426,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "JPMorgan raises price target 23%; Retatrutide obesity drug beats competitor Zepbound",
-     "impact": 0.39,
+     "impact": 0.38,
      "driver": true
     },
     {
@@ -439,7 +439,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Major clinical breakthrough in weight-loss drug; significant market implications",
-     "impact": 0.41,
+     "impact": 0.4,
      "driver": true
     },
     {
@@ -452,7 +452,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Drug beats competitor; $30B buyback signals confidence in business",
-     "impact": 0.17,
+     "impact": 0.16,
      "driver": false
     },
     {
@@ -504,7 +504,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Phase III superiority vs competitor; $30B buyback and dividend hike announced",
-     "impact": 0.37,
+     "impact": 0.36,
      "driver": true
     },
     {
@@ -517,7 +517,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "FDA approval for companion diagnostic for LLY's Retevmo; supportive",
-     "impact": 0.12,
+     "impact": 0.11,
      "driver": false
     },
     {
@@ -530,7 +530,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Clinical data shows drug superiority in head-to-head obesity trial",
-     "impact": 0.35,
+     "impact": 0.34,
      "driver": false
     },
     {
@@ -556,7 +556,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Mounjaro top-selling brand in India; strong 163% YoY sales growth",
-     "impact": 0.15,
+     "impact": 0.14,
      "driver": false
     },
     {
@@ -569,7 +569,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Retatrutide beats Zepbound; CEO signals pipeline expansion capability",
-     "impact": 0.34,
+     "impact": 0.32,
      "driver": false
     },
     {
@@ -582,7 +582,7 @@
      "materiality": 4,
      "event": "capital_return",
      "reason": "$30B buyback, dividend raise 15%, retatrutide outperformance",
-     "impact": 0.34,
+     "impact": 0.32,
      "driver": false
     },
     {
@@ -595,7 +595,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Opinion piece asking if stock is buy; covers known announcements",
-     "impact": 0.04,
+     "impact": 0.03,
      "driver": false
     },
     {
@@ -608,7 +608,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Opinion analysis on valuation risks; speculative tone",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -634,7 +634,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide head-to-head trial win over Zepbound; material efficacy data",
-     "impact": 0.25,
+     "impact": 0.24,
      "driver": false
     },
     {
@@ -660,7 +660,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide superior weight loss versus Zepbound in Phase 3 trial",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": false
     },
     {
@@ -673,7 +673,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide 25.7% vs Zepbound 20.3% weight loss; significant efficacy gap",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": false
     },
     {
@@ -686,7 +686,7 @@
      "materiality": 3,
      "event": "capital_return",
      "reason": "$30B buyback, 15% dividend increase; material shareholder return",
-     "impact": 0.21,
+     "impact": 0.2,
      "driver": false
     },
     {
@@ -699,7 +699,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide 26% weight loss vs Zepbound 20%; raises competitive stakes",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": false
     },
     {
@@ -712,7 +712,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide outperforms Zepbound in head-to-head Phase 3 trial",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": false
     },
     {
@@ -725,7 +725,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Retatrutide could be megablockbuster; outperformance with large market potential",
-     "impact": 0.36,
+     "impact": 0.34,
      "driver": false
     },
     {
@@ -738,7 +738,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Retatrutide only drug to beat Zepbound in head-to-head Phase III",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": false
     },
     {
@@ -751,7 +751,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst upgrade citing retatrutide triple-threat potential vs Zepbound",
-     "impact": 0.14,
+     "impact": 0.13,
      "driver": false
     },
     {
@@ -764,7 +764,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "First-mover advantage in China GLP-1 market is competitive positive",
-     "impact": 0.2,
+     "impact": 0.19,
      "driver": false
     },
     {
@@ -890,13 +890,13 @@
    "ticker": "AMZN",
    "name": "Amazon",
    "sector": "Consumer",
-   "score": 71.9,
+   "score": 71.6,
    "prev_score": 76.5,
-   "n_articles": 56,
+   "n_articles": 55,
    "n_scanned": 605,
-   "buzz": 8.3,
-   "price": 259.87,
-   "change_5d": 3.99,
+   "buzz": 8.0,
+   "price": 259.43,
+   "change_5d": 3.82,
    "prices": [
     [
      "2026-09-24",
@@ -1136,29 +1136,29 @@
     ],
     [
      "2026-12-17",
-     259.87
+     259.43
     ]
    ],
    "events": {
     "product": {
-     "count": 16,
-     "impact": 1.16
+     "count": 15,
+     "impact": 1.09
     },
     "deal_mna": {
      "count": 3,
-     "impact": 0.17
+     "impact": 0.16
     },
     "other": {
      "count": 14,
-     "impact": 0.06
+     "impact": 0.05
     },
     "analyst_rating": {
      "count": 13,
-     "impact": 1.07
+     "impact": 1.03
     },
     "macro_sector": {
      "count": 5,
-     "impact": 0.12
+     "impact": 0.11
     },
     "guidance": {
      "count": 1,
@@ -1214,7 +1214,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Grocery expansion threatens Walmart, Costco; competitive positioning",
-     "impact": 0.14,
+     "impact": 0.13,
      "driver": false
     },
     {
@@ -1344,7 +1344,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "Deutsche Bank Buy rating and $325 target cite AWS AI competitive advantage",
-     "impact": 0.27,
+     "impact": 0.26,
      "driver": true
     },
     {
@@ -1370,7 +1370,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "Blue Origin $10B funding; Amazon backs venture but not core business impact",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -1409,7 +1409,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "TD Cowen raised target to $360; forecasts low 40% AWS revenue growth for 2027",
-     "impact": 0.27,
+     "impact": 0.26,
      "driver": true
     },
     {
@@ -1474,7 +1474,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Major UK data center infrastructure investment; validates AI/cloud expansion strategy",
-     "impact": 0.22,
+     "impact": 0.21,
      "driver": false
     },
     {
@@ -1565,7 +1565,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "TD Cowen top pick 2027; validates AI capex spending thesis for investors",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": true
     },
     {
@@ -1591,7 +1591,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Opinion on 2027 AWS and AI opportunity outlook; supportive but speculative",
-     "impact": 0.12,
+     "impact": 0.11,
      "driver": false
     },
     {
@@ -1617,7 +1617,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Validates Amazon's bot-blocking strategy; supports competitive moat position",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": false
     },
     {
@@ -1851,7 +1851,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Ergo AI model and Trainium3 chip; Bezos emphasizes chip business competitive positioning.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -1892,19 +1892,6 @@
      "reason": "NYC expansion pause due to delivery legislation uncertainty; near-term capex reduction.",
      "impact": -0.03,
      "driver": false
-    },
-    {
-     "title": "This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?",
-     "url": "https://www.fool.com/investing/2026/12/03/this-jeff-bezos-quote-shows-why-agentic-ai-shopping-is-taking-off-which-stocks-will-win/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-03T19:50:02+00:00",
-     "sentiment": 0.6,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Amazon AI shopping technology gaining traction; speculative on winners",
-     "impact": 0.02,
-     "driver": false
     }
    ]
   },
@@ -1912,13 +1899,13 @@
    "ticker": "V",
    "name": "Visa",
    "sector": "Financials",
-   "score": 71.8,
-   "prev_score": 75.0,
-   "n_articles": 31,
+   "score": 71.5,
+   "prev_score": 74.8,
+   "n_articles": 30,
    "n_scanned": 334,
-   "buzz": 4.6,
-   "price": 422.63,
-   "change_5d": -1.83,
+   "buzz": 4.4,
+   "price": 423.64,
+   "change_5d": -1.6,
    "prices": [
     [
      "2026-09-24",
@@ -2158,29 +2145,29 @@
     ],
     [
      "2026-12-17",
-     422.63
+     423.64
     ]
    ],
    "events": {
     "other": {
      "count": 8,
-     "impact": 0.56
+     "impact": 0.54
     },
     "product": {
      "count": 7,
-     "impact": 0.58
+     "impact": 0.56
     },
     "legal_regulatory": {
      "count": 2,
-     "impact": -0.15
+     "impact": -0.14
     },
     "analyst_rating": {
      "count": 7,
-     "impact": 0.32
+     "impact": 0.3
     },
     "capital_return": {
-     "count": 3,
-     "impact": 0.1
+     "count": 2,
+     "impact": 0.09
     },
     "macro_sector": {
      "count": 2,
@@ -2192,7 +2179,7 @@
     },
     "deal_mna": {
      "count": 1,
-     "impact": 0.14
+     "impact": 0.13
     }
    },
    "articles": [
@@ -2258,7 +2245,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "CEO confirms 10% U.S. payment volume growth; resilient consumer spending signals strength",
-     "impact": 0.28,
+     "impact": 0.26,
      "driver": true
     },
     {
@@ -2284,7 +2271,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst comparison favors payment networks; Visa noted as resilient fintech pick",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -2310,7 +2297,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Visa research report on AI builder markets; demonstrates market intelligence capability",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -2362,7 +2349,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Visa research identifies 1.2M AI entrepreneurs; positions Visa in emerging opportunity",
-     "impact": 0.12,
+     "impact": 0.11,
      "driver": false
     },
     {
@@ -2375,7 +2362,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Positive spending data supports V's transaction volume growth narrative",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -2505,7 +2492,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Completed $2.4B BioCatch acquisition strengthens fraud/risk services portfolio.",
-     "impact": 0.14,
+     "impact": 0.13,
      "driver": true
     },
     {
@@ -2585,19 +2572,6 @@
      "reason": "KBW raised price target 16% with positive momentum commentary.",
      "impact": 0.06,
      "driver": false
-    },
-    {
-     "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
-     "url": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-03T21:40:02+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "capital_return",
-     "reason": "Historical dividend yield commentary for early IPO investors; lacks forward materiality",
-     "impact": 0.01,
-     "driver": false
     }
    ]
   },
@@ -2605,13 +2579,13 @@
    "ticker": "KO",
    "name": "Coca-Cola",
    "sector": "Consumer",
-   "score": 69.2,
-   "prev_score": 69.7,
-   "n_articles": 34,
+   "score": 69.5,
+   "prev_score": 69.8,
+   "n_articles": 31,
    "n_scanned": 319,
-   "buzz": 3.8,
-   "price": 92.87,
-   "change_5d": -2.43,
+   "buzz": 3.5,
+   "price": 92.79,
+   "change_5d": -2.51,
    "prices": [
     [
      "2026-09-24",
@@ -2851,7 +2825,7 @@
     ],
     [
      "2026-12-17",
-     92.87
+     92.79
     ]
    ],
    "events": {
@@ -2860,20 +2834,20 @@
      "impact": 0.0
     },
     "other": {
-     "count": 14,
-     "impact": 0.34
+     "count": 12,
+     "impact": 0.35
     },
     "governance_scandal": {
      "count": 1,
-     "impact": 0.13
+     "impact": 0.12
     },
     "analyst_rating": {
-     "count": 12,
-     "impact": 0.36
+     "count": 11,
+     "impact": 0.34
     },
     "product": {
      "count": 3,
-     "impact": 0.48
+     "impact": 0.46
     },
     "filing_routine": {
      "count": 1,
@@ -2925,7 +2899,7 @@
      "materiality": 2,
      "event": "governance_scandal",
      "reason": "Howard Buffett rejoins board; signals Berkshire confidence but not transformative",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -2938,7 +2912,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Stock performance commentary relative to tech; valuation concerns mentioned",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -3133,7 +3107,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Positive performance review; analyst examines fundamentals and valuation opportunity",
-     "impact": 0.1,
+     "impact": 0.09,
      "driver": false
     },
     {
@@ -3146,7 +3120,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "KO's premiumization strategy for margin expansion; material operational strategy update",
-     "impact": 0.29,
+     "impact": 0.28,
      "driver": true
     },
     {
@@ -3159,7 +3133,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "KO among Buffett's holdings for successor to hold; honors legacy, not material news",
-     "impact": 0.05,
+     "impact": 0.04,
      "driver": false
     },
     {
@@ -3185,7 +3159,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "KO gaining restaurant placement share from Pepsi; competitive market win",
-     "impact": 0.17,
+     "impact": 0.16,
      "driver": true
     },
     {
@@ -3224,7 +3198,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "KO downgraded by Wall Street analyst; could impact stock price",
-     "impact": -0.09,
+     "impact": -0.08,
      "driver": false
     },
     {
@@ -3291,45 +3265,6 @@
      "reason": "New beverage pouring deal with Regal Cinemas starting 2027; modest revenue contributor.",
      "impact": 0.05,
      "driver": false
-    },
-    {
-     "title": "CORRECTING and REPLACING GETF Launches Partnership for a Circular Tomorrow (PACT) in Pakistan to Strengthen PET Recovery and Recycling\u200b with support from The Coca-Cola Foundation.",
-     "url": "https://finance.yahoo.com/economy/policy/articles/getf-launches-partnership-circular-tomorrow-140000313.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:00:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "ESG/recycling initiative via Coca-Cola Foundation; reputational positive, immaterial financially.",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Jim Cramer: Coca-Cola Is \u201cthe Only Safety Stock That\u2019s Still Safe\u201d",
-     "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-coca-cola-is-the-only-safety-stock-thats-still-safe/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-03T20:02:31+00:00",
-     "sentiment": 0.2,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece: Cramer praises cash flows but won't buy; subjective commentary, not material.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Michael Burry Just Announced He Is Betting Against Blue-Chip Coca-Cola Stock. Here\u2019s Why.",
-     "url": "https://www.barchart.com/story/news/9126321/michael-burry-just-announced-he-is-betting-against-blue-chip-coca-cola-stock-heres-why?.tsrc=rss",
-     "source": "barchart.com",
-     "source_type": "news",
-     "date": "2026-12-03T18:18:31+00:00",
-     "sentiment": -0.5,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Notable investor short position disclosed; mildly negative signal but single position not material.",
-     "impact": -0.04,
-     "driver": false
     }
    ]
   },
@@ -3337,13 +3272,13 @@
    "ticker": "DIS",
    "name": "Disney",
    "sector": "Communication",
-   "score": 64.4,
-   "prev_score": 72.1,
-   "n_articles": 25,
+   "score": 65.0,
+   "prev_score": 71.8,
+   "n_articles": 20,
    "n_scanned": 216,
-   "buzz": 3.0,
-   "price": 126.21,
-   "change_5d": -4.68,
+   "buzz": 2.5,
+   "price": 126.37,
+   "change_5d": -4.56,
    "prices": [
     [
      "2026-09-24",
@@ -3583,29 +3518,29 @@
     ],
     [
      "2026-12-17",
-     126.21
+     126.37
     ]
    ],
    "events": {
     "other": {
-     "count": 8,
-     "impact": 0.14
+     "count": 6,
+     "impact": 0.13
     },
     "management": {
-     "count": 4,
-     "impact": 0.1
+     "count": 2,
+     "impact": 0.09
     },
     "product": {
      "count": 2,
-     "impact": 0.2
+     "impact": 0.19
     },
     "filing_routine": {
-     "count": 2,
+     "count": 1,
      "impact": 0.04
     },
     "analyst_rating": {
      "count": 3,
-     "impact": 0.18
+     "impact": 0.17
     },
     "macro_sector": {
      "count": 1,
@@ -3613,15 +3548,15 @@
     },
     "capital_return": {
      "count": 2,
-     "impact": 0.1
+     "impact": 0.09
     },
     "deal_mna": {
      "count": 1,
-     "impact": 0.07
+     "impact": 0.06
     },
     "governance_scandal": {
      "count": 1,
-     "impact": 0.02
+     "impact": 0.01
     },
     "earnings": {
      "count": 1,
@@ -3639,7 +3574,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Netflix downturn mentioned as positive for Disney and Spotify competitors.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -3782,7 +3717,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst upgrade to Buy based on earnings optimism; modest credibility signal",
-     "impact": 0.1,
+     "impact": 0.09,
      "driver": true
     },
     {
@@ -3808,7 +3743,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "Disney acquires Character.AI IP license for $20M; minor strategic tech deal",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": false
     },
     {
@@ -3860,7 +3795,7 @@
      "materiality": 2,
      "event": "governance_scandal",
      "reason": "Doug McMillon joins Disney board as Iger departs. Minor governance transition, moderately positive.",
-     "impact": 0.02,
+     "impact": 0.01,
      "driver": false
     },
     {
@@ -3888,738 +3823,6 @@
      "reason": "FY2026 EPS growth 18% to $7.02; stock up 23% year-over-year performance.",
      "impact": 0.05,
      "driver": false
-    },
-    {
-     "title": "Disney (DIS) Stock Looks Fully Priced On Its 48% Run",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/disney-dis-stock-looks-fully-221436337.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T22:14:36+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion piece on valuation; no new material facts disclosed",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "The Walt Disney Company Board Appoints Doug McMillon as New Director",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:15:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "management",
-     "reason": "Board appointment of experienced retail executive; minor governance event",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "8-K/A: Executive / board change",
-     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/dis-20261123.htm",
-     "source": "SEC EDGAR",
-     "source_type": "sec_filing",
-     "date": "2026-12-03T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "filing_routine",
-     "reason": "Amended 8-K for executive/board change; routine regulatory filing",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "8-K: Executive / board change; Other material event",
-     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/dis-20261203.htm",
-     "source": "SEC EDGAR",
-     "source_type": "sec_filing",
-     "date": "2026-12-03T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "management",
-     "reason": "8-K filing for board change and other material event; likely McMillon appointment",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Disney Stock Just Hit a Four-Year High. Is It Time to Buy?",
-     "url": "https://www.fool.com/investing/2026/12/03/disney-stock-just-hit-a-four-year-high-is-it-time-to-buy/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-03T18:59:09+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion/analysis on whether to buy; no new material information",
-     "impact": 0.0,
-     "driver": false
-    }
-   ]
-  },
-  {
-   "ticker": "WMT",
-   "name": "Walmart",
-   "sector": "Consumer",
-   "score": 61.5,
-   "prev_score": 67.4,
-   "n_articles": 29,
-   "n_scanned": 447,
-   "buzz": 4.3,
-   "price": 119.54,
-   "change_5d": -4.08,
-   "prices": [
-    [
-     "2026-09-24",
-     107.59
-    ],
-    [
-     "2026-09-25",
-     107.98
-    ],
-    [
-     "2026-09-28",
-     108.73
-    ],
-    [
-     "2026-09-29",
-     106.8
-    ],
-    [
-     "2026-09-30",
-     103.92
-    ],
-    [
-     "2026-10-01",
-     104.26
-    ],
-    [
-     "2026-10-02",
-     104.26
-    ],
-    [
-     "2026-10-05",
-     105.07
-    ],
-    [
-     "2026-10-06",
-     107.2
-    ],
-    [
-     "2026-10-07",
-     108.16
-    ],
-    [
-     "2026-10-08",
-     110.56
-    ],
-    [
-     "2026-10-09",
-     111.35
-    ],
-    [
-     "2026-10-12",
-     113.08
-    ],
-    [
-     "2026-10-13",
-     112.28
-    ],
-    [
-     "2026-10-14",
-     116.16
-    ],
-    [
-     "2026-10-15",
-     117.87
-    ],
-    [
-     "2026-10-16",
-     118.81
-    ],
-    [
-     "2026-10-19",
-     118.7
-    ],
-    [
-     "2026-10-20",
-     117.85
-    ],
-    [
-     "2026-10-21",
-     117.8
-    ],
-    [
-     "2026-10-22",
-     121.12
-    ],
-    [
-     "2026-10-23",
-     119.89
-    ],
-    [
-     "2026-10-26",
-     120.29
-    ],
-    [
-     "2026-10-27",
-     119.32
-    ],
-    [
-     "2026-10-28",
-     118.77
-    ],
-    [
-     "2026-10-29",
-     121.25
-    ],
-    [
-     "2026-10-30",
-     123.51
-    ],
-    [
-     "2026-11-02",
-     127.69
-    ],
-    [
-     "2026-11-03",
-     124.86
-    ],
-    [
-     "2026-11-04",
-     129.17
-    ],
-    [
-     "2026-11-05",
-     127.72
-    ],
-    [
-     "2026-11-06",
-     125.52
-    ],
-    [
-     "2026-11-09",
-     125.66
-    ],
-    [
-     "2026-11-10",
-     125.55
-    ],
-    [
-     "2026-11-11",
-     125.67
-    ],
-    [
-     "2026-11-12",
-     126.19
-    ],
-    [
-     "2026-11-13",
-     128.09
-    ],
-    [
-     "2026-11-16",
-     128.41
-    ],
-    [
-     "2026-11-17",
-     127.52
-    ],
-    [
-     "2026-11-18",
-     127.36
-    ],
-    [
-     "2026-11-19",
-     126.04
-    ],
-    [
-     "2026-11-20",
-     127.95
-    ],
-    [
-     "2026-11-23",
-     129.58
-    ],
-    [
-     "2026-11-24",
-     132.31
-    ],
-    [
-     "2026-11-25",
-     131.94
-    ],
-    [
-     "2026-11-27",
-     133.13
-    ],
-    [
-     "2026-11-30",
-     130.03
-    ],
-    [
-     "2026-12-01",
-     127.35
-    ],
-    [
-     "2026-12-02",
-     126.64
-    ],
-    [
-     "2026-12-03",
-     126.04
-    ],
-    [
-     "2026-12-04",
-     126.76
-    ],
-    [
-     "2026-12-07",
-     125.72
-    ],
-    [
-     "2026-12-08",
-     126.31
-    ],
-    [
-     "2026-12-09",
-     126.22
-    ],
-    [
-     "2026-12-10",
-     124.62
-    ],
-    [
-     "2026-12-11",
-     124.17
-    ],
-    [
-     "2026-12-14",
-     122.6
-    ],
-    [
-     "2026-12-15",
-     120.36
-    ],
-    [
-     "2026-12-16",
-     119.43
-    ],
-    [
-     "2026-12-17",
-     119.54
-    ]
-   ],
-   "events": {
-    "deal_mna": {
-     "count": 3,
-     "impact": 0.29
-    },
-    "macro_sector": {
-     "count": 3,
-     "impact": -0.09
-    },
-    "analyst_rating": {
-     "count": 4,
-     "impact": -0.01
-    },
-    "product": {
-     "count": 8,
-     "impact": 0.52
-    },
-    "other": {
-     "count": 5,
-     "impact": 0.16
-    },
-    "legal_regulatory": {
-     "count": 1,
-     "impact": -0.09
-    },
-    "management": {
-     "count": 4,
-     "impact": 0.05
-    },
-    "capital_return": {
-     "count": 1,
-     "impact": 0.03
-    }
-   },
-   "articles": [
-    {
-     "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
-     "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-10T03:19:58+00:00",
-     "sentiment": 0.6,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Strategic energy and payments partnerships; moderate positive but limited near-term financial impact.",
-     "impact": 0.21,
-     "driver": true
-    },
-    {
-     "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
-     "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-10T02:17:00+00:00",
-     "sentiment": -0.5,
-     "materiality": 2,
-     "event": "macro_sector",
-     "reason": "Amazon grocery expansion competitive threat to Walmart and Costco positioning.",
-     "impact": -0.17,
-     "driver": true
-    },
-    {
-     "title": "Lowe's Companies Unveils Walmart Partnership in Push to Grow Without a Housing Recovery",
-     "url": "https://www.marketbeat.com/instant-alerts/event-lowes-companies-unveils-walmart-partnership-in-push-to-grow-without-a-housing-recovery-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "source": "marketbeat.com",
-     "source_type": "news",
-     "date": "2026-12-10T01:13:07+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Lowe's-Walmart appliance partnership announced; minor strategic collaboration for growth.",
-     "impact": 0.1,
-     "driver": false
-    },
-    {
-     "title": "Should You Be Worried About Walmart Stock?",
-     "url": "https://www.trefis.com/stock/wmt/articles/632382/should-you-be-worried-about-walmart-stock/2026-12-09?.tsrc=rss",
-     "source": "trefis.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T11:56:07+00:00",
-     "sentiment": -0.4,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece questioning valuation; no material news or catalyst disclosed.",
-     "impact": -0.03,
-     "driver": false
-    },
-    {
-     "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T03:13:01+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Walmart Pay by Bank launch; positive fintech expansion but mainly about Fiserv partnership.",
-     "impact": 0.14,
-     "driver": true
-    },
-    {
-     "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T22:19:44+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion listicle comparing Home Depot vs Walmart stock",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
-     "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T19:24:15+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Walmart revenue growth outpacing Amazon; competitive positioning",
-     "impact": 0.04,
-     "driver": false
-    },
-    {
-     "title": "Fiserv speeds up Walmart payments",
-     "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/?.tsrc=rss",
-     "source": "paymentsdive.com",
-     "source_type": "news",
-     "date": "2026-12-08T15:53:00+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Fiserv pay-by-bank launch expands Walmart payment options, fintech",
-     "impact": 0.12,
-     "driver": false
-    },
-    {
-     "title": "Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
-     "url": "https://finance.yahoo.com/technology/articles/fiserv-launches-real-time-pay-133000946.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T13:30:00+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Real-time pay-by-bank option launch enhances Walmart fintech ecosystem",
-     "impact": 0.12,
-     "driver": false
-    },
-    {
-     "title": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
-     "url": "https://finance.yahoo.com/media-advertising/articles/italian-alps-walmart-aisles-loacker-131000575.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T13:10:00+00:00",
-     "sentiment": 0.1,
-     "materiality": 1,
-     "event": "product",
-     "reason": "New Loacker product launch in Walmart stores; trivial business impact",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T13:00:13+00:00",
-     "sentiment": 0.4,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Store productivity gains despite falling in-store sales; restaurant delivery expansion",
-     "impact": 0.1,
-     "driver": false
-    },
-    {
-     "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
-     "url": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T11:00:00+00:00",
-     "sentiment": -0.4,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "Security vulnerability: fake AI app used to steal merchandise from Walmart",
-     "impact": -0.09,
-     "driver": false
-    },
-    {
-     "title": "Squishies, Pok\u00e9mon Cards Top Christmas Lists. These Retailers Benefit.",
-     "url": "https://finance.yahoo.com/m/69e0a001-8d48-3153-8ef3-213b0a4174c1/squishies%2C-pok%C3%A9mon-cards-top.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T20:34:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "product",
-     "reason": "WMT noted as top retailer for trading cards; modest holiday season benefit",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/u-shoppers-spent-record-15-140500845.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T14:05:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "macro_sector",
-     "reason": "Cyber Monday record e-commerce sales benefits WMT; macro tailwind for online retail",
-     "impact": 0.06,
-     "driver": false
-    },
-    {
-     "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T13:46:00+00:00",
-     "sentiment": 0.6,
-     "materiality": 2,
-     "event": "product",
-     "reason": "WMT e-commerce momentum with delivery, marketplace, AI initiatives",
-     "impact": 0.11,
-     "driver": false
-    },
-    {
-     "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-inc-wmt-attracting-investor-130005575.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T13:00:05+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Generic listicle noting investor attention; lacks specific news",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T02:07:35+00:00",
-     "sentiment": 0.1,
-     "materiality": 2,
-     "event": "management",
-     "reason": "Flipkart leadership change and equity restructuring; impacts subsidiary valuation",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-07T01:07:17+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Valuation opinion piece; automation deal mentioned but limited specificity",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Walmart Says Instant Checkout Converted at \u201cRoughly a Third\u201d the Rate of Its Site. Amazon Was Right to Block Bots",
-     "url": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-06T23:05:21+00:00",
-     "sentiment": -0.2,
-     "materiality": 2,
-     "event": "product",
-     "reason": "ChatGPT checkout underperformance; reveals AI tool limitations for WMT",
-     "impact": -0.03,
-     "driver": false
-    },
-    {
-     "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving",
-     "url": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-04T22:23:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "management",
-     "reason": "McMillon joins Disney board; minor governance update for WMT shareholders.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Walmart Makes Surprising Stock Buyback Move",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-surprising-stock-buyback-201523858.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-04T20:15:23+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "capital_return",
-     "reason": "Stock buyback announcement; minor positive but vague on details/complications",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Prediction: Walmart Will Beat the S&P 500 for the Fourth Consecutive Year in 2027",
-     "url": "https://www.fool.com/investing/2026/12/04/prediction-walmart-will-beat-the-s-and-p-500-for-the-fourth-consecutive-year-in-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-04T19:30:02+00:00",
-     "sentiment": 0.5,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece predicting outperformance; lacks material new information",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Alibaba or Walmart? Two Retail Giants, Two Very Different Bets for 2027",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/04/alibaba-or-walmart-two-retail-giants-two-very-different-bets-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-04T18:30:02+00:00",
-     "sentiment": 0.2,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Listicle comparison of two retailers; opinion-based, lacks concrete news",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Walmart unveils amazingly affordable holiday meal deal",
-     "url": "https://www.thestreet.com/retail/walmart-unveils-amazingly-affordable-holiday-ham-meal-deal?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-04T16:07:00+00:00",
-     "sentiment": 0.4,
-     "materiality": 1,
-     "event": "product",
-     "reason": "Holiday meal deal promotion; minor positive for customer retention strategy",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-04T09:47:48+00:00",
-     "sentiment": -0.2,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Flipkart IPO delayed; employee buyback offer indicates strategic shift",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
-     "url": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-04T09:35:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "macro_sector",
-     "reason": "WMT cutting prices with tariff refunds; positive for competitiveness and margins",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
-     "url": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/?.tsrc=rss",
-     "source": "retail-insight-network.com",
-     "source_type": "news",
-     "date": "2026-12-04T09:24:37+00:00",
-     "sentiment": 0.1,
-     "materiality": 2,
-     "event": "management",
-     "reason": "Flipkart CEO appointment; operational update on key WMT subsidiary",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "opinion",
-     "date": "2026-12-04T06:51:00+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "other",
-     "reason": "WMT showed solid retail momentum; analyst blog comparing peer performance",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "The Walt Disney Company Board Appoints Doug McMillon as New Director",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-board-appoints-211500887.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:15:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "management",
-     "reason": "Former WMT CEO Doug McMillon joins Disney board; minor governance note",
-     "impact": 0.01,
-     "driver": false
     }
    ]
   },
@@ -4627,11 +3830,11 @@
    "ticker": "JPM",
    "name": "JPMorgan Chase",
    "sector": "Financials",
-   "score": 60.9,
-   "prev_score": 61.0,
-   "n_articles": 36,
+   "score": 61.9,
+   "prev_score": 60.9,
+   "n_articles": 34,
    "n_scanned": 415,
-   "buzz": 6.9,
+   "buzz": 6.5,
    "price": 300.9,
    "change_5d": -0.75,
    "prices": [
@@ -4879,22 +4082,22 @@
    "events": {
     "macro_sector": {
      "count": 7,
-     "impact": 0.41
+     "impact": 0.4
     },
     "guidance": {
      "count": 1,
      "impact": -0.14
     },
     "legal_regulatory": {
-     "count": 5,
-     "impact": -0.01
+     "count": 4,
+     "impact": 0.08
     },
     "product": {
      "count": 5,
-     "impact": 0.54
+     "impact": 0.52
     },
     "other": {
-     "count": 7,
+     "count": 6,
      "impact": 0.04
     },
     "capital_return": {
@@ -4998,7 +4201,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "JPM M&A head expects megadeals to continue in 2027; positive for fees",
-     "impact": 0.16,
+     "impact": 0.15,
      "driver": false
     },
     {
@@ -5050,7 +4253,7 @@
      "materiality": 2,
      "event": "capital_return",
      "reason": "Routine quarterly dividend declaration, positive for shareholders",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -5063,7 +4266,7 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "No data leak found; resolves security concern, CEO addresses cyber risks",
-     "impact": 0.19,
+     "impact": 0.18,
      "driver": true
     },
     {
@@ -5076,7 +4279,7 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "JPM denies dark web data leak; resolves negative allegations",
-     "impact": 0.15,
+     "impact": 0.14,
      "driver": false
     },
     {
@@ -5089,7 +4292,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "JPM exploring AI agent payment integrations; potential growth product",
-     "impact": 0.22,
+     "impact": 0.21,
      "driver": true
     },
     {
@@ -5141,7 +4344,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "JPM AI shopping integration to boost card revenue; growth initiative",
-     "impact": 0.18,
+     "impact": 0.17,
      "driver": false
     },
     {
@@ -5284,7 +4487,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "Basel III capital requirements could increase JPM's CET1 by 4%; material regulatory impact",
-     "impact": -0.19,
+     "impact": -0.18,
      "driver": true
     },
     {
@@ -5297,7 +4500,7 @@
      "materiality": 3,
      "event": "capital_return",
      "reason": "57% dividend increase signals confidence; buyback pullback strategic",
-     "impact": 0.05,
+     "impact": 0.04,
      "driver": false
     },
     {
@@ -5349,7 +4552,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Michael Burry short bet on JPM among others; notable activist but limited immediate impact",
-     "impact": -0.06,
+     "impact": -0.05,
      "driver": false
     },
     {
@@ -5364,31 +4567,659 @@
      "reason": "JPM analyst commentary on crypto market; minor market insight, not material",
      "impact": 0.03,
      "driver": false
+    }
+   ]
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "sector": "Consumer",
+   "score": 61.2,
+   "prev_score": 66.8,
+   "n_articles": 28,
+   "n_scanned": 447,
+   "buzz": 4.1,
+   "price": 120.12,
+   "change_5d": -3.61,
+   "prices": [
+    [
+     "2026-09-24",
+     107.59
+    ],
+    [
+     "2026-09-25",
+     107.98
+    ],
+    [
+     "2026-09-28",
+     108.73
+    ],
+    [
+     "2026-09-29",
+     106.8
+    ],
+    [
+     "2026-09-30",
+     103.92
+    ],
+    [
+     "2026-10-01",
+     104.26
+    ],
+    [
+     "2026-10-02",
+     104.26
+    ],
+    [
+     "2026-10-05",
+     105.07
+    ],
+    [
+     "2026-10-06",
+     107.2
+    ],
+    [
+     "2026-10-07",
+     108.16
+    ],
+    [
+     "2026-10-08",
+     110.56
+    ],
+    [
+     "2026-10-09",
+     111.35
+    ],
+    [
+     "2026-10-12",
+     113.08
+    ],
+    [
+     "2026-10-13",
+     112.28
+    ],
+    [
+     "2026-10-14",
+     116.16
+    ],
+    [
+     "2026-10-15",
+     117.87
+    ],
+    [
+     "2026-10-16",
+     118.81
+    ],
+    [
+     "2026-10-19",
+     118.7
+    ],
+    [
+     "2026-10-20",
+     117.85
+    ],
+    [
+     "2026-10-21",
+     117.8
+    ],
+    [
+     "2026-10-22",
+     121.12
+    ],
+    [
+     "2026-10-23",
+     119.89
+    ],
+    [
+     "2026-10-26",
+     120.29
+    ],
+    [
+     "2026-10-27",
+     119.32
+    ],
+    [
+     "2026-10-28",
+     118.77
+    ],
+    [
+     "2026-10-29",
+     121.25
+    ],
+    [
+     "2026-10-30",
+     123.51
+    ],
+    [
+     "2026-11-02",
+     127.69
+    ],
+    [
+     "2026-11-03",
+     124.86
+    ],
+    [
+     "2026-11-04",
+     129.17
+    ],
+    [
+     "2026-11-05",
+     127.72
+    ],
+    [
+     "2026-11-06",
+     125.52
+    ],
+    [
+     "2026-11-09",
+     125.66
+    ],
+    [
+     "2026-11-10",
+     125.55
+    ],
+    [
+     "2026-11-11",
+     125.67
+    ],
+    [
+     "2026-11-12",
+     126.19
+    ],
+    [
+     "2026-11-13",
+     128.09
+    ],
+    [
+     "2026-11-16",
+     128.41
+    ],
+    [
+     "2026-11-17",
+     127.52
+    ],
+    [
+     "2026-11-18",
+     127.36
+    ],
+    [
+     "2026-11-19",
+     126.04
+    ],
+    [
+     "2026-11-20",
+     127.95
+    ],
+    [
+     "2026-11-23",
+     129.58
+    ],
+    [
+     "2026-11-24",
+     132.31
+    ],
+    [
+     "2026-11-25",
+     131.94
+    ],
+    [
+     "2026-11-27",
+     133.13
+    ],
+    [
+     "2026-11-30",
+     130.03
+    ],
+    [
+     "2026-12-01",
+     127.35
+    ],
+    [
+     "2026-12-02",
+     126.64
+    ],
+    [
+     "2026-12-03",
+     126.04
+    ],
+    [
+     "2026-12-04",
+     126.76
+    ],
+    [
+     "2026-12-07",
+     125.72
+    ],
+    [
+     "2026-12-08",
+     126.31
+    ],
+    [
+     "2026-12-09",
+     126.22
+    ],
+    [
+     "2026-12-10",
+     124.62
+    ],
+    [
+     "2026-12-11",
+     124.17
+    ],
+    [
+     "2026-12-14",
+     122.6
+    ],
+    [
+     "2026-12-15",
+     120.36
+    ],
+    [
+     "2026-12-16",
+     119.43
+    ],
+    [
+     "2026-12-17",
+     120.12
+    ]
+   ],
+   "events": {
+    "deal_mna": {
+     "count": 3,
+     "impact": 0.28
     },
+    "macro_sector": {
+     "count": 3,
+     "impact": -0.08
+    },
+    "analyst_rating": {
+     "count": 4,
+     "impact": -0.01
+    },
+    "product": {
+     "count": 8,
+     "impact": 0.5
+    },
+    "other": {
+     "count": 5,
+     "impact": 0.15
+    },
+    "legal_regulatory": {
+     "count": 1,
+     "impact": -0.09
+    },
+    "management": {
+     "count": 3,
+     "impact": 0.04
+    },
+    "capital_return": {
+     "count": 1,
+     "impact": 0.03
+    }
+   },
+   "articles": [
     {
-     "title": "JPMorgan Chase & Co. (JPM) Stock Dips While Market Gains: Key Facts",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-stock-214502662.html?.tsrc=rss",
+     "title": "Walmart (WMT) Backs $500 Million Energy Deal And Adds Real Time Bank Payments",
+     "url": "https://finance.yahoo.com/energy/articles/walmart-wmt-backs-500-million-031958205.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-03T21:45:02+00:00",
+     "date": "2026-12-10T03:19:58+00:00",
+     "sentiment": 0.6,
+     "materiality": 2,
+     "event": "deal_mna",
+     "reason": "Strategic energy and payments partnerships; moderate positive but limited near-term financial impact.",
+     "impact": 0.2,
+     "driver": true
+    },
+    {
+     "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
+     "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
+     "source": "thestreet.com",
+     "source_type": "news",
+     "date": "2026-12-10T02:17:00+00:00",
+     "sentiment": -0.5,
+     "materiality": 2,
+     "event": "macro_sector",
+     "reason": "Amazon grocery expansion competitive threat to Walmart and Costco positioning.",
+     "impact": -0.16,
+     "driver": true
+    },
+    {
+     "title": "Lowe's Companies Unveils Walmart Partnership in Push to Grow Without a Housing Recovery",
+     "url": "https://www.marketbeat.com/instant-alerts/event-lowes-companies-unveils-walmart-partnership-in-push-to-grow-without-a-housing-recovery-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "source": "marketbeat.com",
+     "source_type": "news",
+     "date": "2026-12-10T01:13:07+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "deal_mna",
+     "reason": "Lowe's-Walmart appliance partnership announced; minor strategic collaboration for growth.",
+     "impact": 0.1,
+     "driver": false
+    },
+    {
+     "title": "Should You Be Worried About Walmart Stock?",
+     "url": "https://www.trefis.com/stock/wmt/articles/632382/should-you-be-worried-about-walmart-stock/2026-12-09?.tsrc=rss",
+     "source": "trefis.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T11:56:07+00:00",
+     "sentiment": -0.4,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Opinion piece questioning valuation; no material news or catalyst disclosed.",
+     "impact": -0.03,
+     "driver": false
+    },
+    {
+     "title": "Is Fiserv (FISV) A Bargain On Walmart Pay By Bank Launch?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-fisv-bargain-walmart-pay-031301464.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T03:13:01+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "product",
+     "reason": "Walmart Pay by Bank launch; positive fintech expansion but mainly about Fiserv partnership.",
+     "impact": 0.13,
+     "driver": true
+    },
+    {
+     "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-08T22:19:44+00:00",
      "sentiment": 0.0,
      "materiality": 1,
-     "event": "other",
-     "reason": "Daily stock price movement; routine market data, not news",
+     "event": "analyst_rating",
+     "reason": "Opinion listicle comparing Home Depot vs Walmart stock",
      "impact": 0.0,
      "driver": false
     },
     {
-     "title": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking",
-     "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-chase-jpm-hit-cyber-190819677.html?.tsrc=rss",
+     "title": "Amazon.com vs. Walmart: What Revenue Trends Tell Investors About These Retail Giants",
+     "url": "https://www.fool.com/coverage/charts/2026/12/08/amazon-com-vs-walmart-what-revenue-trends-tell-investors-about-these-retail-giants/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-08T19:24:15+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "other",
+     "reason": "Walmart revenue growth outpacing Amazon; competitive positioning",
+     "impact": 0.04,
+     "driver": false
+    },
+    {
+     "title": "Fiserv speeds up Walmart payments",
+     "url": "https://www.paymentsdive.com/news/fiserv-speeds-up-walmart-payments/876692/?.tsrc=rss",
+     "source": "paymentsdive.com",
+     "source_type": "news",
+     "date": "2026-12-08T15:53:00+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "product",
+     "reason": "Fiserv pay-by-bank launch expands Walmart payment options, fintech",
+     "impact": 0.12,
+     "driver": false
+    },
+    {
+     "title": "Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
+     "url": "https://finance.yahoo.com/technology/articles/fiserv-launches-real-time-pay-133000946.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-03T19:08:19+00:00",
-     "sentiment": -0.6,
-     "materiality": 4,
+     "date": "2026-12-08T13:30:00+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "product",
+     "reason": "Real-time pay-by-bank option launch enhances Walmart fintech ecosystem",
+     "impact": 0.11,
+     "driver": false
+    },
+    {
+     "title": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
+     "url": "https://finance.yahoo.com/media-advertising/articles/italian-alps-walmart-aisles-loacker-131000575.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-08T13:10:00+00:00",
+     "sentiment": 0.1,
+     "materiality": 1,
+     "event": "product",
+     "reason": "New Loacker product launch in Walmart stores; trivial business impact",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-08T13:00:13+00:00",
+     "sentiment": 0.4,
+     "materiality": 2,
+     "event": "other",
+     "reason": "Store productivity gains despite falling in-store sales; restaurant delivery expansion",
+     "impact": 0.09,
+     "driver": false
+    },
+    {
+     "title": "MI woman accused of using a fake, likely AI-built Walmart app to leave an Oklahoma store with $1,100 in gaming consoles",
+     "url": "https://finance.yahoo.com/technology/ai/articles/mi-woman-accused-using-fake-110000376.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-08T11:00:00+00:00",
+     "sentiment": -0.4,
+     "materiality": 2,
      "event": "legal_regulatory",
-     "reason": "Cyberattack causing service disruptions; material operational/reputational risk",
-     "impact": -0.1,
+     "reason": "Security vulnerability: fake AI app used to steal merchandise from Walmart",
+     "impact": -0.09,
+     "driver": false
+    },
+    {
+     "title": "Squishies, Pok\u00e9mon Cards Top Christmas Lists. These Retailers Benefit.",
+     "url": "https://finance.yahoo.com/m/69e0a001-8d48-3153-8ef3-213b0a4174c1/squishies%2C-pok%C3%A9mon-cards-top.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T20:34:00+00:00",
+     "sentiment": 0.3,
+     "materiality": 1,
+     "event": "product",
+     "reason": "WMT noted as top retailer for trading cards; modest holiday season benefit",
+     "impact": 0.03,
+     "driver": false
+    },
+    {
+     "title": "U.S. Shoppers Spent a Record $15.6 Billion Online on Cyber Monday",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/u-shoppers-spent-record-15-140500845.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T14:05:00+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "macro_sector",
+     "reason": "Cyber Monday record e-commerce sales benefits WMT; macro tailwind for online retail",
+     "impact": 0.05,
+     "driver": false
+    },
+    {
+     "title": "Can Walmart Sustain Its Strong E-commerce Growth in Fiscal 2028?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-sustain-strong-e-commerce-134600205.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T13:46:00+00:00",
+     "sentiment": 0.6,
+     "materiality": 2,
+     "event": "product",
+     "reason": "WMT e-commerce momentum with delivery, marketplace, AI initiatives",
+     "impact": 0.11,
+     "driver": false
+    },
+    {
+     "title": "Walmart Inc. (WMT) is Attracting Investor Attention: Here is What You Should Know",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-inc-wmt-attracting-investor-130005575.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T13:00:05+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Generic listicle noting investor attention; lacks specific news",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Walmart (WMT) Resets Flipkart Pay And Hands Rohit Bhagat The CEO Role",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-resets-flipkart-pay-020735750.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T02:07:35+00:00",
+     "sentiment": 0.1,
+     "materiality": 2,
+     "event": "management",
+     "reason": "Flipkart leadership change and equity restructuring; impacts subsidiary valuation",
+     "impact": 0.02,
+     "driver": false
+    },
+    {
+     "title": "Walmart (WMT) Stock Looks Reasonable Despite Fresh Automation Deal News",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-stock-looks-reasonable-010717911.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-07T01:07:17+00:00",
+     "sentiment": 0.0,
+     "materiality": 2,
+     "event": "other",
+     "reason": "Valuation opinion piece; automation deal mentioned but limited specificity",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Walmart Says Instant Checkout Converted at \u201cRoughly a Third\u201d the Rate of Its Site. Amazon Was Right to Block Bots",
+     "url": "https://www.tikr.com/blog/walmart-says-instant-checkout-converted-at-roughly-a-third-the-rate-of-its-site-amazon-was-right-to-block-bots?ref=yahoofinance&tlnk=yf-261206-7crq5597&.tsrc=rss",
+     "source": "tikr.com",
+     "source_type": "news",
+     "date": "2026-12-06T23:05:21+00:00",
+     "sentiment": -0.2,
+     "materiality": 2,
+     "event": "product",
+     "reason": "ChatGPT checkout underperformance; reveals AI tool limitations for WMT",
+     "impact": -0.03,
+     "driver": false
+    },
+    {
+     "title": "Doug McMillon Started at Walmart Unloading Trucks for $6.50 an Hour in 1984 and Retired as CEO With More Than $500 Million in Stock. Disney Just Gave Him the Board Seat Bob Iger Is Leaving",
+     "url": "https://247wallst.com/investing/2026/12/04/doug-mcmillon-started-at-walmart-unloading-trucks-for-6-50-an-hour-in-1984-and-retired-as-ceo-with-more-than-500-million-in-stock-disney-just-gave-him-the-board-seat-bob-iger-is-leaving/?.tsrc=rss",
+     "source": "247wallst.com",
+     "source_type": "opinion",
+     "date": "2026-12-04T22:23:00+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "management",
+     "reason": "McMillon joins Disney board; minor governance update for WMT shareholders.",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "Walmart Makes Surprising Stock Buyback Move",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-makes-surprising-stock-buyback-201523858.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-04T20:15:23+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "capital_return",
+     "reason": "Stock buyback announcement; minor positive but vague on details/complications",
+     "impact": 0.03,
+     "driver": false
+    },
+    {
+     "title": "Prediction: Walmart Will Beat the S&P 500 for the Fourth Consecutive Year in 2027",
+     "url": "https://www.fool.com/investing/2026/12/04/prediction-walmart-will-beat-the-s-and-p-500-for-the-fourth-consecutive-year-in-2027/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-04T19:30:02+00:00",
+     "sentiment": 0.5,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Opinion piece predicting outperformance; lacks material new information",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "Alibaba or Walmart? Two Retail Giants, Two Very Different Bets for 2027",
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/04/alibaba-or-walmart-two-retail-giants-two-very-different-bets-for-2027/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-04T18:30:02+00:00",
+     "sentiment": 0.2,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Listicle comparison of two retailers; opinion-based, lacks concrete news",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Walmart unveils amazingly affordable holiday meal deal",
+     "url": "https://www.thestreet.com/retail/walmart-unveils-amazingly-affordable-holiday-ham-meal-deal?.tsrc=rss",
+     "source": "thestreet.com",
+     "source_type": "news",
+     "date": "2026-12-04T16:07:00+00:00",
+     "sentiment": 0.4,
+     "materiality": 1,
+     "event": "product",
+     "reason": "Holiday meal deal promotion; minor positive for customer retention strategy",
+     "impact": 0.02,
+     "driver": false
+    },
+    {
+     "title": "Walmart Offers to Buy Back Flipkart Employee Shares as IPO Plans Delayed",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-offers-buy-back-flipkart-094748703.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-04T09:47:48+00:00",
+     "sentiment": -0.2,
+     "materiality": 2,
+     "event": "deal_mna",
+     "reason": "Flipkart IPO delayed; employee buyback offer indicates strategic shift",
+     "impact": -0.02,
+     "driver": false
+    },
+    {
+     "title": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds",
+     "url": "https://finance.yahoo.com/economy/policy/articles/walmart-cut-prices-tjx-funded-093500723.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-04T09:35:00+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "macro_sector",
+     "reason": "WMT cutting prices with tariff refunds; positive for competitiveness and margins",
+     "impact": 0.03,
+     "driver": false
+    },
+    {
+     "title": "Walmart-owned Flipkart names Rohit Bhagat as CEO",
+     "url": "https://www.retail-insight-network.com/news/flipkart-names-rohit-bhagat-ceo/?.tsrc=rss",
+     "source": "retail-insight-network.com",
+     "source_type": "news",
+     "date": "2026-12-04T09:24:37+00:00",
+     "sentiment": 0.1,
+     "materiality": 2,
+     "event": "management",
+     "reason": "Flipkart CEO appointment; operational update on key WMT subsidiary",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "opinion",
+     "date": "2026-12-04T06:51:00+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "other",
+     "reason": "WMT showed solid retail momentum; analyst blog comparing peer performance",
+     "impact": 0.02,
      "driver": false
     }
    ]
@@ -5397,13 +5228,13 @@
    "ticker": "XOM",
    "name": "ExxonMobil",
    "sector": "Energy",
-   "score": 59.4,
-   "prev_score": 68.2,
-   "n_articles": 15,
+   "score": 57.9,
+   "prev_score": 68.0,
+   "n_articles": 14,
    "n_scanned": 275,
-   "buzz": 2.4,
-   "price": 149.95,
-   "change_5d": -6.87,
+   "buzz": 2.2,
+   "price": 150.13,
+   "change_5d": -6.76,
    "prices": [
     [
      "2026-09-24",
@@ -5643,17 +5474,17 @@
     ],
     [
      "2026-12-17",
-     149.95
+     150.13
     ]
    ],
    "events": {
     "macro_sector": {
      "count": 3,
-     "impact": 0.34
+     "impact": 0.33
     },
     "deal_mna": {
      "count": 1,
-     "impact": -0.14
+     "impact": -0.13
     },
     "capital_return": {
      "count": 1,
@@ -5666,10 +5497,6 @@
     "other": {
      "count": 7,
      "impact": 0.12
-    },
-    "product": {
-     "count": 1,
-     "impact": 0.09
     }
    },
    "articles": [
@@ -5683,7 +5510,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "Iran geopolitical risk could support oil prices; benefits energy sector broadly",
-     "impact": 0.19,
+     "impact": 0.18,
      "driver": true
     },
     {
@@ -5709,7 +5536,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "XOM considers divesting 45% Cepu stake; production decline raises strategic questions",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": true
     },
     {
@@ -5854,19 +5681,6 @@
      "reason": "Positive commentary on XOM's financial strength and strategic flexibility.",
      "impact": 0.06,
      "driver": false
-    },
-    {
-     "title": "ExxonMobil (XOM) Targets Data Center Power With Carbon Capture",
-     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-xom-targets-data-center-221336344.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T22:13:36+00:00",
-     "sentiment": 0.7,
-     "materiality": 3,
-     "event": "product",
-     "reason": "XOM expanding into data center power with carbon capture technology",
-     "impact": 0.09,
-     "driver": false
     }
    ]
   },
@@ -5874,13 +5688,13 @@
    "ticker": "AAPL",
    "name": "Apple",
    "sector": "Technology",
-   "score": 56.0,
+   "score": 55.8,
    "prev_score": 56.5,
-   "n_articles": 39,
+   "n_articles": 38,
    "n_scanned": 529,
-   "buzz": 5.1,
-   "price": 329.8,
-   "change_5d": -3.41,
+   "buzz": 4.9,
+   "price": 328.73,
+   "change_5d": -3.72,
    "prices": [
     [
      "2026-09-24",
@@ -6120,17 +5934,17 @@
     ],
     [
      "2026-12-17",
-     329.8
+     328.73
     ]
    ],
    "events": {
     "legal_regulatory": {
      "count": 5,
-     "impact": -0.26
+     "impact": -0.25
     },
     "analyst_rating": {
-     "count": 8,
-     "impact": 0.2
+     "count": 7,
+     "impact": 0.18
     },
     "management": {
      "count": 1,
@@ -6138,11 +5952,11 @@
     },
     "other": {
      "count": 15,
-     "impact": 0.15
+     "impact": 0.14
     },
     "product": {
      "count": 4,
-     "impact": 0.29
+     "impact": 0.28
     },
     "macro_sector": {
      "count": 4,
@@ -6168,7 +5982,7 @@
      "materiality": 2,
      "event": "legal_regulatory",
      "reason": "EU appeal hearing; AAPL argues no credible harm found.",
-     "impact": 0.1,
+     "impact": 0.09,
      "driver": false
     },
     {
@@ -6194,7 +6008,7 @@
      "materiality": 2,
      "event": "legal_regulatory",
      "reason": "EU fine appeal hearing; material but familiar issue, modest risk.",
-     "impact": -0.19,
+     "impact": -0.18,
      "driver": true
     },
     {
@@ -6207,7 +6021,7 @@
      "materiality": 1,
      "event": "legal_regulatory",
      "reason": "Class action settlement deadline; already reserved, low impact.",
-     "impact": -0.05,
+     "impact": -0.04,
      "driver": false
     },
     {
@@ -6571,7 +6385,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Meta considers building phone to compete with iPhone; speculative but indicates competitive threat.",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -6636,7 +6450,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Michael Burry short bet includes AAPL among multiple targets; speculative positioning",
-     "impact": -0.06,
+     "impact": -0.05,
      "driver": false
     },
     {
@@ -6649,20 +6463,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Valuation concern tied to encryption push; potential headwind mentioned",
-     "impact": -0.04,
-     "driver": false
-    },
-    {
-     "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:31:49+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Listicle ranking AAPL 6th; opinion-based, no new material information",
-     "impact": 0.01,
+     "impact": -0.03,
      "driver": false
     }
    ]
@@ -6671,13 +6472,13 @@
    "ticker": "PFE",
    "name": "Pfizer",
    "sector": "Healthcare",
-   "score": 55.6,
-   "prev_score": 58.7,
-   "n_articles": 16,
+   "score": 55.4,
+   "prev_score": 58.5,
+   "n_articles": 15,
    "n_scanned": 296,
-   "buzz": 2.6,
-   "price": 25.86,
-   "change_5d": -7.8,
+   "buzz": 2.4,
+   "price": 26.01,
+   "change_5d": -7.27,
    "prices": [
     [
      "2026-09-24",
@@ -6917,13 +6718,13 @@
     ],
     [
      "2026-12-17",
-     25.86
+     26.01
     ]
    ],
    "events": {
     "other": {
-     "count": 5,
-     "impact": -0.06
+     "count": 4,
+     "impact": -0.07
     },
     "analyst_rating": {
      "count": 3,
@@ -6931,7 +6732,7 @@
     },
     "product": {
      "count": 5,
-     "impact": 0.45
+     "impact": 0.43
     },
     "guidance": {
      "count": 1,
@@ -6966,7 +6767,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Valuation opinion on patent cliff concerns; no new material events",
-     "impact": -0.09,
+     "impact": -0.08,
      "driver": true
     },
     {
@@ -7044,7 +6845,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Oncology and obesity pipelines identified as growth drivers; positive for revenue recovery",
-     "impact": 0.22,
+     "impact": 0.21,
      "driver": true
     },
     {
@@ -7057,7 +6858,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Patent cliff challenges; dividend yield sustainability concerns for PFE",
-     "impact": -0.04,
+     "impact": -0.03,
      "driver": false
     },
     {
@@ -7070,7 +6871,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "PFE hosts obesity delivery platform symposium; minor business development signal",
-     "impact": 0.04,
+     "impact": 0.03,
      "driver": false
     },
     {
@@ -7137,19 +6938,6 @@
      "reason": "Drug pricing pressure from Democratic Congress; sector-wide risk",
      "impact": -0.02,
      "driver": false
-    },
-    {
-     "title": "Could Pfizer Stock Double by 2031? Here's What It Would Take",
-     "url": "https://www.fool.com/investing/2026/12/03/could-pfizer-stock-double-by-2031-here-s-what-it-would-take/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-03T22:20:02+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion piece; speculative scenario without new facts",
-     "impact": 0.01,
-     "driver": false
     }
    ]
   },
@@ -7157,13 +6945,13 @@
    "ticker": "NFLX",
    "name": "Netflix",
    "sector": "Communication",
-   "score": 54.8,
-   "prev_score": 56.7,
+   "score": 54.7,
+   "prev_score": 56.5,
    "n_articles": 27,
    "n_scanned": 243,
-   "buzz": 5.1,
-   "price": 60.22,
-   "change_5d": 0.38,
+   "buzz": 4.9,
+   "price": 60.48,
+   "change_5d": 0.82,
    "prices": [
     [
      "2026-09-24",
@@ -7403,17 +7191,17 @@
     ],
     [
      "2026-12-17",
-     60.22
+     60.48
     ]
    ],
    "events": {
     "guidance": {
      "count": 3,
-     "impact": 0.21
+     "impact": 0.2
     },
     "analyst_rating": {
      "count": 5,
-     "impact": 0.3
+     "impact": 0.28
     },
     "other": {
      "count": 6,
@@ -7421,15 +7209,15 @@
     },
     "product": {
      "count": 8,
-     "impact": 0.61
+     "impact": 0.58
     },
     "deal_mna": {
      "count": 1,
-     "impact": -0.43
+     "impact": -0.41
     },
     "macro_sector": {
      "count": 2,
-     "impact": -0.11
+     "impact": -0.1
     },
     "filing_routine": {
      "count": 2,
@@ -7447,7 +7235,7 @@
      "materiality": 2,
      "event": "guidance",
      "reason": "CEO commentary on growth and profitability outlook; general positive tone but lacks specifics",
-     "impact": 0.21,
+     "impact": 0.2,
      "driver": true
     },
     {
@@ -7499,7 +7287,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst predicts potential recovery; stock down 37% YTD; relies on future announcement",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -7512,7 +7300,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "UBS maintains Buy, $100 target; validates upside potential but valuation-based",
-     "impact": 0.22,
+     "impact": 0.21,
      "driver": true
     },
     {
@@ -7525,7 +7313,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Failed WBD acquisition, CEO replacement, 1000 job cuts; significant operational/leadership changes",
-     "impact": -0.43,
+     "impact": -0.41,
      "driver": true
     },
     {
@@ -7551,7 +7339,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Las Vegas Strip expansion; new diversification effort; speculative revenue potential",
-     "impact": 0.11,
+     "impact": 0.1,
      "driver": false
     },
     {
@@ -7564,7 +7352,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "AI competition in attention economy; indirect threat to streaming model; speculative risk",
-     "impact": -0.08,
+     "impact": -0.07,
      "driver": false
     },
     {
@@ -7603,7 +7391,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Opinion piece speculating on further downside; stock down 45% YTD, lacks new catalysts",
-     "impact": -0.09,
+     "impact": -0.08,
      "driver": false
     },
     {
@@ -7616,7 +7404,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "CEO signals potential streaming aggregator strategy; new revenue diversification opportunity",
-     "impact": 0.18,
+     "impact": 0.17,
      "driver": false
     },
     {
@@ -7642,7 +7430,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Ad growth, live content and theatrical tests outlined as growth drivers",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -7681,7 +7469,7 @@
      "materiality": 2,
      "event": "filing_routine",
      "reason": "Analysis of one-time fee impact on profitability; valuation discussion",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -7720,7 +7508,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Opinion piece arguing Netflix valuation includes break-up fee; not news",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -7794,13 +7582,13 @@
    "ticker": "GOOGL",
    "name": "Alphabet",
    "sector": "Communication",
-   "score": 53.7,
-   "prev_score": 55.5,
-   "n_articles": 51,
+   "score": 53.5,
+   "prev_score": 54.8,
+   "n_articles": 50,
    "n_scanned": 614,
-   "buzz": 7.8,
-   "price": 278.02,
-   "change_5d": 2.22,
+   "buzz": 7.4,
+   "price": 279.92,
+   "change_5d": 2.92,
    "prices": [
     [
      "2026-09-24",
@@ -8040,17 +7828,17 @@
     ],
     [
      "2026-12-17",
-     278.02
+     279.92
     ]
    ],
    "events": {
     "product": {
      "count": 17,
-     "impact": 0.37
+     "impact": 0.35
     },
     "other": {
-     "count": 18,
-     "impact": -0.06
+     "count": 17,
+     "impact": -0.08
     },
     "analyst_rating": {
      "count": 4,
@@ -8088,7 +7876,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Google quantum research on Bitcoin security; contextual for quantum strategy",
-     "impact": -0.07,
+     "impact": -0.06,
      "driver": false
     },
     {
@@ -8114,7 +7902,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Google Cloud Gemini partnership with Salesforce; validates enterprise AI",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": false
     },
     {
@@ -8127,7 +7915,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "First on-site quantum computer deployment; expands drone delivery commercialization",
-     "impact": 0.2,
+     "impact": 0.19,
      "driver": true
     },
     {
@@ -8166,7 +7954,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Market forecast includes Google as OCR player; positions Alphabet in growing sector.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -8179,7 +7967,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Machine translation market forecast includes Google; positions in growing AI market.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -8192,7 +7980,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "Google Search monetization concerns; analyst warns of revenue growth slowdown.",
-     "impact": -0.19,
+     "impact": -0.18,
      "driver": true
     },
     {
@@ -8205,7 +7993,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Stifel initiates Hold rating with $300 target; calls AI/search transition early-stage.",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -8218,7 +8006,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Wing expands drone delivery to 7 additional cities; positive business development.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -8244,7 +8032,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Opinion on Alphabet as 2027 buy-and-hold; notes Cloud doubled despite stock decline.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -8504,7 +8292,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "Waymo valuation milestone $140B; positive for autonomous vehicle investment",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -8517,7 +8305,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Morgan Stanley buy recommendation on beaten-down Alphabet shares",
-     "impact": 0.03,
+     "impact": 0.02,
      "driver": false
     },
     {
@@ -8727,19 +8515,6 @@
      "reason": "Google-backed startups integrating Google Ads; minor product integration news",
      "impact": 0.0,
      "driver": false
-    },
-    {
-     "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T22:10:33+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Broadcom earnings preview mentions Google as TPU customer; mildly positive",
-     "impact": 0.02,
-     "driver": false
     }
    ]
   },
@@ -8747,13 +8522,13 @@
    "ticker": "UNH",
    "name": "UnitedHealth",
    "sector": "Healthcare",
-   "score": 52.6,
-   "prev_score": 56.6,
+   "score": 52.5,
+   "prev_score": 56.2,
    "n_articles": 17,
    "n_scanned": 228,
    "buzz": 1.9,
-   "price": 346.62,
-   "change_5d": 0.17,
+   "price": 349.16,
+   "change_5d": 0.91,
    "prices": [
     [
      "2026-09-24",
@@ -8993,13 +8768,13 @@
     ],
     [
      "2026-12-17",
-     346.62
+     349.16
     ]
    ],
    "events": {
     "legal_regulatory": {
      "count": 1,
-     "impact": -0.33
+     "impact": -0.32
     },
     "other": {
      "count": 10,
@@ -9007,7 +8782,7 @@
     },
     "analyst_rating": {
      "count": 5,
-     "impact": 0.25
+     "impact": 0.24
     },
     "earnings": {
      "count": 1,
@@ -9025,7 +8800,7 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "Senate Finance Committee chair backs Medicare for All; material regulatory threat to insurers",
-     "impact": -0.33,
+     "impact": -0.32,
      "driver": true
     },
     {
@@ -9194,7 +8969,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Raymond James Strong Buy upgrade; $450 target represents 24% upside.",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": false
     },
     {
@@ -9207,7 +8982,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Raymond James Strong Buy upgrade on December 3 with $450 price target.",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": false
     },
     {
@@ -9242,13 +9017,13 @@
    "ticker": "AMD",
    "name": "AMD",
    "sector": "Semiconductors",
-   "score": 52.1,
-   "prev_score": 59.9,
-   "n_articles": 44,
+   "score": 52.3,
+   "prev_score": 59.7,
+   "n_articles": 43,
    "n_scanned": 583,
-   "buzz": 8.3,
-   "price": 498.64,
-   "change_5d": 22.38,
+   "buzz": 7.9,
+   "price": 507.18,
+   "change_5d": 24.48,
    "prices": [
     [
      "2026-09-24",
@@ -9488,25 +9263,25 @@
     ],
     [
      "2026-12-17",
-     498.64
+     507.18
     ]
    ],
    "events": {
     "analyst_rating": {
-     "count": 8,
-     "impact": 0.02
+     "count": 7,
+     "impact": 0.04
     },
     "other": {
      "count": 13,
-     "impact": 0.76
+     "impact": 0.73
     },
     "guidance": {
      "count": 1,
-     "impact": 0.51
+     "impact": 0.49
     },
     "management": {
      "count": 2,
-     "impact": 0.32
+     "impact": 0.3
     },
     "filing_routine": {
      "count": 1,
@@ -9518,11 +9293,11 @@
     },
     "macro_sector": {
      "count": 15,
-     "impact": -1.52
+     "impact": -1.46
     },
     "deal_mna": {
      "count": 1,
-     "impact": 0.11
+     "impact": 0.1
     }
    },
    "articles": [
@@ -9549,7 +9324,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "Major fund (ARK) increases AMD exposure, reduces NVDA",
-     "impact": 0.34,
+     "impact": 0.33,
      "driver": true
     },
     {
@@ -9588,7 +9363,7 @@
      "materiality": 4,
      "event": "guidance",
      "reason": "80% revenue growth guidance for 2027 from CFO",
-     "impact": 0.51,
+     "impact": 0.49,
      "driver": true
     },
     {
@@ -9614,7 +9389,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Mark Papermaster promotion reshapes AI and data center leadership",
-     "impact": 0.24,
+     "impact": 0.23,
      "driver": true
     },
     {
@@ -9679,7 +9454,7 @@
      "materiality": 2,
      "event": "management",
      "reason": "Leadership promotions signal confidence in strategy; modest positive for continuity.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -9744,7 +9519,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Technical analysis of declining quarterly performance; mildly negative pressure.",
-     "impact": -0.08,
+     "impact": -0.07,
      "driver": false
     },
     {
@@ -9757,7 +9532,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Terminal AI chip market report mentions AMD; long-term growth opportunity outlined.",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -9770,7 +9545,7 @@
      "materiality": 1,
      "event": "analyst_rating",
      "reason": "Opinion piece: Cramer bullish on AMD vs NVDA; no material news, subjective valuation.",
-     "impact": 0.03,
+     "impact": 0.02,
      "driver": false
     },
     {
@@ -9783,7 +9558,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "Stock decline driven by OpenAI revenue doubts affecting major customer; material demand risk.",
-     "impact": -0.23,
+     "impact": -0.22,
      "driver": false
     },
     {
@@ -9809,7 +9584,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "HPE partnership with AMD for sovereign cloud AI infrastructure",
-     "impact": 0.11,
+     "impact": 0.1,
      "driver": false
     },
     {
@@ -9861,7 +9636,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "6% stock drop from overbought conditions and OpenAI revenue concerns",
-     "impact": -0.21,
+     "impact": -0.2,
      "driver": false
     },
     {
@@ -9887,7 +9662,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "AI design acceleration threatens chip designer moats; mentions AMD chip migration",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -9900,7 +9675,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "Listicle highlighting customer concentration risk in AI chip suppliers, likely references AMD's OpenAI exposure",
-     "impact": -0.07,
+     "impact": -0.06,
      "driver": false
     },
     {
@@ -9978,7 +9753,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "OpenAI revenue miss directly impacts AMD's major GPU partnership revenue outlook.",
-     "impact": -0.15,
+     "impact": -0.14,
      "driver": false
     },
     {
@@ -10004,7 +9779,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "OpenAI revenue concerns directly threaten AMD's AI chip customer base.",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -10069,7 +9844,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "OpenAI revenue miss signals reduced AI capex demand, directly impacts AMD's AI chip sales outlook",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -10084,19 +9859,6 @@
      "reason": "AMD mentioned in listicle; negative macro event for AI chips due to OpenAI revenue miss.",
      "impact": -0.05,
      "driver": false
-    },
-    {
-     "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T19:08:25+00:00",
-     "sentiment": -0.3,
-     "materiality": 2,
-     "event": "analyst_rating",
-     "reason": "AMD valuation concern raised; suggests stock may be overvalued versus fundamentals.",
-     "impact": -0.02,
-     "driver": false
     }
    ]
   },
@@ -10105,12 +9867,12 @@
    "name": "Meta Platforms",
    "sector": "Communication",
    "score": 47.0,
-   "prev_score": 42.0,
-   "n_articles": 44,
+   "prev_score": 42.4,
+   "n_articles": 42,
    "n_scanned": 519,
-   "buzz": 9.4,
-   "price": 708.63,
-   "change_5d": 9.13,
+   "buzz": 8.9,
+   "price": 703.8,
+   "change_5d": 8.39,
    "prices": [
     [
      "2026-09-24",
@@ -10350,29 +10112,29 @@
     ],
     [
      "2026-12-17",
-     708.63
+     703.8
     ]
    ],
    "events": {
     "legal_regulatory": {
      "count": 7,
-     "impact": -2.45
+     "impact": -2.36
     },
     "other": {
-     "count": 10,
+     "count": 8,
      "impact": 0.04
     },
     "deal_mna": {
      "count": 2,
-     "impact": 0.19
+     "impact": 0.18
     },
     "product": {
      "count": 9,
-     "impact": 0.9
+     "impact": 0.87
     },
     "analyst_rating": {
      "count": 6,
-     "impact": 0.67
+     "impact": 0.65
     },
     "filing_routine": {
      "count": 1,
@@ -10380,7 +10142,7 @@
     },
     "macro_sector": {
      "count": 8,
-     "impact": 0.25
+     "impact": 0.24
     },
     "capital_return": {
      "count": 1,
@@ -10398,7 +10160,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK antitrust probe on WhatsApp AI restrictions; serious regulatory threat to Muse strategy",
-     "impact": -0.47,
+     "impact": -0.45,
      "driver": true
     },
     {
@@ -10424,7 +10186,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "Meta acquires Conductor for AI coding tools; strategic M&A expanding developer ecosystem",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -10437,7 +10199,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Muse adoption metrics positive; 5.85M daily users indicates meaningful traction",
-     "impact": 0.29,
+     "impact": 0.28,
      "driver": false
     },
     {
@@ -10450,7 +10212,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "EU court restricts user data usage; threatens Meta's core advertising model materially",
-     "impact": -0.51,
+     "impact": -0.49,
      "driver": true
     },
     {
@@ -10463,7 +10225,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK CMA formal antitrust investigation on WhatsApp AI restrictions; regulatory threat",
-     "impact": -0.44,
+     "impact": -0.42,
      "driver": true
     },
     {
@@ -10476,7 +10238,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "European court ruling threatens advertising model; major cash cow under scrutiny",
-     "impact": -0.44,
+     "impact": -0.42,
      "driver": false
     },
     {
@@ -10502,7 +10264,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK antitrust probe into WhatsApp AI restrictions; formal investigation initiated",
-     "impact": -0.44,
+     "impact": -0.42,
      "driver": false
     },
     {
@@ -10528,7 +10290,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Meta Muse Ember 1.1 AI agent release; competitive positioning update.",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -10580,7 +10342,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Muse AI agent launch in EU gaining traction; positive momentum for new product",
-     "impact": 0.26,
+     "impact": 0.25,
      "driver": false
     },
     {
@@ -10606,7 +10368,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "Citi sees 39% upside; names Muse rollout key share catalyst across markets.",
-     "impact": 0.26,
+     "impact": 0.25,
      "driver": false
     },
     {
@@ -10632,7 +10394,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Meta outperforming peers; general market sentiment observation without new facts",
-     "impact": 0.12,
+     "impact": 0.11,
      "driver": false
     },
     {
@@ -10840,7 +10602,7 @@
      "materiality": 3,
      "event": "analyst_rating",
      "reason": "Barclays bullish on AI revenue potential; $880 price target, stock up",
-     "impact": 0.15,
+     "impact": 0.14,
      "driver": false
     },
     {
@@ -10879,7 +10641,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "OpenAI revenue slowdown affects Meta's AI capex strategy",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -10918,7 +10680,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "Meta faces potential full-year loss; capex surge threatens profitability",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -10933,32 +10695,6 @@
      "reason": "Meta announces quarterly dividend of $0.525/share; shareholder returns positive",
      "impact": 0.02,
      "driver": false
-    },
-    {
-     "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-heads-december-9-221033944.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T22:10:33+00:00",
-     "sentiment": 0.1,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Broadcom earnings preview; mentions Meta as AI chip customer demand indicator",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214503484.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:45:03+00:00",
-     "sentiment": -0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Meta stock down 2.91%; intraday price movement without substantive news driver",
-     "impact": -0.01,
-     "driver": false
     }
    ]
   },
@@ -10966,13 +10702,13 @@
    "ticker": "MSFT",
    "name": "Microsoft",
    "sector": "Technology",
-   "score": 45.3,
-   "prev_score": 47.2,
-   "n_articles": 47,
+   "score": 45.4,
+   "prev_score": 47.1,
+   "n_articles": 46,
    "n_scanned": 608,
-   "buzz": 7.8,
-   "price": 441.12,
-   "change_5d": -0.11,
+   "buzz": 7.5,
+   "price": 439.2,
+   "change_5d": -0.54,
    "prices": [
     [
      "2026-09-24",
@@ -11212,21 +10948,21 @@
     ],
     [
      "2026-12-17",
-     441.12
+     439.2
     ]
    ],
    "events": {
     "product": {
      "count": 7,
-     "impact": 0.72
+     "impact": 0.69
     },
     "legal_regulatory": {
      "count": 6,
-     "impact": -0.43
+     "impact": -0.42
     },
     "other": {
-     "count": 11,
-     "impact": -0.84
+     "count": 10,
+     "impact": -0.8
     },
     "filing_routine": {
      "count": 2,
@@ -11234,11 +10970,11 @@
     },
     "analyst_rating": {
      "count": 6,
-     "impact": 0.37
+     "impact": 0.36
     },
     "macro_sector": {
      "count": 13,
-     "impact": -0.32
+     "impact": -0.3
     },
     "capital_return": {
      "count": 2,
@@ -11256,7 +10992,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "GTA VI on Samsung TVs via Xbox cloud gaming; expands MSFT cloud gaming distribution",
-     "impact": 0.17,
+     "impact": 0.16,
      "driver": false
     },
     {
@@ -11269,7 +11005,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Copilot deployments up eightfold; indicates strong enterprise AI adoption momentum",
-     "impact": 0.35,
+     "impact": 0.34,
      "driver": true
     },
     {
@@ -11282,7 +11018,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": ".NET Framework security vulnerability; regulators demand immediate action; material cyber risk",
-     "impact": -0.52,
+     "impact": -0.5,
      "driver": true
     },
     {
@@ -11334,7 +11070,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst pick for 2027; valuations discussed; bullish call backed by $677B cloud revenue",
-     "impact": 0.16,
+     "impact": 0.15,
      "driver": false
     },
     {
@@ -11399,7 +11135,7 @@
      "materiality": 2,
      "event": "legal_regulatory",
      "reason": "MSFT urges Congress on AI safety law; policy advocacy",
-     "impact": 0.03,
+     "impact": 0.02,
      "driver": false
     },
     {
@@ -11412,7 +11148,7 @@
      "materiality": 2,
      "event": "legal_regulatory",
      "reason": "Brad Smith warns AI slipping from control; calls for stricter regulations",
-     "impact": -0.08,
+     "impact": -0.07,
      "driver": false
     },
     {
@@ -11438,7 +11174,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Analyst bullish on MSFT AI ecosystem driving long-term growth",
-     "impact": 0.18,
+     "impact": 0.17,
      "driver": false
     },
     {
@@ -11451,7 +11187,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "OpenAI revenue growth stalls despite price cuts; impacts Microsoft's OpenAI investment returns",
-     "impact": -0.23,
+     "impact": -0.22,
      "driver": false
     },
     {
@@ -11464,7 +11200,7 @@
      "materiality": 4,
      "event": "other",
      "reason": "OpenAI revenue slowdown could pressure Azure demand and MSFT backlog economics",
-     "impact": -0.3,
+     "impact": -0.29,
      "driver": true
     },
     {
@@ -11529,7 +11265,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "OpenAI slowdown mentioned as negative for MSFT; broader market commentary",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -11594,7 +11330,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Snowflake Azure commitment signals cloud demand confidence; margin pressure noted.",
-     "impact": 0.02,
+     "impact": 0.01,
      "driver": false
     },
     {
@@ -11633,7 +11369,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "AI cloud sector selloff following OpenAI report; affects MSFT Azure demand",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -11737,7 +11473,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "OpenAI revenue miss hits AI trade broadly; MSFT exposed via Azure partnership",
-     "impact": -0.09,
+     "impact": -0.08,
      "driver": false
     },
     {
@@ -11776,7 +11512,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "OpenAI revenue miss impacts chipmakers and AI ecosystem; negative sentiment.",
-     "impact": -0.04,
+     "impact": -0.03,
      "driver": false
     },
     {
@@ -11843,19 +11579,6 @@
      "reason": "MSFT down 10% amid AI trade pullback; market opinion piece on buy/sell timing.",
      "impact": -0.04,
      "driver": false
-    },
-    {
-     "title": "Microsoft (MSFT) Stock Sinks As Market Gains: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-sinks-market-214503735.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:45:03+00:00",
-     "sentiment": -0.2,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Routine market price reporting; MSFT down 1.98% intraday, lacks substance.",
-     "impact": -0.01,
-     "driver": false
     }
    ]
   },
@@ -11863,13 +11586,13 @@
    "ticker": "INTC",
    "name": "Intel",
    "sector": "Semiconductors",
-   "score": 32.4,
+   "score": 32.7,
    "prev_score": 33.5,
-   "n_articles": 46,
+   "n_articles": 45,
    "n_scanned": 472,
-   "buzz": 8.5,
-   "price": 57.85,
-   "change_5d": 8.59,
+   "buzz": 8.1,
+   "price": 58.59,
+   "change_5d": 9.97,
    "prices": [
     [
      "2026-09-24",
@@ -12109,21 +11832,21 @@
     ],
     [
      "2026-12-17",
-     57.85
+     58.59
     ]
    ],
    "events": {
     "other": {
-     "count": 14,
-     "impact": -0.26
+     "count": 13,
+     "impact": -0.22
     },
     "guidance": {
      "count": 4,
-     "impact": -0.41
+     "impact": -0.39
     },
     "macro_sector": {
      "count": 13,
-     "impact": -1.22
+     "impact": -1.17
     },
     "filing_routine": {
      "count": 1,
@@ -12143,7 +11866,7 @@
     },
     "earnings": {
      "count": 1,
-     "impact": -0.18
+     "impact": -0.17
     },
     "deal_mna": {
      "count": 3,
@@ -12151,7 +11874,7 @@
     },
     "governance_scandal": {
      "count": 1,
-     "impact": -0.2
+     "impact": -0.19
     }
    },
    "articles": [
@@ -12165,7 +11888,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Historical opinion piece on Intel stock cycles; no current news",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -12178,7 +11901,7 @@
      "materiality": 3,
      "event": "guidance",
      "reason": "Strong AI CPU demand offset by 2027 supply constraints; material guidance",
-     "impact": 0.2,
+     "impact": 0.19,
      "driver": false
     },
     {
@@ -12269,7 +11992,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "Big Tech AI spending spike vs historical telecom warning; valuation concern",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -12282,7 +12005,7 @@
      "materiality": 3,
      "event": "guidance",
      "reason": "Intel losing AI server CPU share to Nvidia; bets on AI agents for growth",
-     "impact": -0.21,
+     "impact": -0.2,
      "driver": true
     },
     {
@@ -12295,7 +12018,7 @@
      "materiality": 4,
      "event": "guidance",
      "reason": "Intel expects PC weakness into 2027; material forward-looking disclosure",
-     "impact": -0.31,
+     "impact": -0.3,
      "driver": true
     },
     {
@@ -12308,7 +12031,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Intel sovereign AI collaboration announcement for regulated deployments",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -12334,7 +12057,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "Stock decline reflects PC weakness and manufacturing constraints impact",
-     "impact": -0.35,
+     "impact": -0.34,
      "driver": true
     },
     {
@@ -12347,7 +12070,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "PC market collapse expected into 2027; directly impacts Intel's core business",
-     "impact": -0.19,
+     "impact": -0.18,
      "driver": false
     },
     {
@@ -12464,7 +12187,7 @@
      "materiality": 3,
      "event": "earnings",
      "reason": "Stock falls 5% despite strong 78% datacenter growth; mixed signals warrant monitoring",
-     "impact": -0.18,
+     "impact": -0.17,
      "driver": false
     },
     {
@@ -12477,7 +12200,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "AI accelerating chip design cycles threatens Intel's moat",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -12490,7 +12213,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "Tesla reportedly considering Intel as chip backup; potential major customer deal",
-     "impact": 0.15,
+     "impact": 0.14,
      "driver": false
     },
     {
@@ -12529,7 +12252,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Opinion asking if dip is buying opportunity; acknowledges real headwinds",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -12581,7 +12304,7 @@
      "materiality": 5,
      "event": "governance_scandal",
      "reason": "10% equity transfer to US government with shareholder lawsuit alleges coercion.",
-     "impact": -0.2,
+     "impact": -0.19,
      "driver": false
     },
     {
@@ -12646,7 +12369,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "5% decline driven by sector-wide OpenAI revenue concerns, not INTC specific.",
-     "impact": -0.07,
+     "impact": -0.06,
      "driver": false
     },
     {
@@ -12685,7 +12408,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "6% decline from OpenAI revenue miss; broader chip sector contagion.",
-     "impact": -0.07,
+     "impact": -0.06,
      "driver": false
     },
     {
@@ -12737,20 +12460,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "CFO highlights customer-funded foundry investments; constructive for capex model.",
-     "impact": 0.05,
-     "driver": false
-    },
-    {
-     "title": "Intel (INTC) Stock May Trade At A Discount After Foundry Backup Talks",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/intel-intc-stock-may-trade-201405793.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T20:14:05+00:00",
-     "sentiment": -0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Analysis of Intel's valuation and foundry backup strategy; mixed implications",
-     "impact": -0.02,
+     "impact": 0.04,
      "driver": false
     }
    ]
@@ -12759,13 +12469,13 @@
    "ticker": "TSLA",
    "name": "Tesla",
    "sector": "Consumer",
-   "score": 23.6,
-   "prev_score": 24.7,
+   "score": 23.7,
+   "prev_score": 23.9,
    "n_articles": 76,
    "n_scanned": 506,
-   "buzz": 16.7,
-   "price": 376.57,
-   "change_5d": 8.25,
+   "buzz": 16.1,
+   "price": 376.03,
+   "change_5d": 8.09,
    "prices": [
     [
      "2026-09-24",
@@ -13005,25 +12715,25 @@
     ],
     [
      "2026-12-17",
-     376.57
+     376.03
     ]
    ],
    "events": {
     "deal_mna": {
      "count": 29,
-     "impact": -4.55
+     "impact": -4.37
     },
     "other": {
      "count": 15,
-     "impact": -0.86
+     "impact": -0.82
     },
     "product": {
      "count": 20,
-     "impact": 0.63
+     "impact": 0.61
     },
     "macro_sector": {
      "count": 3,
-     "impact": -0.51
+     "impact": -0.49
     },
     "filing_routine": {
      "count": 4,
@@ -13031,11 +12741,11 @@
     },
     "management": {
      "count": 1,
-     "impact": -0.24
+     "impact": -0.23
     },
     "analyst_rating": {
      "count": 1,
-     "impact": -0.35
+     "impact": -0.34
     },
     "guidance": {
      "count": 2,
@@ -13057,7 +12767,7 @@
      "materiality": 5,
      "event": "deal_mna",
      "reason": "TSLA stock fell 4%; analyst signals major valuation gap for merger restart",
-     "impact": -0.67,
+     "impact": -0.65,
      "driver": true
     },
     {
@@ -13070,7 +12780,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Opinion/listicle comparing future returns; speculative, low materiality",
-     "impact": 0.03,
+     "impact": 0.02,
      "driver": false
     },
     {
@@ -13109,7 +12819,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Merger collapse eliminates strategic value proposition for investors",
-     "impact": -0.46,
+     "impact": -0.44,
      "driver": true
     },
     {
@@ -13122,7 +12832,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "BYD outperforming TSLA in China; competitive pressure in key market",
-     "impact": -0.29,
+     "impact": -0.28,
      "driver": false
     },
     {
@@ -13135,7 +12845,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "TSLA stock loss ($60+) reflects SpaceX merger premium unwinding",
-     "impact": -0.45,
+     "impact": -0.44,
      "driver": true
     },
     {
@@ -13174,7 +12884,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "Analyst valuation reassessment post-merger collapse; potential downside risk",
-     "impact": -0.24,
+     "impact": -0.23,
      "driver": false
     },
     {
@@ -13226,7 +12936,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Tesla robotaxi pricing and revenue model; potential shareholder value creation",
-     "impact": 0.1,
+     "impact": 0.09,
      "driver": false
     },
     {
@@ -13239,7 +12949,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "Analyst downside target $300 post-merger collapse; sell recommendation",
-     "impact": -0.31,
+     "impact": -0.3,
      "driver": false
     },
     {
@@ -13265,7 +12975,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "SpaceX-Tesla merger talks ended; massive funding gap threatens Tesla shareholder value",
-     "impact": -0.36,
+     "impact": -0.35,
      "driver": false
     },
     {
@@ -13278,7 +12988,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "Merger delayed not dead framing; potential future deal; investor psychology",
-     "impact": 0.03,
+     "impact": 0.02,
      "driver": false
     },
     {
@@ -13291,7 +13001,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Musk's $3.4T ambition blocked; Tesla investors facing difficult outlook",
-     "impact": -0.31,
+     "impact": -0.3,
      "driver": false
     },
     {
@@ -13304,7 +13014,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Tesla-SpaceX merger talks collapsed; significant strategic development",
-     "impact": -0.3,
+     "impact": -0.29,
      "driver": false
     },
     {
@@ -13317,7 +13027,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Terafab chip fab capacity announcement; potential cost/supply benefits",
-     "impact": 0.17,
+     "impact": 0.16,
      "driver": false
     },
     {
@@ -13330,7 +13040,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "TSLA among big losers in market decline; lacks specific company news",
-     "impact": -0.15,
+     "impact": -0.14,
      "driver": false
     },
     {
@@ -13343,7 +13053,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "SpaceX merger collapse and CFO share sale signal weak confidence",
-     "impact": -0.26,
+     "impact": -0.25,
      "driver": false
     },
     {
@@ -13356,7 +13066,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Robotaxi network business model outlined; potential recurring revenue stream",
-     "impact": 0.19,
+     "impact": 0.18,
      "driver": false
     },
     {
@@ -13382,7 +13092,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "SpaceX merger collapse confirmed; major strategic shift for TSLA",
-     "impact": -0.36,
+     "impact": -0.34,
      "driver": false
     },
     {
@@ -13395,7 +13105,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "Merger talks collapse strains investor confidence in dual stock bets",
-     "impact": -0.22,
+     "impact": -0.21,
      "driver": false
     },
     {
@@ -13408,7 +13118,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Cybercab pricing and subscription model; recurring revenue opportunity highlighted",
-     "impact": 0.16,
+     "impact": 0.15,
      "driver": false
     },
     {
@@ -13421,7 +13131,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Battery chief exit amid supply constraints and merger collapse signals trouble",
-     "impact": -0.24,
+     "impact": -0.23,
      "driver": false
     },
     {
@@ -13434,7 +13144,7 @@
      "materiality": 4,
      "event": "analyst_rating",
      "reason": "Major downgrade on merger collapse; operating margin compression cited",
-     "impact": -0.35,
+     "impact": -0.34,
      "driver": false
     },
     {
@@ -13460,7 +13170,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Major valuation loss $170B; analyst downgrades up to 21% on deal collapse",
-     "impact": -0.19,
+     "impact": -0.18,
      "driver": false
     },
     {
@@ -13473,7 +13183,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "Tesla-SpaceX merger collapse; market reaction; Dow down on this news",
-     "impact": -0.22,
+     "impact": -0.21,
      "driver": false
     },
     {
@@ -13486,7 +13196,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Tesla-SpaceX merger collapse; Nvidia delays 10-Q; major Nasdaq decline driver",
-     "impact": -0.29,
+     "impact": -0.27,
      "driver": false
     },
     {
@@ -13512,7 +13222,7 @@
      "materiality": 3,
      "event": "deal_mna",
      "reason": "SpaceX merger with Tesla shelved; negative catalyst for stock",
-     "impact": -0.18,
+     "impact": -0.17,
      "driver": false
     },
     {
@@ -13538,7 +13248,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "SpaceX-Tesla merger cancellation mentioned; mostly opinion on trading hours",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -13551,7 +13261,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Tesla AI chip production delays; Intel backup plan signals timeline slippage",
-     "impact": -0.15,
+     "impact": -0.14,
      "driver": false
     },
     {
@@ -13577,7 +13287,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "Major story: Tesla-SpaceX merger off table; significant shareholder impact",
-     "impact": -0.27,
+     "impact": -0.26,
      "driver": false
     },
     {
@@ -13707,7 +13417,7 @@
      "materiality": 2,
      "event": "deal_mna",
      "reason": "Reports prediction market odds on Tesla-SpaceX merger; speculative, no confirmed deal",
-     "impact": 0.02,
+     "impact": 0.01,
      "driver": false
     },
     {
@@ -13772,7 +13482,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Technical analysis of stock chart formation; no fundamental news impact",
-     "impact": 0.02,
+     "impact": 0.01,
      "driver": false
     },
     {
@@ -13798,7 +13508,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Year-end recap article summarizing 2026 progress; no new material information",
-     "impact": 0.01,
+     "impact": 0.0,
      "driver": false
     },
     {
@@ -14032,7 +13742,7 @@
      "materiality": 4,
      "event": "deal_mna",
      "reason": "SpaceX merger uncertainty; shareholders disappointed by lack of disclosure",
-     "impact": -0.07,
+     "impact": -0.06,
      "driver": false
     }
    ]
@@ -14041,13 +13751,13 @@
    "ticker": "BA",
    "name": "Boeing",
    "sector": "Industrials",
-   "score": 22.9,
-   "prev_score": 22.9,
-   "n_articles": 27,
+   "score": 22.4,
+   "prev_score": 23.1,
+   "n_articles": 26,
    "n_scanned": 280,
-   "buzz": 6.8,
-   "price": 152.89,
-   "change_5d": -3.26,
+   "buzz": 6.4,
+   "price": 152.2,
+   "change_5d": -3.7,
    "prices": [
     [
      "2026-09-24",
@@ -14287,13 +13997,13 @@
     ],
     [
      "2026-12-17",
-     152.89
+     152.2
     ]
    ],
    "events": {
     "management": {
      "count": 6,
-     "impact": -2.47
+     "impact": -2.37
     },
     "product": {
      "count": 5,
@@ -14309,19 +14019,19 @@
     },
     "legal_regulatory": {
      "count": 1,
-     "impact": -0.29
+     "impact": -0.28
     },
     "guidance": {
      "count": 1,
-     "impact": -0.33
+     "impact": -0.31
     },
     "other": {
      "count": 5,
      "impact": -0.07
     },
     "macro_sector": {
-     "count": 2,
-     "impact": 0.1
+     "count": 1,
+     "impact": 0.03
     }
    },
    "articles": [
@@ -14335,7 +14045,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Layoffs signal production struggles; impacts near-term margins and execution",
-     "impact": -0.34,
+     "impact": -0.33,
      "driver": false
     },
     {
@@ -14348,7 +14058,7 @@
      "materiality": 4,
      "event": "management",
      "reason": "5% workforce reduction directly addresses 737 production crisis; material operational impact",
-     "impact": -0.49,
+     "impact": -0.47,
      "driver": true
     },
     {
@@ -14361,7 +14071,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Cost-cutting risks creating operational problems; creates near-term uncertainty",
-     "impact": -0.31,
+     "impact": -0.3,
      "driver": false
     },
     {
@@ -14387,7 +14097,7 @@
      "materiality": 4,
      "event": "management",
      "reason": "2,500 job cuts amid 737 production shortfalls; material workforce and operational event",
-     "impact": -0.43,
+     "impact": -0.41,
      "driver": false
     },
     {
@@ -14413,7 +14123,7 @@
      "materiality": 4,
      "event": "management",
      "reason": "Manufacturing delays and workforce reduction are significant operational setbacks",
-     "impact": -0.46,
+     "impact": -0.44,
      "driver": true
     },
     {
@@ -14439,7 +14149,7 @@
      "materiality": 4,
      "event": "management",
      "reason": "2,500 redundancy notices in commercial division; material headcount reduction event",
-     "impact": -0.44,
+     "impact": -0.42,
      "driver": true
     },
     {
@@ -14465,7 +14175,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "FedEx orders 16 Boeing 777F freighters with multi-year delivery schedule",
-     "impact": 0.25,
+     "impact": 0.24,
      "driver": false
     },
     {
@@ -14478,7 +14188,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "Jeju Air orders eight Boeing 737-8 aircraft for 2027 delivery",
-     "impact": 0.13,
+     "impact": 0.12,
      "driver": false
     },
     {
@@ -14491,7 +14201,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "Class action lawsuit alleging executive misstatements on 737 capacity, delivery timelines",
-     "impact": -0.29,
+     "impact": -0.28,
      "driver": false
     },
     {
@@ -14504,7 +14214,7 @@
      "materiality": 4,
      "event": "guidance",
      "reason": "Analyst cuts 737 production and free cash flow forecasts; stock retreats",
-     "impact": -0.33,
+     "impact": -0.31,
      "driver": false
     },
     {
@@ -14595,7 +14305,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Stock price movement reporting only; no underlying news or catalyst",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -14621,7 +14331,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "Manufacturing bottlenecks at Wichita threaten 737 Max ramp-up; production delays material",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -14634,7 +14344,7 @@
      "materiality": 4,
      "event": "product",
      "reason": "737 Max production delays in Kansas facility threaten delivery guidance",
-     "impact": -0.13,
+     "impact": -0.12,
      "driver": false
     },
     {
@@ -14662,19 +14372,6 @@
      "reason": "Listicle mentioning BA as defensive stock pick; no specific catalyst or news",
      "impact": 0.01,
      "driver": false
-    },
-    {
-     "title": "China\u2019s New Space Weapon Just Put These 5 U.S. Defense Stocks in the Crosshairs for Massive Growth",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/china-space-weapon-just-put-203548545.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T20:35:48+00:00",
-     "sentiment": 0.6,
-     "materiality": 3,
-     "event": "macro_sector",
-     "reason": "China space weapon may boost U.S. defense stocks including Boeing",
-     "impact": 0.07,
-     "driver": false
     }
    ]
   },
@@ -14682,13 +14379,13 @@
    "ticker": "NVDA",
    "name": "NVIDIA",
    "sector": "Semiconductors",
-   "score": 15.0,
+   "score": 15.5,
    "prev_score": 14.5,
-   "n_articles": 97,
+   "n_articles": 93,
    "n_scanned": 1112,
-   "buzz": 18.6,
-   "price": 136.79,
-   "change_5d": 8.94,
+   "buzz": 17.3,
+   "price": 137.77,
+   "change_5d": 9.72,
    "prices": [
     [
      "2026-09-24",
@@ -14928,29 +14625,29 @@
     ],
     [
      "2026-12-17",
-     136.79
+     137.77
     ]
    ],
    "events": {
     "other": {
      "count": 14,
-     "impact": -0.6
+     "impact": -0.57
     },
     "filing_routine": {
      "count": 12,
-     "impact": -1.66
+     "impact": -1.6
     },
     "macro_sector": {
      "count": 25,
-     "impact": -2.28
+     "impact": -2.19
     },
     "legal_regulatory": {
-     "count": 18,
-     "impact": -2.9
+     "count": 14,
+     "impact": -2.41
     },
     "management": {
      "count": 3,
-     "impact": -0.1
+     "impact": -0.09
     },
     "analyst_rating": {
      "count": 7,
@@ -14958,15 +14655,15 @@
     },
     "deal_mna": {
      "count": 4,
-     "impact": 0.25
+     "impact": 0.24
     },
     "governance_scandal": {
      "count": 10,
-     "impact": -1.88
+     "impact": -1.81
     },
     "product": {
      "count": 4,
-     "impact": -0.14
+     "impact": -0.13
     }
    },
    "articles": [
@@ -15019,7 +14716,7 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "Background on Chinese executive charged with smuggling NVDA chips; reinforces legal risk",
-     "impact": -0.25,
+     "impact": -0.24,
      "driver": false
     },
     {
@@ -15045,7 +14742,7 @@
      "materiality": 4,
      "event": "filing_routine",
      "reason": "NVDA 10-Q contains warnings on export compliance, China sales, neocloud; material risks disclosed",
-     "impact": -0.4,
+     "impact": -0.39,
      "driver": true
     },
     {
@@ -15097,7 +14794,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "Export control violation indictment directly impacts NVDA chip sales to China",
-     "impact": -0.36,
+     "impact": -0.35,
      "driver": true
     },
     {
@@ -15123,7 +14820,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "US charges Chinese executive for smuggling NVDA chips; material export compliance risk",
-     "impact": -0.36,
+     "impact": -0.35,
      "driver": false
     },
     {
@@ -15149,7 +14846,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "Retail investor buying during NVDA selloff; positive sentiment but macro-driven noise",
-     "impact": 0.08,
+     "impact": 0.07,
      "driver": false
     },
     {
@@ -15175,7 +14872,7 @@
      "materiality": 1,
      "event": "analyst_rating",
      "reason": "Opinion piece; Cramer recommends selling NVDA for AMD but lacks fundamental justification",
-     "impact": -0.03,
+     "impact": -0.02,
      "driver": false
     },
     {
@@ -15266,7 +14963,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "Market roundup; NVDA listed among big losers with Nasdaq bearish signal",
-     "impact": -0.11,
+     "impact": -0.1,
      "driver": false
     },
     {
@@ -15305,7 +15002,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "Huang's unrealized loss $81B since October; demonstrates shareholder value destruction",
-     "impact": -0.13,
+     "impact": -0.12,
      "driver": false
     },
     {
@@ -15357,7 +15054,7 @@
      "materiality": 4,
      "event": "governance_scandal",
      "reason": "Board questioned General Counsel resignation over Huang reinstatement; serious governance conflict",
-     "impact": -0.34,
+     "impact": -0.32,
      "driver": false
     },
     {
@@ -15383,7 +15080,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "Export control risk for RTX 5090; potential national security restrictions on products",
-     "impact": -0.29,
+     "impact": -0.28,
      "driver": false
     },
     {
@@ -15396,7 +15093,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "Neocloud capex forecast cut $515B through 2030; major demand headwind for NVDA",
-     "impact": -0.33,
+     "impact": -0.32,
      "driver": false
     },
     {
@@ -15409,7 +15106,7 @@
      "materiality": 5,
      "event": "legal_regulatory",
      "reason": "10-Q delay discloses material internal control weaknesses; stock fell; major governance issue",
-     "impact": -0.22,
+     "impact": -0.21,
      "driver": false
     },
     {
@@ -15435,7 +15132,7 @@
      "materiality": 3,
      "event": "governance_scandal",
      "reason": "NVDA CEO governance controversy and AI slowdown warnings drive Nasdaq down 1.5%",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -15500,7 +15197,7 @@
      "materiality": 4,
      "event": "filing_routine",
      "reason": "NVDA delayed 10-Q filing caused AI sector wipeout; material governance/disclosure issue",
-     "impact": -0.16,
+     "impact": -0.15,
      "driver": false
     },
     {
@@ -15513,7 +15210,7 @@
      "materiality": 5,
      "event": "governance_scandal",
      "reason": "Stock plunged 50%; secret China deal surfaces; board sued over Jensen Huang; multiple crises",
-     "impact": -0.45,
+     "impact": -0.43,
      "driver": true
     },
     {
@@ -15526,7 +15223,7 @@
      "materiality": 2,
      "event": "other",
      "reason": "NVDA mentioned amid long-term outlook discussion; opinion piece on trading hours",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -15552,7 +15249,7 @@
      "materiality": 2,
      "event": "governance_scandal",
      "reason": "Expert panel on NVDA outlook amid CEO Jensen Huang scandals and governance concerns",
-     "impact": -0.13,
+     "impact": -0.12,
      "driver": false
     },
     {
@@ -15591,7 +15288,7 @@
      "materiality": 2,
      "event": "product",
      "reason": "NVDA mentioned; AI threatens traditional chip designer moat; competitive threat",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -15617,7 +15314,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "NVDA mentioned as down on scandal; market roundup focusing on Mag 7 rotation",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -15630,7 +15327,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "NVDA down 6% on Micron downgrade; memory sector weakness affects chip stocks",
-     "impact": -0.13,
+     "impact": -0.12,
      "driver": false
     },
     {
@@ -15695,7 +15392,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "Alibaba shifts AI chip budgets from NVDA to domestic suppliers due to US export controls",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -15708,7 +15405,7 @@
      "materiality": 5,
      "event": "governance_scandal",
      "reason": "NVDA delays quarterly filing over Jensen Huang affair investigation; major governance scandal",
-     "impact": -0.24,
+     "impact": -0.23,
      "driver": false
     },
     {
@@ -15721,7 +15418,7 @@
      "materiality": 5,
      "event": "governance_scandal",
      "reason": "NVDA SEC filing delay investigating Huang affair and policy violation allegations",
-     "impact": -0.24,
+     "impact": -0.23,
      "driver": false
     },
     {
@@ -15734,7 +15431,7 @@
      "materiality": 5,
      "event": "governance_scandal",
      "reason": "NVDA cites material weakness, tone at top problem in Huang probe filing delay explanation",
-     "impact": -0.24,
+     "impact": -0.23,
      "driver": false
     },
     {
@@ -15760,7 +15457,7 @@
      "materiality": 4,
      "event": "filing_routine",
      "reason": "NVDA confirms no prior earnings issues but material weaknesses delay Q3 10-Q filing",
-     "impact": -0.17,
+     "impact": -0.16,
      "driver": false
     },
     {
@@ -15799,7 +15496,7 @@
      "materiality": 3,
      "event": "macro_sector",
      "reason": "NVDA carries AI slowdown risk; negative economic growth scenario threatens demand",
-     "impact": -0.11,
+     "impact": -0.1,
      "driver": false
     },
     {
@@ -15864,7 +15561,7 @@
      "materiality": 1,
      "event": "macro_sector",
      "reason": "Routine tech sector update; NVDA likely included in sector decline but no specific news",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -15916,7 +15613,7 @@
      "materiality": 4,
      "event": "filing_routine",
      "reason": "Delayed 10-Q filing and disappointing OpenAI growth add to anxiety",
-     "impact": -0.16,
+     "impact": -0.15,
      "driver": false
     },
     {
@@ -16059,7 +15756,7 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "Jensen Huang facing continued Washington firestorm post-Senate hearing on affairs",
-     "impact": -0.12,
+     "impact": -0.11,
      "driver": false
     },
     {
@@ -16072,7 +15769,7 @@
      "materiality": 4,
      "event": "macro_sector",
      "reason": "OpenAI revenue miss report crashes AI trade; NVDA heavily exposed",
-     "impact": -0.16,
+     "impact": -0.15,
      "driver": false
     },
     {
@@ -16085,7 +15782,7 @@
      "materiality": 4,
      "event": "filing_routine",
      "reason": "10-Q delay first time since 2006; suggests internal control/governance issues",
-     "impact": -0.16,
+     "impact": -0.15,
      "driver": false
     },
     {
@@ -16163,7 +15860,7 @@
      "materiality": 3,
      "event": "product",
      "reason": "Amazon's new AI chip/model directly competes with NVIDIA offerings",
-     "impact": -0.08,
+     "impact": -0.07,
      "driver": false
     },
     {
@@ -16177,58 +15874,6 @@
      "event": "legal_regulatory",
      "reason": "CEO acknowledges chip smuggling to China in public testimony",
      "impact": -0.07,
-     "driver": false
-    },
-    {
-     "title": "Nvidia admits its chips reach China: What that costs shareholders",
-     "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T22:13:02+00:00",
-     "sentiment": -0.8,
-     "materiality": 4,
-     "event": "legal_regulatory",
-     "reason": "CEO admits chips smuggled to China; direct business/export control impact",
-     "impact": -0.13,
-     "driver": false
-    },
-    {
-     "title": "Jensen Huang\u2019s Senate Hearing Shows Nvidia\u2019s Woes Are Far From Over",
-     "url": "https://finance.yahoo.com/m/ff5a79e3-4a4a-3fb7-b2f4-6a2d93d21dda/jensen-huang%E2%80%99s-senate-hearing.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T21:49:00+00:00",
-     "sentiment": -0.7,
-     "materiality": 3,
-     "event": "legal_regulatory",
-     "reason": "Senate hearing indicates continued Washington regulatory firestorm for NVIDIA",
-     "impact": -0.09,
-     "driver": false
-    },
-    {
-     "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
-     "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T20:11:23+00:00",
-     "sentiment": -0.7,
-     "materiality": 4,
-     "event": "legal_regulatory",
-     "reason": "Senate hearing on chip exports/China risks; stock declined significantly same day",
-     "impact": -0.11,
-     "driver": false
-    },
-    {
-     "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
-     "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-03T18:51:11+00:00",
-     "sentiment": -0.5,
-     "materiality": 3,
-     "event": "legal_regulatory",
-     "reason": "Senate Banking Committee hearing takeaways; regulatory scrutiny on company",
-     "impact": -0.06,
      "driver": false
     }
    ]
