@@ -1,448 +1,18 @@
 {
- "generated_at": "2026-12-22T19:46:20.932219+00:00",
+ "generated_at": "2026-12-23T00:05:26.380645+00:00",
  "method": "Scorer agent: plain math, no AI. Turns analysed articles into a 0-100 News Score.\n\nFor every relevant article in the lookback window:\n    weight = time_decay(age) * source_weight * materiality\n    signal = sum(weight * sentiment) / (sum(weight) + PRIOR_STRENGTH)\n    score  = 50 + 50 * tanh(2 * signal)\n50 = neutral news flow. PRIOR_STRENGTH pulls stocks with only a few articles toward 50,\nso one stray headline can't send a quiet stock to 95.",
  "stocks": [
-  {
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "sector": "Healthcare",
-   "score": 62.2,
-   "prev_score": 83.8,
-   "n_articles": 12,
-   "n_scanned": 367,
-   "buzz": 1.1,
-   "price": 1320.55,
-   "change_5d": -2.0,
-   "prices": [
-    [
-     "2026-09-29",
-     1184.63
-    ],
-    [
-     "2026-09-30",
-     1157.08
-    ],
-    [
-     "2026-10-01",
-     1149.85
-    ],
-    [
-     "2026-10-02",
-     1142.85
-    ],
-    [
-     "2026-10-05",
-     1143.12
-    ],
-    [
-     "2026-10-06",
-     1157.49
-    ],
-    [
-     "2026-10-07",
-     1188.72
-    ],
-    [
-     "2026-10-08",
-     1169.6
-    ],
-    [
-     "2026-10-09",
-     1179.27
-    ],
-    [
-     "2026-10-12",
-     1182.62
-    ],
-    [
-     "2026-10-13",
-     1166.51
-    ],
-    [
-     "2026-10-14",
-     1208.74
-    ],
-    [
-     "2026-10-15",
-     1251.61
-    ],
-    [
-     "2026-10-16",
-     1257.03
-    ],
-    [
-     "2026-10-19",
-     1240.34
-    ],
-    [
-     "2026-10-20",
-     1283.66
-    ],
-    [
-     "2026-10-21",
-     1270.75
-    ],
-    [
-     "2026-10-22",
-     1306.69
-    ],
-    [
-     "2026-10-23",
-     1273.46
-    ],
-    [
-     "2026-10-26",
-     1279.14
-    ],
-    [
-     "2026-10-27",
-     1281.91
-    ],
-    [
-     "2026-10-28",
-     1288.3
-    ],
-    [
-     "2026-10-29",
-     1373.7
-    ],
-    [
-     "2026-10-30",
-     1417.54
-    ],
-    [
-     "2026-11-02",
-     1410.99
-    ],
-    [
-     "2026-11-03",
-     1409.38
-    ],
-    [
-     "2026-11-04",
-     1417.99
-    ],
-    [
-     "2026-11-05",
-     1364.73
-    ],
-    [
-     "2026-11-06",
-     1354.0
-    ],
-    [
-     "2026-11-09",
-     1411.95
-    ],
-    [
-     "2026-11-10",
-     1432.29
-    ],
-    [
-     "2026-11-11",
-     1437.29
-    ],
-    [
-     "2026-11-12",
-     1427.28
-    ],
-    [
-     "2026-11-13",
-     1443.5
-    ],
-    [
-     "2026-11-16",
-     1431.67
-    ],
-    [
-     "2026-11-17",
-     1415.55
-    ],
-    [
-     "2026-11-18",
-     1382.75
-    ],
-    [
-     "2026-11-19",
-     1351.12
-    ],
-    [
-     "2026-11-20",
-     1347.11
-    ],
-    [
-     "2026-11-23",
-     1364.6
-    ],
-    [
-     "2026-11-24",
-     1407.59
-    ],
-    [
-     "2026-11-25",
-     1392.22
-    ],
-    [
-     "2026-11-27",
-     1392.38
-    ],
-    [
-     "2026-11-30",
-     1394.32
-    ],
-    [
-     "2026-12-01",
-     1376.94
-    ],
-    [
-     "2026-12-02",
-     1410.55
-    ],
-    [
-     "2026-12-03",
-     1390.95
-    ],
-    [
-     "2026-12-04",
-     1424.07
-    ],
-    [
-     "2026-12-07",
-     1428.54
-    ],
-    [
-     "2026-12-08",
-     1424.1
-    ],
-    [
-     "2026-12-09",
-     1407.69
-    ],
-    [
-     "2026-12-10",
-     1369.98
-    ],
-    [
-     "2026-12-11",
-     1374.86
-    ],
-    [
-     "2026-12-14",
-     1363.35
-    ],
-    [
-     "2026-12-15",
-     1347.48
-    ],
-    [
-     "2026-12-16",
-     1331.11
-    ],
-    [
-     "2026-12-17",
-     1325.0
-    ],
-    [
-     "2026-12-18",
-     1315.0
-    ],
-    [
-     "2026-12-21",
-     1314.47
-    ],
-    [
-     "2026-12-22",
-     1320.55
-    ]
-   ],
-   "events": {
-    "product": {
-     "count": 7,
-     "impact": 0.31
-    },
-    "other": {
-     "count": 2,
-     "impact": 0.01
-    },
-    "analyst_rating": {
-     "count": 2,
-     "impact": 0.15
-    },
-    "deal_mna": {
-     "count": 1,
-     "impact": 0.05
-    }
-   },
-   "articles": [
-    {
-     "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
-     "url": "https://www.fool.com/investing/2026/12/09/why-shares-in-mbx-biosciences-surged-more-than-60-on-weight-loss-drug-trial-results/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T19:40:51+00:00",
-     "sentiment": -0.4,
-     "materiality": 2,
-     "event": "product",
-     "reason": "MBX obesity drug competitor demonstrates strong trial results; market threat to LLY",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
-     "url": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T17:44:01+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion piece comparing LLY and Novo; lacks specific news or analysis",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d",
-     "url": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-09T17:01:48+00:00",
-     "sentiment": -0.3,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Competitor MBX obesity drug shows strong efficacy; potential market share impact",
-     "impact": -0.03,
-     "driver": false
-    },
-    {
-     "title": "MBX Biosciences Stock Soars 59% as Its Weight-Loss Drug Rivals Zepbound",
-     "url": "https://finance.yahoo.com/m/0bf850fa-b783-39a8-9d7a-cf1bcad5215e/mbx-biosciences-stock-soars.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T16:52:00+00:00",
-     "sentiment": -0.4,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Competitor obesity drug shows strong efficacy; potential market share threat",
-     "impact": -0.04,
-     "driver": false
-    },
-    {
-     "title": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T15:11:20+00:00",
-     "sentiment": 0.6,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Foundayo oral GLP-1 launch success; discusses investor returns from product momentum",
-     "impact": 0.06,
-     "driver": false
-    },
-    {
-     "title": "Eli Lilly Stock Gets a New Billion-Dollar Market Opportunity in China",
-     "url": "https://www.barchart.com/story/news/9207248/eli-lilly-stock-gets-a-new-billion-dollar-market-opportunity-in-china?.tsrc=rss",
-     "source": "barchart.com",
-     "source_type": "news",
-     "date": "2026-12-09T14:15:01+00:00",
-     "sentiment": 0.7,
-     "materiality": 3,
-     "event": "product",
-     "reason": "Major new geographic market opportunity in China for obesity drug; billion-dollar potential",
-     "impact": 0.1,
-     "driver": false
-    },
-    {
-     "title": "Is Lilly Stock Paying You Enough For The Swings?",
-     "url": "https://www.trefis.com/stock/lly/articles/632410/is-lilly-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
-     "source": "trefis.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T12:08:55+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion on stock volatility and portfolio positioning; lacks news substance",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "LLY Targets 4 New Obesity Drug Launches by 2030 to Extend Its Lead",
-     "url": "https://finance.yahoo.com/healthcare/articles/lly-targets-4-obesity-drug-115500368.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T11:55:00+00:00",
-     "sentiment": 0.8,
-     "materiality": 3,
-     "event": "product",
-     "reason": "Four new obesity drug launches planned by 2030; extends competitive moat significantly",
-     "impact": 0.11,
-     "driver": true
-    },
-    {
-     "title": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?",
-     "url": "https://finance.yahoo.com/healthcare/articles/lly-vs-jnj-healthcare-giant-111700827.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T11:17:00+00:00",
-     "sentiment": 0.6,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Analyst comparison favoring LLY over JNJ; opinion-based valuation assessment",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
-     "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
-     "source": "hospitalmanagement.net",
-     "source_type": "news",
-     "date": "2026-12-09T10:52:34+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "LLY-backed Epana raises $118m for autoimmune therapies; demonstrates pipeline expansion",
-     "impact": 0.05,
-     "driver": false
-    },
-    {
-     "title": "Eli Lilly Is Up 43% in a Year. JPMorgan Sees Another 23%",
-     "url": "https://www.tikr.com/blog/eli-lilly-is-up-43-in-a-year-jpmorgan-sees-another-23?ref=yahoofinance&tlnk=yf-261209-rmqc98w5&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-09T10:09:57+00:00",
-     "sentiment": 0.9,
-     "materiality": 3,
-     "event": "analyst_rating",
-     "reason": "JPMorgan raises price target 23%; Retatrutide obesity drug beats competitor Zepbound",
-     "impact": 0.12,
-     "driver": true
-    },
-    {
-     "title": "Eli Lilly's 77-pound breakthrough raises big question",
-     "url": "https://www.thestreet.com/health/eli-lillys-77-pound-breakthrough-raises-a-big-question?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:23:00+00:00",
-     "sentiment": 0.8,
-     "materiality": 4,
-     "event": "product",
-     "reason": "Major clinical breakthrough in weight-loss drug; significant market implications",
-     "impact": 0.13,
-     "driver": true
-    }
-   ]
-  },
   {
    "ticker": "AMD",
    "name": "AMD",
    "sector": "Semiconductors",
-   "score": 60.5,
-   "prev_score": 60.5,
-   "n_articles": 17,
+   "score": 59.9,
+   "prev_score": 60.3,
+   "n_articles": 11,
    "n_scanned": 583,
-   "buzz": 1.4,
-   "price": 472.61,
-   "change_5d": 13.67,
+   "buzz": 1.0,
+   "price": 475.64,
+   "change_5d": 14.39,
    "prices": [
     [
      "2026-09-29",
@@ -682,29 +252,25 @@
     ],
     [
      "2026-12-22",
-     472.61
+     475.64
     ]
    ],
    "events": {
     "analyst_rating": {
-     "count": 3,
+     "count": 2,
      "impact": 0.01
     },
     "other": {
-     "count": 10,
-     "impact": 0.2
+     "count": 7,
+     "impact": 0.17
     },
     "guidance": {
      "count": 1,
-     "impact": 0.16
+     "impact": 0.15
     },
     "management": {
-     "count": 2,
-     "impact": 0.1
-    },
-    "filing_routine": {
      "count": 1,
-     "impact": 0.0
+     "impact": 0.07
     }
    },
    "articles": [
@@ -731,7 +297,7 @@
      "materiality": 3,
      "event": "other",
      "reason": "Major fund (ARK) increases AMD exposure, reduces NVDA",
-     "impact": 0.11,
+     "impact": 0.1,
      "driver": true
     },
     {
@@ -770,7 +336,7 @@
      "materiality": 4,
      "event": "guidance",
      "reason": "80% revenue growth guidance for 2027 from CFO",
-     "impact": 0.16,
+     "impact": 0.15,
      "driver": true
     },
     {
@@ -850,961 +416,423 @@
      "reason": "Stock down 32% from record; potential buying opportunity despite challenges",
      "impact": 0.01,
      "driver": false
-    },
-    {
-     "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-     "url": "https://finance.yahoo.com/technology/articles/amd-announces-executive-appointments-leadership-210500799.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:05:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "management",
-     "reason": "Leadership promotions signal confidence in strategy; modest positive for continuity.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "8-K: Executive / board change",
-     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
-     "source": "SEC EDGAR",
-     "source_type": "sec_filing",
-     "date": "2026-12-08T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "filing_routine",
-     "reason": "Routine SEC filing on executive/board change; administrative disclosure.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T20:37:02+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece comparing AMD to ARM; no material news or recommendation.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/call-advanced-micro-devices-bulls-201039357.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:10:39+00:00",
-     "sentiment": 0.5,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Retrospective on past gains; no new information or forward-looking catalyst.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Cathie Wood Just Bought $7.9 Million of This Red-Hot Chip Stock",
-     "url": "https://finance.yahoo.com/technology/articles/cathie-wood-just-bought-7-200946029.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:09:46+00:00",
-     "sentiment": 0.4,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Institutional buying signal from ARK; modest positive validation of AI thesis.",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Long-Term Signal Flashing For Struggling AMD Stock",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/long-term-signal-flashing-struggling-200308326.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:03:08+00:00",
-     "sentiment": -0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Technical analysis of declining quarterly performance; mildly negative pressure.",
-     "impact": -0.02,
-     "driver": false
     }
    ]
   },
   {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "sector": "Consumer",
-   "score": 57.3,
-   "prev_score": 69.8,
-   "n_articles": 17,
-   "n_scanned": 605,
-   "buzz": 1.1,
-   "price": 272.2,
-   "change_5d": 8.5,
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "sector": "Healthcare",
+   "score": 59.3,
+   "prev_score": 83.5,
+   "n_articles": 11,
+   "n_scanned": 367,
+   "buzz": 0.9,
+   "price": 1321.72,
+   "change_5d": -1.91,
    "prices": [
     [
      "2026-09-29",
-     246.67
+     1184.63
     ],
     [
      "2026-09-30",
-     249.15
+     1157.08
     ],
     [
      "2026-10-01",
-     248.23
+     1149.85
     ],
     [
      "2026-10-02",
-     251.52
+     1142.85
     ],
     [
      "2026-10-05",
-     251.4
+     1143.12
     ],
     [
      "2026-10-06",
-     256.29
+     1157.49
     ],
     [
      "2026-10-07",
-     259.92
+     1188.72
     ],
     [
      "2026-10-08",
-     254.06
+     1169.6
     ],
     [
      "2026-10-09",
-     262.43
+     1179.27
     ],
     [
      "2026-10-12",
-     259.53
+     1182.62
     ],
     [
      "2026-10-13",
-     258.58
+     1166.51
     ],
     [
      "2026-10-14",
-     254.08
+     1208.74
     ],
     [
      "2026-10-15",
-     254.76
+     1251.61
     ],
     [
      "2026-10-16",
-     250.0
+     1257.03
     ],
     [
      "2026-10-19",
-     262.45
+     1240.34
     ],
     [
      "2026-10-20",
-     262.63
+     1283.66
     ],
     [
      "2026-10-21",
-     262.37
+     1270.75
     ],
     [
      "2026-10-22",
-     250.38
+     1306.69
     ],
     [
      "2026-10-23",
-     248.0
+     1273.46
     ],
     [
      "2026-10-26",
-     249.09
+     1279.14
     ],
     [
      "2026-10-27",
-     253.1
+     1281.91
     ],
     [
      "2026-10-28",
-     254.6
+     1288.3
     ],
     [
      "2026-10-29",
-     243.79
+     1373.7
     ],
     [
      "2026-10-30",
-     240.35
+     1417.54
     ],
     [
      "2026-11-02",
-     245.63
+     1410.99
     ],
     [
      "2026-11-03",
-     250.69
+     1409.38
     ],
     [
      "2026-11-04",
-     266.03
+     1417.99
     ],
     [
      "2026-11-05",
-     260.21
+     1364.73
     ],
     [
      "2026-11-06",
-     259.3
+     1354.0
     ],
     [
      "2026-11-09",
-     266.93
+     1411.95
     ],
     [
      "2026-11-10",
-     270.87
+     1432.29
     ],
     [
      "2026-11-11",
-     266.17
+     1437.29
     ],
     [
      "2026-11-12",
-     267.44
+     1427.28
     ],
     [
      "2026-11-13",
-     266.66
+     1443.5
     ],
     [
      "2026-11-16",
-     257.75
+     1431.67
     ],
     [
      "2026-11-17",
-     257.89
+     1415.55
     ],
     [
      "2026-11-18",
-     267.74
+     1382.75
     ],
     [
      "2026-11-19",
-     257.37
+     1351.12
     ],
     [
      "2026-11-20",
-     246.82
+     1347.11
     ],
     [
      "2026-11-23",
-     255.39
+     1364.6
     ],
     [
      "2026-11-24",
-     252.29
+     1407.59
     ],
     [
      "2026-11-25",
-     244.43
+     1392.22
     ],
     [
      "2026-11-27",
-     254.12
+     1392.38
     ],
     [
      "2026-11-30",
-     258.74
+     1394.32
     ],
     [
      "2026-12-01",
-     262.48
+     1376.94
     ],
     [
      "2026-12-02",
-     262.47
+     1410.55
     ],
     [
      "2026-12-03",
-     258.78
+     1390.95
     ],
     [
      "2026-12-04",
-     254.52
+     1424.07
     ],
     [
      "2026-12-07",
-     255.26
+     1428.54
     ],
     [
      "2026-12-08",
-     259.43
+     1424.1
     ],
     [
      "2026-12-09",
-     257.55
+     1407.69
     ],
     [
      "2026-12-10",
-     249.89
+     1369.98
     ],
     [
      "2026-12-11",
-     252.39
+     1374.86
     ],
     [
      "2026-12-14",
-     253.28
+     1363.35
     ],
     [
      "2026-12-15",
-     250.87
+     1347.48
     ],
     [
      "2026-12-16",
-     250.29
+     1331.11
     ],
     [
      "2026-12-17",
-     259.43
+     1325.0
     ],
     [
      "2026-12-18",
-     264.38
+     1315.0
     ],
     [
      "2026-12-21",
-     269.62
+     1314.47
     ],
     [
      "2026-12-22",
-     272.2
+     1321.72
     ]
    ],
    "events": {
     "product": {
-     "count": 5,
-     "impact": 0.18
-    },
-    "deal_mna": {
-     "count": 2,
-     "impact": 0.04
+     "count": 6,
+     "impact": 0.17
     },
     "other": {
-     "count": 5,
-     "impact": 0.03
+     "count": 2,
+     "impact": 0.01
     },
     "analyst_rating": {
      "count": 2,
-     "impact": 0.07
+     "impact": 0.14
     },
-    "macro_sector": {
-     "count": 3,
-     "impact": -0.02
+    "deal_mna": {
+     "count": 1,
+     "impact": 0.04
     }
    },
    "articles": [
     {
-     "title": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
-     "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveils-ai-security-031240551.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-10T03:12:40+00:00",
-     "sentiment": 0.2,
-     "materiality": 1,
+     "title": "Why Shares in MBX Biosciences Surged More Than 60% on Weight-Loss Drug Trial Results",
+     "url": "https://www.fool.com/investing/2026/12/09/why-shares-in-mbx-biosciences-surged-more-than-60-on-weight-loss-drug-trial-results/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T19:40:51+00:00",
+     "sentiment": -0.4,
+     "materiality": 2,
      "event": "product",
-     "reason": "Third-party security tool for AWS; minor product integration news",
+     "reason": "MBX obesity drug competitor demonstrates strong trial results; market threat to LLY",
+     "impact": -0.02,
+     "driver": false
+    },
+    {
+     "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
+     "url": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T17:44:01+00:00",
+     "sentiment": 0.3,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Opinion piece comparing LLY and Novo; lacks specific news or analysis",
      "impact": 0.01,
      "driver": false
     },
     {
-     "title": "Tech giant that warned about your passwords now sells the fix",
-     "url": "https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-10T02:47:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "deal_mna",
-     "reason": "IBM and AWS partner on cybersecurity; potential service expansion",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
-     "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-10T02:17:00+00:00",
-     "sentiment": 0.4,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Grocery expansion threatens Walmart, Costco; competitive positioning",
-     "impact": 0.04,
-     "driver": false
-    },
-    {
-     "title": "Is Amazon Stock a Buy After AWS re:Invent?",
-     "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-10T01:02:02+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "product",
-     "reason": "AWS re:Invent AI chip launch positive; $13B debt raise neutral",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/77-conviction-5-stocks-billionaire-225605428.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T22:56:05+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Portfolio holding profile; Amazon mentioned among billionaire's holdings",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
-     "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+     "title": "MBX Biosciences Soars 59% on Obesity Trial Results: CEO Says Data \u201cExceeded the Ambitious Target Profile\u201d",
+     "url": "https://www.tikr.com/blog/mbx-biosciences-soars-59-on-obesity-trial-results-ceo-says-data-exceeded-the-ambitious-target-profile?ref=yahoofinance&tlnk=yf-261209-64hqfvmr&.tsrc=rss",
      "source": "tikr.com",
      "source_type": "news",
-     "date": "2026-12-09T20:50:27+00:00",
-     "sentiment": 0.5,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Historical performance comparison; illustrative only, no news",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
-     "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-09T19:23:08+00:00",
-     "sentiment": -0.2,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion: analyst prefers MSFT over Amazon through 2027",
-     "impact": -0.01,
-     "driver": false
-    },
-    {
-     "title": "Forget Diversification: Dev Kantesaria Bets Billions on Just These 5 \u201cCompounding Machines\u201d",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/forget-diversification-dev-kantesaria-bets-190131115.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T19:01:31+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Portfolio strategy profile; Amazon one of five holdings mentioned",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
-     "url": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T19:01:04+00:00",
-     "sentiment": 0.2,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion: stock down but still a buy; subjective valuation guidance",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-gives-big-tech-190007643.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T19:00:07+00:00",
-     "sentiment": -0.2,
+     "date": "2026-12-09T17:01:48+00:00",
+     "sentiment": -0.3,
      "materiality": 2,
-     "event": "macro_sector",
-     "reason": "Michael Burry: AI spending may decline in 3 years; risk to tech valuations",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
-     "url": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T18:46:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "macro_sector",
-     "reason": "Autonomous delivery market forecast; Amazon one of many profiled",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund\u2019s Gain Today",
-     "url": "https://247wallst.com/investing/etf/2026/12/09/chewy-is-only-3-of-this-online-retail-etf-it-drove-most-of-the-funds-gain-today/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T17:53:30+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "ETF performance commentary; Amazon mentioned but Chewy drove gains",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Deutsche Bank says AWS is reasserting its AI edge",
-     "url": "https://www.thestreet.com/investing/stocks/deutsche-bank-says-aws-is-reasserting-its-ai-edge?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:17:00+00:00",
-     "sentiment": 0.7,
-     "materiality": 3,
-     "event": "analyst_rating",
-     "reason": "Deutsche Bank Buy rating and $325 target cite AWS AI competitive advantage",
-     "impact": 0.08,
-     "driver": true
-    },
-    {
-     "title": "Amazon.com (AMZN), What Is Behind The Fresh Attention?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-behind-fresh-211144023.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:11:44+00:00",
-     "sentiment": 0.5,
-     "materiality": 3,
      "event": "product",
-     "reason": "Grocery expansion to 3000 cities expands addressable market; strategic growth move",
-     "impact": 0.06,
-     "driver": true
+     "reason": "Competitor MBX obesity drug shows strong efficacy; potential market share impact",
+     "impact": -0.03,
+     "driver": false
     },
     {
-     "title": "Inside the $10B funding round for Jeff Bezos\u2019 Blue Origin \u2013 and the big names backing it",
-     "url": "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing?.tsrc=rss",
-     "source": "foxbusiness.com",
+     "title": "MBX Biosciences Stock Soars 59% as Its Weight-Loss Drug Rivals Zepbound",
+     "url": "https://finance.yahoo.com/m/0bf850fa-b783-39a8-9d7a-cf1bcad5215e/mbx-biosciences-stock-soars.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-08T21:08:03+00:00",
-     "sentiment": 0.3,
+     "date": "2026-12-09T16:52:00+00:00",
+     "sentiment": -0.4,
      "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Blue Origin $10B funding; Amazon backs venture but not core business impact",
-     "impact": 0.02,
+     "event": "product",
+     "reason": "Competitor obesity drug shows strong efficacy; potential market share threat",
+     "impact": -0.04,
      "driver": false
     },
     {
-     "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
-     "url": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
+     "title": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-08T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "macro_sector",
-     "reason": "Market forecast including AWS; Amazon one of many players mentioned",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Amazon Stock Climbs as Same-Day Grocery Delivery Expands to 3,000 U.S. Cities",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-climbs-same-day-201010837.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:10:10+00:00",
+     "date": "2026-12-09T15:11:20+00:00",
      "sentiment": 0.6,
      "materiality": 2,
      "event": "product",
-     "reason": "Stock move tied to grocery expansion; reiterates growth in Fresh delivery segment",
+     "reason": "Foundayo oral GLP-1 launch success; discusses investor returns from product momentum",
      "impact": 0.05,
-     "driver": true
-    }
-   ]
-  },
-  {
-   "ticker": "V",
-   "name": "Visa",
-   "sector": "Financials",
-   "score": 55.4,
-   "prev_score": 64.9,
-   "n_articles": 8,
-   "n_scanned": 334,
-   "buzz": 0.6,
-   "price": 436.91,
-   "change_5d": 4.76,
-   "prices": [
-    [
-     "2026-09-29",
-     365.88
-    ],
-    [
-     "2026-09-30",
-     359.33
-    ],
-    [
-     "2026-10-01",
-     359.85
-    ],
-    [
-     "2026-10-02",
-     360.66
-    ],
-    [
-     "2026-10-05",
-     369.71
-    ],
-    [
-     "2026-10-06",
-     370.64
-    ],
-    [
-     "2026-10-07",
-     372.1
-    ],
-    [
-     "2026-10-08",
-     375.1
-    ],
-    [
-     "2026-10-09",
-     385.45
-    ],
-    [
-     "2026-10-12",
-     389.27
-    ],
-    [
-     "2026-10-13",
-     396.06
-    ],
-    [
-     "2026-10-14",
-     391.43
-    ],
-    [
-     "2026-10-15",
-     399.75
-    ],
-    [
-     "2026-10-16",
-     402.61
-    ],
-    [
-     "2026-10-19",
-     402.92
-    ],
-    [
-     "2026-10-20",
-     406.57
-    ],
-    [
-     "2026-10-21",
-     407.85
-    ],
-    [
-     "2026-10-22",
-     414.34
-    ],
-    [
-     "2026-10-23",
-     407.92
-    ],
-    [
-     "2026-10-26",
-     404.16
-    ],
-    [
-     "2026-10-27",
-     401.86
-    ],
-    [
-     "2026-10-28",
-     400.6
-    ],
-    [
-     "2026-10-29",
-     410.54
-    ],
-    [
-     "2026-10-30",
-     413.59
-    ],
-    [
-     "2026-11-02",
-     425.51
-    ],
-    [
-     "2026-11-03",
-     420.42
-    ],
-    [
-     "2026-11-04",
-     436.57
-    ],
-    [
-     "2026-11-05",
-     422.59
-    ],
-    [
-     "2026-11-06",
-     422.65
-    ],
-    [
-     "2026-11-09",
-     422.16
-    ],
-    [
-     "2026-11-10",
-     423.0
-    ],
-    [
-     "2026-11-11",
-     425.55
-    ],
-    [
-     "2026-11-12",
-     420.31
-    ],
-    [
-     "2026-11-13",
-     425.76
-    ],
-    [
-     "2026-11-16",
-     426.46
-    ],
-    [
-     "2026-11-17",
-     416.77
-    ],
-    [
-     "2026-11-18",
-     415.22
-    ],
-    [
-     "2026-11-19",
-     402.25
-    ],
-    [
-     "2026-11-20",
-     401.87
-    ],
-    [
-     "2026-11-23",
-     409.4
-    ],
-    [
-     "2026-11-24",
-     416.78
-    ],
-    [
-     "2026-11-25",
-     424.39
-    ],
-    [
-     "2026-11-27",
-     429.56
-    ],
-    [
-     "2026-11-30",
-     428.75
-    ],
-    [
-     "2026-12-01",
-     424.97
-    ],
-    [
-     "2026-12-02",
-     433.11
-    ],
-    [
-     "2026-12-03",
-     430.33
-    ],
-    [
-     "2026-12-04",
-     430.97
-    ],
-    [
-     "2026-12-07",
-     433.56
-    ],
-    [
-     "2026-12-08",
-     437.47
-    ],
-    [
-     "2026-12-09",
-     439.72
-    ],
-    [
-     "2026-12-10",
-     430.51
-    ],
-    [
-     "2026-12-11",
-     429.4
-    ],
-    [
-     "2026-12-14",
-     428.69
-    ],
-    [
-     "2026-12-15",
-     417.06
-    ],
-    [
-     "2026-12-16",
-     418.96
-    ],
-    [
-     "2026-12-17",
-     423.64
-    ],
-    [
-     "2026-12-18",
-     428.21
-    ],
-    [
-     "2026-12-21",
-     432.7
-    ],
-    [
-     "2026-12-22",
-     436.91
-    ]
-   ],
-   "events": {
-    "other": {
-     "count": 3,
-     "impact": 0.1
-    },
-    "product": {
-     "count": 2,
-     "impact": 0.06
-    },
-    "legal_regulatory": {
-     "count": 1,
-     "impact": -0.02
-    },
-    "analyst_rating": {
-     "count": 2,
-     "impact": 0.05
-    }
-   },
-   "articles": [
-    {
-     "title": "Here\u2019s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T23:01:23+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Listicle mentioning V in billionaire portfolio. Trivial, opinion-based.",
-     "impact": 0.02,
      "driver": false
     },
     {
-     "title": "Visa (V) Stock Looks Near Fair Value Today",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
+     "title": "Eli Lilly Stock Gets a New Billion-Dollar Market Opportunity in China",
+     "url": "https://www.barchart.com/story/news/9207248/eli-lilly-stock-gets-a-new-billion-dollar-market-opportunity-in-china?.tsrc=rss",
+     "source": "barchart.com",
      "source_type": "news",
-     "date": "2026-12-09T17:11:28+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion piece on V valuation relative to capital returns. Not material.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Visa (V) Powers New AI Agent Payments Layer",
-     "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T16:10:07+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "V partners on AI payments layer. New product initiative, early-stage.",
-     "impact": 0.05,
-     "driver": true
-    },
-    {
-     "title": "Visa CEO rips card rate cap idea",
-     "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/?.tsrc=rss",
-     "source": "paymentsdive.com",
-     "source_type": "news",
-     "date": "2026-12-09T14:36:00+00:00",
-     "sentiment": -0.2,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "V CEO opposes card rate cap; regulatory risk but position statement.",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
-     "url": "https://www.marketbeat.com/instant-alerts/event-visa-ceo-us-payment-volume-up-10-as-consumer-spending-holds-firm-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "source": "marketbeat.com",
-     "source_type": "news",
-     "date": "2026-12-08T23:12:10+00:00",
+     "date": "2026-12-09T14:15:01+00:00",
      "sentiment": 0.7,
      "materiality": 3,
-     "event": "other",
-     "reason": "CEO confirms 10% U.S. payment volume growth; resilient consumer spending signals strength",
+     "event": "product",
+     "reason": "Major new geographic market opportunity in China for obesity drug; billion-dollar potential",
      "impact": 0.09,
      "driver": true
     },
     {
-     "title": "Visa's Dan Roesbery on Stablecoins, Open USD and the Future of Money Movement",
-     "url": "https://finance.yahoo.com/video/visas-dan-roesbery-stablecoins-open-201554026.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:15:54+00:00",
-     "sentiment": 0.2,
-     "materiality": 2,
-     "event": "product",
-     "reason": "V advancing stablecoin strategy, shifting to execution. Strategic progress.",
-     "impact": 0.02,
+     "title": "Is Lilly Stock Paying You Enough For The Swings?",
+     "url": "https://www.trefis.com/stock/lly/articles/632410/is-lilly-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss",
+     "source": "trefis.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T12:08:55+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Opinion on stock volatility and portfolio positioning; lacks news substance",
+     "impact": 0.0,
      "driver": false
     },
     {
-     "title": "Fintech stock picks: Intuit, Visa and Mastercard compared on fundamentals",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/fintech-stock-picks-intuit-visa-201109346.html?.tsrc=rss",
+     "title": "LLY Targets 4 New Obesity Drug Launches by 2030 to Extend Its Lead",
+     "url": "https://finance.yahoo.com/healthcare/articles/lly-targets-4-obesity-drug-115500368.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-08T20:11:09+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "analyst_rating",
-     "reason": "Analyst comparison favors payment networks; Visa noted as resilient fintech pick",
-     "impact": 0.04,
+     "date": "2026-12-09T11:55:00+00:00",
+     "sentiment": 0.8,
+     "materiality": 3,
+     "event": "product",
+     "reason": "Four new obesity drug launches planned by 2030; extends competitive moat significantly",
+     "impact": 0.11,
      "driver": true
     },
     {
-     "title": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html?.tsrc=rss",
+     "title": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?",
+     "url": "https://finance.yahoo.com/healthcare/articles/lly-vs-jnj-healthcare-giant-111700827.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-08T20:10:27+00:00",
-     "sentiment": 0.3,
+     "date": "2026-12-09T11:17:00+00:00",
+     "sentiment": 0.6,
      "materiality": 1,
      "event": "analyst_rating",
-     "reason": "Pairs trade analysis; mixed verdict on valuation relative to Mastercard",
-     "impact": 0.01,
+     "reason": "Analyst comparison favoring LLY over JNJ; opinion-based valuation assessment",
+     "impact": 0.03,
      "driver": false
+    },
+    {
+     "title": "Lilly-backed Epana raises $118m to develop autoimmune disease therapies",
+     "url": "https://www.hospitalmanagement.net/news/epana-118m-develop-autoimmune-disease/?.tsrc=rss",
+     "source": "hospitalmanagement.net",
+     "source_type": "news",
+     "date": "2026-12-09T10:52:34+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "deal_mna",
+     "reason": "LLY-backed Epana raises $118m for autoimmune therapies; demonstrates pipeline expansion",
+     "impact": 0.04,
+     "driver": false
+    },
+    {
+     "title": "Eli Lilly Is Up 43% in a Year. JPMorgan Sees Another 23%",
+     "url": "https://www.tikr.com/blog/eli-lilly-is-up-43-in-a-year-jpmorgan-sees-another-23?ref=yahoofinance&tlnk=yf-261209-rmqc98w5&.tsrc=rss",
+     "source": "tikr.com",
+     "source_type": "news",
+     "date": "2026-12-09T10:09:57+00:00",
+     "sentiment": 0.9,
+     "materiality": 3,
+     "event": "analyst_rating",
+     "reason": "JPMorgan raises price target 23%; Retatrutide obesity drug beats competitor Zepbound",
+     "impact": 0.12,
+     "driver": true
     }
    ]
   },
@@ -1812,13 +840,13 @@
    "ticker": "JPM",
    "name": "JPMorgan Chase",
    "sector": "Financials",
-   "score": 55.1,
-   "prev_score": 60.1,
-   "n_articles": 11,
+   "score": 52.9,
+   "prev_score": 60.0,
+   "n_articles": 8,
    "n_scanned": 415,
-   "buzz": 0.9,
-   "price": 307.51,
-   "change_5d": 5.89,
+   "buzz": 0.7,
+   "price": 307.5,
+   "change_5d": 5.88,
    "prices": [
     [
      "2026-09-29",
@@ -2058,33 +1086,25 @@
     ],
     [
      "2026-12-22",
-     307.51
+     307.5
     ]
    ],
    "events": {
     "macro_sector": {
      "count": 5,
-     "impact": 0.14
+     "impact": 0.13
     },
     "guidance": {
      "count": 1,
      "impact": -0.04
     },
     "legal_regulatory": {
-     "count": 2,
-     "impact": 0.04
+     "count": 1,
+     "impact": -0.02
     },
     "product": {
      "count": 1,
      "impact": 0.04
-    },
-    "other": {
-     "count": 1,
-     "impact": 0.01
-    },
-    "capital_return": {
-     "count": 1,
-     "impact": 0.02
     }
    },
    "articles": [
@@ -2138,7 +1158,7 @@
      "event": "guidance",
      "reason": "JPM raises 2027 expense guidance above preliminary view; cost headwind",
      "impact": -0.04,
-     "driver": false
+     "driver": true
     },
     {
      "title": "Jamie Dimon says JPMorgan\u2019s outage was its own mistake\u2014and warns the AI security rush will bring 10 times more errors",
@@ -2191,1148 +1211,6 @@
      "reason": "JPM investment banking outlook positive for 2027 dealmaking; sector favorable",
      "impact": 0.03,
      "driver": false
-    },
-    {
-     "title": "Jamie Dimon Bet Half His Money on One Bank Stock in 2000 After He Was Fired at 42. The $57 Million Stake Is Now Worth More Than $800 Million, and at 67 He Began to Sell",
-     "url": "https://247wallst.com/investing/2026/12/08/jamie-dimon-bet-half-his-money-on-one-bank-stock-in-2000-after-he-was-fired-at-42-the-57-million-stake-is-now-worth-more-than-800-million-and-at-67-he-began-to-sell/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T22:23:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Profile of Dimon's personal shareholding, not material corporate news",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "JPMorganChase Declares Common Stock Dividend",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-declares-common-stock-dividend-213000582.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:30:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "capital_return",
-     "reason": "Routine quarterly dividend declaration, positive for shareholders",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "JPMorgan Says It Found No Evidence of Alleged Data Leak. Jamie Dimon Has Bigger Tech Worries.",
-     "url": "https://finance.yahoo.com/m/b622a60d-f203-3b38-93e1-df1e10da8c97/jpmorgan-says-it-found-no.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:22:00+00:00",
-     "sentiment": 0.5,
-     "materiality": 3,
-     "event": "legal_regulatory",
-     "reason": "No data leak found; resolves security concern, CEO addresses cyber risks",
-     "impact": 0.06,
-     "driver": true
-    }
-   ]
-  },
-  {
-   "ticker": "DIS",
-   "name": "Disney",
-   "sector": "Communication",
-   "score": 53.6,
-   "prev_score": 59.7,
-   "n_articles": 5,
-   "n_scanned": 216,
-   "buzz": 0.3,
-   "price": 131.9,
-   "change_5d": 1.68,
-   "prices": [
-    [
-     "2026-09-29",
-     105.41
-    ],
-    [
-     "2026-09-30",
-     104.9
-    ],
-    [
-     "2026-10-01",
-     101.33
-    ],
-    [
-     "2026-10-02",
-     102.19
-    ],
-    [
-     "2026-10-05",
-     103.61
-    ],
-    [
-     "2026-10-06",
-     104.03
-    ],
-    [
-     "2026-10-07",
-     104.75
-    ],
-    [
-     "2026-10-08",
-     107.02
-    ],
-    [
-     "2026-10-09",
-     108.05
-    ],
-    [
-     "2026-10-12",
-     108.49
-    ],
-    [
-     "2026-10-13",
-     108.58
-    ],
-    [
-     "2026-10-14",
-     108.99
-    ],
-    [
-     "2026-10-15",
-     110.68
-    ],
-    [
-     "2026-10-16",
-     110.59
-    ],
-    [
-     "2026-10-19",
-     109.59
-    ],
-    [
-     "2026-10-20",
-     111.67
-    ],
-    [
-     "2026-10-21",
-     111.83
-    ],
-    [
-     "2026-10-22",
-     113.13
-    ],
-    [
-     "2026-10-23",
-     112.52
-    ],
-    [
-     "2026-10-26",
-     110.4
-    ],
-    [
-     "2026-10-27",
-     110.23
-    ],
-    [
-     "2026-10-28",
-     109.04
-    ],
-    [
-     "2026-10-29",
-     110.91
-    ],
-    [
-     "2026-10-30",
-     110.94
-    ],
-    [
-     "2026-11-02",
-     113.11
-    ],
-    [
-     "2026-11-03",
-     114.18
-    ],
-    [
-     "2026-11-04",
-     118.95
-    ],
-    [
-     "2026-11-05",
-     117.22
-    ],
-    [
-     "2026-11-06",
-     116.75
-    ],
-    [
-     "2026-11-09",
-     119.12
-    ],
-    [
-     "2026-11-10",
-     119.21
-    ],
-    [
-     "2026-11-11",
-     119.65
-    ],
-    [
-     "2026-11-12",
-     118.23
-    ],
-    [
-     "2026-11-13",
-     118.97
-    ],
-    [
-     "2026-11-16",
-     118.7
-    ],
-    [
-     "2026-11-17",
-     116.94
-    ],
-    [
-     "2026-11-18",
-     122.36
-    ],
-    [
-     "2026-11-19",
-     120.25
-    ],
-    [
-     "2026-11-20",
-     117.98
-    ],
-    [
-     "2026-11-23",
-     120.27
-    ],
-    [
-     "2026-11-24",
-     122.51
-    ],
-    [
-     "2026-11-25",
-     125.6
-    ],
-    [
-     "2026-11-27",
-     127.24
-    ],
-    [
-     "2026-11-30",
-     128.59
-    ],
-    [
-     "2026-12-01",
-     130.98
-    ],
-    [
-     "2026-12-02",
-     131.35
-    ],
-    [
-     "2026-12-03",
-     129.95
-    ],
-    [
-     "2026-12-04",
-     130.03
-    ],
-    [
-     "2026-12-07",
-     132.94
-    ],
-    [
-     "2026-12-08",
-     133.07
-    ],
-    [
-     "2026-12-09",
-     133.17
-    ],
-    [
-     "2026-12-10",
-     132.41
-    ],
-    [
-     "2026-12-11",
-     131.7
-    ],
-    [
-     "2026-12-14",
-     132.21
-    ],
-    [
-     "2026-12-15",
-     129.72
-    ],
-    [
-     "2026-12-16",
-     126.24
-    ],
-    [
-     "2026-12-17",
-     126.37
-    ],
-    [
-     "2026-12-18",
-     129.12
-    ],
-    [
-     "2026-12-21",
-     130.73
-    ],
-    [
-     "2026-12-22",
-     131.9
-    ]
-   ],
-   "events": {
-    "other": {
-     "count": 2,
-     "impact": 0.04
-    },
-    "management": {
-     "count": 1,
-     "impact": 0.03
-    },
-    "product": {
-     "count": 1,
-     "impact": 0.04
-    },
-    "filing_routine": {
-     "count": 1,
-     "impact": 0.01
-    }
-   },
-   "articles": [
-    {
-     "title": "Netflix\u2019s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
-     "url": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T15:45:26+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Netflix downturn mentioned as positive for Disney and Spotify competitors.",
-     "impact": 0.02,
-     "driver": true
-    },
-    {
-     "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
-     "url": "https://finance.yahoo.com/m/4723fe8f-96d7-35dd-8db1-a5be1d84b512/6-dow-giants-quietly-turn.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T13:04:58+00:00",
-     "sentiment": 0.4,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Disney highlighted as profit leader in Dow group; mildly positive commentary.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T02:07:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "management",
-     "reason": "Doug McMillon joins board as Audit Committee member; moderate positive governance signal.",
-     "impact": 0.03,
-     "driver": true
-    },
-    {
-     "title": "Your TV Remote Wants a Promotion to Shopping Cart : Disney\u2019s Lauren Boros",
-     "url": "https://www.beet.tv/2026/12/your-tv-remote-wants-a-promotion-to-shopping-cart-disneys-lauren-boros.html?.tsrc=rss",
-     "source": "beet.tv",
-     "source_type": "news",
-     "date": "2026-12-08T22:52:06+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "DIS exploring remote control shopping integration; early-stage product innovation",
-     "impact": 0.04,
-     "driver": true
-    },
-    {
-     "title": "Walt Disney (DIS) Outpaces Stock Market Gains: What You Should Know",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-outpaces-stock-214502338.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:45:02+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "filing_routine",
-     "reason": "Stock price movement reporting; no news catalyst or fundamental change",
-     "impact": 0.01,
-     "driver": false
-    }
-   ]
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple",
-   "sector": "Technology",
-   "score": 52.9,
-   "prev_score": 55.9,
-   "n_articles": 10,
-   "n_scanned": 529,
-   "buzz": 0.7,
-   "price": 341.88,
-   "change_5d": 4.33,
-   "prices": [
-    [
-     "2026-09-29",
-     329.4
-    ],
-    [
-     "2026-09-30",
-     333.02
-    ],
-    [
-     "2026-10-01",
-     330.32
-    ],
-    [
-     "2026-10-02",
-     333.69
-    ],
-    [
-     "2026-10-05",
-     332.89
-    ],
-    [
-     "2026-10-06",
-     333.63
-    ],
-    [
-     "2026-10-07",
-     336.67
-    ],
-    [
-     "2026-10-08",
-     340.42
-    ],
-    [
-     "2026-10-09",
-     336.64
-    ],
-    [
-     "2026-10-12",
-     340.97
-    ],
-    [
-     "2026-10-13",
-     341.27
-    ],
-    [
-     "2026-10-14",
-     342.96
-    ],
-    [
-     "2026-10-15",
-     342.0
-    ],
-    [
-     "2026-10-16",
-     343.46
-    ],
-    [
-     "2026-10-19",
-     342.94
-    ],
-    [
-     "2026-10-20",
-     339.5
-    ],
-    [
-     "2026-10-21",
-     343.99
-    ],
-    [
-     "2026-10-22",
-     348.22
-    ],
-    [
-     "2026-10-23",
-     347.73
-    ],
-    [
-     "2026-10-26",
-     343.91
-    ],
-    [
-     "2026-10-27",
-     347.1
-    ],
-    [
-     "2026-10-28",
-     343.83
-    ],
-    [
-     "2026-10-29",
-     348.91
-    ],
-    [
-     "2026-10-30",
-     344.63
-    ],
-    [
-     "2026-11-02",
-     338.32
-    ],
-    [
-     "2026-11-03",
-     331.9
-    ],
-    [
-     "2026-11-04",
-     349.51
-    ],
-    [
-     "2026-11-05",
-     344.17
-    ],
-    [
-     "2026-11-06",
-     342.37
-    ],
-    [
-     "2026-11-09",
-     350.69
-    ],
-    [
-     "2026-11-10",
-     348.51
-    ],
-    [
-     "2026-11-11",
-     355.63
-    ],
-    [
-     "2026-11-12",
-     354.88
-    ],
-    [
-     "2026-11-13",
-     356.27
-    ],
-    [
-     "2026-11-16",
-     352.78
-    ],
-    [
-     "2026-11-17",
-     351.91
-    ],
-    [
-     "2026-11-18",
-     352.45
-    ],
-    [
-     "2026-11-19",
-     349.21
-    ],
-    [
-     "2026-11-20",
-     342.56
-    ],
-    [
-     "2026-11-23",
-     349.08
-    ],
-    [
-     "2026-11-24",
-     354.07
-    ],
-    [
-     "2026-11-25",
-     355.58
-    ],
-    [
-     "2026-11-27",
-     358.54
-    ],
-    [
-     "2026-11-30",
-     354.0
-    ],
-    [
-     "2026-12-01",
-     351.19
-    ],
-    [
-     "2026-12-02",
-     350.95
-    ],
-    [
-     "2026-12-03",
-     346.85
-    ],
-    [
-     "2026-12-04",
-     345.87
-    ],
-    [
-     "2026-12-07",
-     349.46
-    ],
-    [
-     "2026-12-08",
-     354.05
-    ],
-    [
-     "2026-12-09",
-     352.27
-    ],
-    [
-     "2026-12-10",
-     341.43
-    ],
-    [
-     "2026-12-11",
-     338.65
-    ],
-    [
-     "2026-12-14",
-     332.67
-    ],
-    [
-     "2026-12-15",
-     327.68
-    ],
-    [
-     "2026-12-16",
-     326.57
-    ],
-    [
-     "2026-12-17",
-     328.73
-    ],
-    [
-     "2026-12-18",
-     337.76
-    ],
-    [
-     "2026-12-21",
-     342.01
-    ],
-    [
-     "2026-12-22",
-     341.88
-    ]
-   ],
-   "events": {
-    "legal_regulatory": {
-     "count": 3,
-     "impact": -0.04
-    },
-    "analyst_rating": {
-     "count": 1,
-     "impact": 0.0
-    },
-    "management": {
-     "count": 1,
-     "impact": 0.0
-    },
-    "other": {
-     "count": 3,
-     "impact": 0.04
-    },
-    "product": {
-     "count": 2,
-     "impact": 0.11
-    }
-   },
-   "articles": [
-    {
-     "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T20:41:55+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "EU appeal hearing; AAPL argues no credible harm found.",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
-     "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T19:05:01+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece on valuation; no new material facts.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T18:17:36+00:00",
-     "sentiment": -0.6,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "EU fine appeal hearing; material but familiar issue, modest risk.",
-     "impact": -0.06,
-     "driver": true
-    },
-    {
-     "title": "Apple's iPhone $250M settlement claim deadline is coming up",
-     "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
-     "source": "usatoday.com",
-     "source_type": "news",
-     "date": "2026-12-09T17:01:04+00:00",
-     "sentiment": -0.3,
-     "materiality": 1,
-     "event": "legal_regulatory",
-     "reason": "Class action settlement deadline; already reserved, low impact.",
-     "impact": -0.01,
-     "driver": false
-    },
-    {
-     "title": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-behind-fresh-attention-231923640.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T23:19:23+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "management",
-     "reason": "AAPL appoints regional marketing head; routine personnel announcement.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Apple Stock Holds Tight In Buy Zone During Holiday Shopping Season",
-     "url": "https://finance.yahoo.com/m/462f26e5-0e9c-335c-88a9-d8b26895ca8b/apple-stock-holds-tight-in.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:12:29+00:00",
-     "sentiment": 0.4,
-     "materiality": 2,
-     "event": "other",
-     "reason": "AAPL near all-time high; analysts expect strong holiday sales.",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "\u201cDo You Really Need an iPhone Anymore?\u201d Asks M.G. Siegler. Apple Is Weighing an App Store for AI Agents",
-     "url": "https://www.tikr.com/blog/do-you-really-need-an-iphone-anymore-asks-m-g-siegler-apple-is-weighing-an-app-store-for-ai-agents?ref=yahoofinance&tlnk=yf-261208-mqm64mvg&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:05:37+00:00",
-     "sentiment": 0.5,
-     "materiality": 3,
-     "event": "product",
-     "reason": "AAPL considering AI agent app store to protect $20B+ App Store revenue.",
-     "impact": 0.06,
-     "driver": true
-    },
-    {
-     "title": "Market Chatter: Apple Pushing to Introduce Robotic HomeView Next Year",
-     "url": "https://finance.yahoo.com/technology/articles/market-chatter-apple-pushing-introduce-205143637.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:51:43+00:00",
-     "sentiment": 0.4,
-     "materiality": 3,
-     "event": "product",
-     "reason": "AAPL pushing robotic HomeView smart display for 2027; new product category.",
-     "impact": 0.05,
-     "driver": true
-    },
-    {
-     "title": "Do Options Traders Know Something About Apple Stock We Don't?",
-     "url": "https://finance.yahoo.com/markets/options/articles/options-traders-know-something-apple-203300969.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:33:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Options market commentary; speculative analysis without concrete news.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-     "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:00:51+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "AAPL lifted Trump's portfolio in 2026; personal holding commentary.",
-     "impact": 0.01,
-     "driver": false
-    }
-   ]
-  },
-  {
-   "ticker": "XOM",
-   "name": "ExxonMobil",
-   "sector": "Energy",
-   "score": 52.6,
-   "prev_score": 55.4,
-   "n_articles": 6,
-   "n_scanned": 275,
-   "buzz": 0.5,
-   "price": 158.82,
-   "change_5d": 8.31,
-   "prices": [
-    [
-     "2026-09-29",
-     161.35
-    ],
-    [
-     "2026-09-30",
-     162.75
-    ],
-    [
-     "2026-10-01",
-     163.82
-    ],
-    [
-     "2026-10-02",
-     164.01
-    ],
-    [
-     "2026-10-05",
-     164.0
-    ],
-    [
-     "2026-10-06",
-     164.48
-    ],
-    [
-     "2026-10-07",
-     164.05
-    ],
-    [
-     "2026-10-08",
-     168.5
-    ],
-    [
-     "2026-10-09",
-     168.94
-    ],
-    [
-     "2026-10-12",
-     172.15
-    ],
-    [
-     "2026-10-13",
-     174.08
-    ],
-    [
-     "2026-10-14",
-     177.01
-    ],
-    [
-     "2026-10-15",
-     174.68
-    ],
-    [
-     "2026-10-16",
-     178.98
-    ],
-    [
-     "2026-10-19",
-     178.28
-    ],
-    [
-     "2026-10-20",
-     177.86
-    ],
-    [
-     "2026-10-21",
-     178.09
-    ],
-    [
-     "2026-10-22",
-     178.23
-    ],
-    [
-     "2026-10-23",
-     183.21
-    ],
-    [
-     "2026-10-26",
-     184.54
-    ],
-    [
-     "2026-10-27",
-     179.91
-    ],
-    [
-     "2026-10-28",
-     182.02
-    ],
-    [
-     "2026-10-29",
-     183.29
-    ],
-    [
-     "2026-10-30",
-     187.25
-    ],
-    [
-     "2026-11-02",
-     179.67
-    ],
-    [
-     "2026-11-03",
-     177.46
-    ],
-    [
-     "2026-11-04",
-     169.27
-    ],
-    [
-     "2026-11-05",
-     165.3
-    ],
-    [
-     "2026-11-06",
-     165.87
-    ],
-    [
-     "2026-11-09",
-     164.73
-    ],
-    [
-     "2026-11-10",
-     164.47
-    ],
-    [
-     "2026-11-11",
-     166.71
-    ],
-    [
-     "2026-11-12",
-     169.78
-    ],
-    [
-     "2026-11-13",
-     170.59
-    ],
-    [
-     "2026-11-16",
-     166.87
-    ],
-    [
-     "2026-11-17",
-     167.21
-    ],
-    [
-     "2026-11-18",
-     160.58
-    ],
-    [
-     "2026-11-19",
-     158.93
-    ],
-    [
-     "2026-11-20",
-     159.99
-    ],
-    [
-     "2026-11-23",
-     156.9
-    ],
-    [
-     "2026-11-24",
-     158.23
-    ],
-    [
-     "2026-11-25",
-     158.08
-    ],
-    [
-     "2026-11-27",
-     160.18
-    ],
-    [
-     "2026-11-30",
-     161.5
-    ],
-    [
-     "2026-12-01",
-     162.11
-    ],
-    [
-     "2026-12-02",
-     163.06
-    ],
-    [
-     "2026-12-03",
-     161.37
-    ],
-    [
-     "2026-12-04",
-     162.3
-    ],
-    [
-     "2026-12-07",
-     162.15
-    ],
-    [
-     "2026-12-08",
-     162.74
-    ],
-    [
-     "2026-12-09",
-     163.31
-    ],
-    [
-     "2026-12-10",
-     161.01
-    ],
-    [
-     "2026-12-11",
-     152.54
-    ],
-    [
-     "2026-12-14",
-     151.23
-    ],
-    [
-     "2026-12-15",
-     146.63
-    ],
-    [
-     "2026-12-16",
-     146.9
-    ],
-    [
-     "2026-12-17",
-     150.13
-    ],
-    [
-     "2026-12-18",
-     154.31
-    ],
-    [
-     "2026-12-21",
-     155.9
-    ],
-    [
-     "2026-12-22",
-     158.82
-    ]
-   ],
-   "events": {
-    "macro_sector": {
-     "count": 2,
-     "impact": 0.11
-    },
-    "deal_mna": {
-     "count": 1,
-     "impact": -0.04
-    },
-    "capital_return": {
-     "count": 1,
-     "impact": 0.01
-    },
-    "analyst_rating": {
-     "count": 1,
-     "impact": 0.01
-    },
-    "other": {
-     "count": 1,
-     "impact": 0.01
-    }
-   },
-   "articles": [
-    {
-     "title": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
-     "url": "https://finance.yahoo.com/energy/articles/scott-bessents-iran-warning-puts-195919571.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T19:59:19+00:00",
-     "sentiment": 0.4,
-     "materiality": 3,
-     "event": "macro_sector",
-     "reason": "Iran geopolitical risk could support oil prices; benefits energy sector broadly",
-     "impact": 0.06,
-     "driver": true
-    },
-    {
-     "title": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
-     "url": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T14:34:00+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "macro_sector",
-     "reason": "Geopolitical energy disruption could redirect investment flows to XOM",
-     "impact": 0.05,
-     "driver": true
-    },
-    {
-     "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
-     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T14:15:00+00:00",
-     "sentiment": -0.3,
-     "materiality": 3,
-     "event": "deal_mna",
-     "reason": "XOM considers divesting 45% Cepu stake; production decline raises strategic questions",
-     "impact": -0.04,
-     "driver": true
-    },
-    {
-     "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
-     "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T13:42:41+00:00",
-     "sentiment": 0.2,
-     "materiality": 2,
-     "event": "capital_return",
-     "reason": "XOM mentioned as reliable dividend payer; validates dividend strength",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "ExxonMobil Looks Cheap. Is It A Real Bargain?",
-     "url": "https://www.trefis.com/stock/xom/articles/632325/exxonmobil-looks-cheap-is-it-a-real-bargain/2026-12-09?.tsrc=rss",
-     "source": "trefis.com",
-     "source_type": "opinion",
-     "date": "2026-12-09T11:24:13+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Valuation analysis; opinion piece on relative stock discount",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "3 Elite Dividend Stocks That Kept Paying You Through the Worst Market Crash in Decades",
-     "url": "https://247wallst.com/investing/2026/12/08/3-elite-dividend-stocks-that-kept-paying-you-through-the-worst-market-crash-in-decades/?.tsrc=rss",
-     "source": "247wallst.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T20:37:59+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Dividend reliability article; XOM likely included as example",
-     "impact": 0.01,
-     "driver": false
     }
    ]
   },
@@ -3340,13 +1218,13 @@
    "ticker": "KO",
    "name": "Coca-Cola",
    "sector": "Consumer",
-   "score": 52.4,
-   "prev_score": 67.7,
+   "score": 52.3,
+   "prev_score": 67.3,
    "n_articles": 6,
    "n_scanned": 319,
    "buzz": 0.3,
-   "price": 93.21,
-   "change_5d": -0.13,
+   "price": 93.28,
+   "change_5d": -0.05,
    "prices": [
     [
      "2026-09-29",
@@ -3586,7 +1464,7 @@
     ],
     [
      "2026-12-22",
-     93.21
+     93.28
     ]
    ],
    "events": {
@@ -3689,16 +1567,789 @@
    ]
   },
   {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "sector": "Energy",
+   "score": 52.3,
+   "prev_score": 55.2,
+   "n_articles": 5,
+   "n_scanned": 275,
+   "buzz": 0.4,
+   "price": 158.67,
+   "change_5d": 8.21,
+   "prices": [
+    [
+     "2026-09-29",
+     161.35
+    ],
+    [
+     "2026-09-30",
+     162.75
+    ],
+    [
+     "2026-10-01",
+     163.82
+    ],
+    [
+     "2026-10-02",
+     164.01
+    ],
+    [
+     "2026-10-05",
+     164.0
+    ],
+    [
+     "2026-10-06",
+     164.48
+    ],
+    [
+     "2026-10-07",
+     164.05
+    ],
+    [
+     "2026-10-08",
+     168.5
+    ],
+    [
+     "2026-10-09",
+     168.94
+    ],
+    [
+     "2026-10-12",
+     172.15
+    ],
+    [
+     "2026-10-13",
+     174.08
+    ],
+    [
+     "2026-10-14",
+     177.01
+    ],
+    [
+     "2026-10-15",
+     174.68
+    ],
+    [
+     "2026-10-16",
+     178.98
+    ],
+    [
+     "2026-10-19",
+     178.28
+    ],
+    [
+     "2026-10-20",
+     177.86
+    ],
+    [
+     "2026-10-21",
+     178.09
+    ],
+    [
+     "2026-10-22",
+     178.23
+    ],
+    [
+     "2026-10-23",
+     183.21
+    ],
+    [
+     "2026-10-26",
+     184.54
+    ],
+    [
+     "2026-10-27",
+     179.91
+    ],
+    [
+     "2026-10-28",
+     182.02
+    ],
+    [
+     "2026-10-29",
+     183.29
+    ],
+    [
+     "2026-10-30",
+     187.25
+    ],
+    [
+     "2026-11-02",
+     179.67
+    ],
+    [
+     "2026-11-03",
+     177.46
+    ],
+    [
+     "2026-11-04",
+     169.27
+    ],
+    [
+     "2026-11-05",
+     165.3
+    ],
+    [
+     "2026-11-06",
+     165.87
+    ],
+    [
+     "2026-11-09",
+     164.73
+    ],
+    [
+     "2026-11-10",
+     164.47
+    ],
+    [
+     "2026-11-11",
+     166.71
+    ],
+    [
+     "2026-11-12",
+     169.78
+    ],
+    [
+     "2026-11-13",
+     170.59
+    ],
+    [
+     "2026-11-16",
+     166.87
+    ],
+    [
+     "2026-11-17",
+     167.21
+    ],
+    [
+     "2026-11-18",
+     160.58
+    ],
+    [
+     "2026-11-19",
+     158.93
+    ],
+    [
+     "2026-11-20",
+     159.99
+    ],
+    [
+     "2026-11-23",
+     156.9
+    ],
+    [
+     "2026-11-24",
+     158.23
+    ],
+    [
+     "2026-11-25",
+     158.08
+    ],
+    [
+     "2026-11-27",
+     160.18
+    ],
+    [
+     "2026-11-30",
+     161.5
+    ],
+    [
+     "2026-12-01",
+     162.11
+    ],
+    [
+     "2026-12-02",
+     163.06
+    ],
+    [
+     "2026-12-03",
+     161.37
+    ],
+    [
+     "2026-12-04",
+     162.3
+    ],
+    [
+     "2026-12-07",
+     162.15
+    ],
+    [
+     "2026-12-08",
+     162.74
+    ],
+    [
+     "2026-12-09",
+     163.31
+    ],
+    [
+     "2026-12-10",
+     161.01
+    ],
+    [
+     "2026-12-11",
+     152.54
+    ],
+    [
+     "2026-12-14",
+     151.23
+    ],
+    [
+     "2026-12-15",
+     146.63
+    ],
+    [
+     "2026-12-16",
+     146.9
+    ],
+    [
+     "2026-12-17",
+     150.13
+    ],
+    [
+     "2026-12-18",
+     154.31
+    ],
+    [
+     "2026-12-21",
+     155.9
+    ],
+    [
+     "2026-12-22",
+     158.67
+    ]
+   ],
+   "events": {
+    "macro_sector": {
+     "count": 2,
+     "impact": 0.1
+    },
+    "deal_mna": {
+     "count": 1,
+     "impact": -0.04
+    },
+    "capital_return": {
+     "count": 1,
+     "impact": 0.01
+    },
+    "analyst_rating": {
+     "count": 1,
+     "impact": 0.01
+    }
+   },
+   "articles": [
+    {
+     "title": "Scott Bessent's Iran Warning Puts Oil Investors on Alert",
+     "url": "https://finance.yahoo.com/energy/articles/scott-bessents-iran-warning-puts-195919571.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T19:59:19+00:00",
+     "sentiment": 0.4,
+     "materiality": 3,
+     "event": "macro_sector",
+     "reason": "Iran geopolitical risk could support oil prices; benefits energy sector broadly",
+     "impact": 0.06,
+     "driver": true
+    },
+    {
+     "title": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
+     "url": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T14:34:00+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "macro_sector",
+     "reason": "Geopolitical energy disruption could redirect investment flows to XOM",
+     "impact": 0.05,
+     "driver": true
+    },
+    {
+     "title": "ExxonMobil Weighs Cepu Block Exit as Pertamina Eyes its Stake",
+     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-weighs-cepu-block-exit-141500670.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T14:15:00+00:00",
+     "sentiment": -0.3,
+     "materiality": 3,
+     "event": "deal_mna",
+     "reason": "XOM considers divesting 45% Cepu stake; production decline raises strategic questions",
+     "impact": -0.04,
+     "driver": true
+    },
+    {
+     "title": "The Dividend Payers That Kept Paying Through 2008 and 2020: What $500,000 in Them Pays a Month Today",
+     "url": "https://247wallst.com/personal-finance/2026/12/09/the-dividend-payers-that-kept-paying-through-2008-and-2020-what-500000-in-them-pays-a-month-today/?.tsrc=rss",
+     "source": "247wallst.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T13:42:41+00:00",
+     "sentiment": 0.2,
+     "materiality": 2,
+     "event": "capital_return",
+     "reason": "XOM mentioned as reliable dividend payer; validates dividend strength",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "ExxonMobil Looks Cheap. Is It A Real Bargain?",
+     "url": "https://www.trefis.com/stock/xom/articles/632325/exxonmobil-looks-cheap-is-it-a-real-bargain/2026-12-09?.tsrc=rss",
+     "source": "trefis.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T11:24:13+00:00",
+     "sentiment": 0.3,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Valuation analysis; opinion piece on relative stock discount",
+     "impact": 0.01,
+     "driver": false
+    }
+   ]
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "sector": "Consumer",
+   "score": 52.2,
+   "prev_score": 69.5,
+   "n_articles": 12,
+   "n_scanned": 605,
+   "buzz": 0.6,
+   "price": 272.83,
+   "change_5d": 8.75,
+   "prices": [
+    [
+     "2026-09-29",
+     246.67
+    ],
+    [
+     "2026-09-30",
+     249.15
+    ],
+    [
+     "2026-10-01",
+     248.23
+    ],
+    [
+     "2026-10-02",
+     251.52
+    ],
+    [
+     "2026-10-05",
+     251.4
+    ],
+    [
+     "2026-10-06",
+     256.29
+    ],
+    [
+     "2026-10-07",
+     259.92
+    ],
+    [
+     "2026-10-08",
+     254.06
+    ],
+    [
+     "2026-10-09",
+     262.43
+    ],
+    [
+     "2026-10-12",
+     259.53
+    ],
+    [
+     "2026-10-13",
+     258.58
+    ],
+    [
+     "2026-10-14",
+     254.08
+    ],
+    [
+     "2026-10-15",
+     254.76
+    ],
+    [
+     "2026-10-16",
+     250.0
+    ],
+    [
+     "2026-10-19",
+     262.45
+    ],
+    [
+     "2026-10-20",
+     262.63
+    ],
+    [
+     "2026-10-21",
+     262.37
+    ],
+    [
+     "2026-10-22",
+     250.38
+    ],
+    [
+     "2026-10-23",
+     248.0
+    ],
+    [
+     "2026-10-26",
+     249.09
+    ],
+    [
+     "2026-10-27",
+     253.1
+    ],
+    [
+     "2026-10-28",
+     254.6
+    ],
+    [
+     "2026-10-29",
+     243.79
+    ],
+    [
+     "2026-10-30",
+     240.35
+    ],
+    [
+     "2026-11-02",
+     245.63
+    ],
+    [
+     "2026-11-03",
+     250.69
+    ],
+    [
+     "2026-11-04",
+     266.03
+    ],
+    [
+     "2026-11-05",
+     260.21
+    ],
+    [
+     "2026-11-06",
+     259.3
+    ],
+    [
+     "2026-11-09",
+     266.93
+    ],
+    [
+     "2026-11-10",
+     270.87
+    ],
+    [
+     "2026-11-11",
+     266.17
+    ],
+    [
+     "2026-11-12",
+     267.44
+    ],
+    [
+     "2026-11-13",
+     266.66
+    ],
+    [
+     "2026-11-16",
+     257.75
+    ],
+    [
+     "2026-11-17",
+     257.89
+    ],
+    [
+     "2026-11-18",
+     267.74
+    ],
+    [
+     "2026-11-19",
+     257.37
+    ],
+    [
+     "2026-11-20",
+     246.82
+    ],
+    [
+     "2026-11-23",
+     255.39
+    ],
+    [
+     "2026-11-24",
+     252.29
+    ],
+    [
+     "2026-11-25",
+     244.43
+    ],
+    [
+     "2026-11-27",
+     254.12
+    ],
+    [
+     "2026-11-30",
+     258.74
+    ],
+    [
+     "2026-12-01",
+     262.48
+    ],
+    [
+     "2026-12-02",
+     262.47
+    ],
+    [
+     "2026-12-03",
+     258.78
+    ],
+    [
+     "2026-12-04",
+     254.52
+    ],
+    [
+     "2026-12-07",
+     255.26
+    ],
+    [
+     "2026-12-08",
+     259.43
+    ],
+    [
+     "2026-12-09",
+     257.55
+    ],
+    [
+     "2026-12-10",
+     249.89
+    ],
+    [
+     "2026-12-11",
+     252.39
+    ],
+    [
+     "2026-12-14",
+     253.28
+    ],
+    [
+     "2026-12-15",
+     250.87
+    ],
+    [
+     "2026-12-16",
+     250.29
+    ],
+    [
+     "2026-12-17",
+     259.43
+    ],
+    [
+     "2026-12-18",
+     264.38
+    ],
+    [
+     "2026-12-21",
+     269.62
+    ],
+    [
+     "2026-12-22",
+     272.83
+    ]
+   ],
+   "events": {
+    "product": {
+     "count": 3,
+     "impact": 0.07
+    },
+    "deal_mna": {
+     "count": 1,
+     "impact": 0.02
+    },
+    "other": {
+     "count": 5,
+     "impact": 0.03
+    },
+    "analyst_rating": {
+     "count": 1,
+     "impact": -0.01
+    },
+    "macro_sector": {
+     "count": 2,
+     "impact": -0.02
+    }
+   },
+   "articles": [
+    {
+     "title": "Fortinet (FTNT) Unveils New AI Security Tools For Cloud Workloads",
+     "url": "https://finance.yahoo.com/technology/ai/articles/fortinet-ftnt-unveils-ai-security-031240551.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-10T03:12:40+00:00",
+     "sentiment": 0.2,
+     "materiality": 1,
+     "event": "product",
+     "reason": "Third-party security tool for AWS; minor product integration news",
+     "impact": 0.01,
+     "driver": false
+    },
+    {
+     "title": "Tech giant that warned about your passwords now sells the fix",
+     "url": "https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix?.tsrc=rss",
+     "source": "thestreet.com",
+     "source_type": "news",
+     "date": "2026-12-10T02:47:00+00:00",
+     "sentiment": 0.3,
+     "materiality": 1,
+     "event": "deal_mna",
+     "reason": "IBM and AWS partner on cybersecurity; potential service expansion",
+     "impact": 0.02,
+     "driver": false
+    },
+    {
+     "title": "Amazon's latest grocery move puts Walmart and Costco on notice",
+     "url": "https://www.thestreet.com/retail/amazon-latest-grocery-move-walmart-and-costco-competition?.tsrc=rss",
+     "source": "thestreet.com",
+     "source_type": "news",
+     "date": "2026-12-10T02:17:00+00:00",
+     "sentiment": 0.4,
+     "materiality": 2,
+     "event": "product",
+     "reason": "Grocery expansion threatens Walmart, Costco; competitive positioning",
+     "impact": 0.04,
+     "driver": true
+    },
+    {
+     "title": "Is Amazon Stock a Buy After AWS re:Invent?",
+     "url": "https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-10T01:02:02+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "product",
+     "reason": "AWS re:Invent AI chip launch positive; $13B debt raise neutral",
+     "impact": 0.02,
+     "driver": false
+    },
+    {
+     "title": "77% Conviction: The 5 Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/77-conviction-5-stocks-billionaire-225605428.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T22:56:05+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Portfolio holding profile; Amazon mentioned among billionaire's holdings",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "$1,000 in Amazon 10 Years Ago Is Worth $6,984 Today. $1,000 in the S&P 500? Just $3,324",
+     "url": "https://www.tikr.com/blog/1000-in-amazon-10-years-ago-is-worth-6859-today-1000-in-the-sp-500-just-3324?ref=yahoofinance&tlnk=yf-261209-5wv2wpfg&.tsrc=rss",
+     "source": "tikr.com",
+     "source_type": "news",
+     "date": "2026-12-09T20:50:27+00:00",
+     "sentiment": 0.5,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Historical performance comparison; illustrative only, no news",
+     "impact": 0.02,
+     "driver": true
+    },
+    {
+     "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
+     "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
+     "source": "tikr.com",
+     "source_type": "news",
+     "date": "2026-12-09T19:23:08+00:00",
+     "sentiment": -0.2,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Opinion: analyst prefers MSFT over Amazon through 2027",
+     "impact": -0.01,
+     "driver": false
+    },
+    {
+     "title": "Forget Diversification: Dev Kantesaria Bets Billions on Just These 5 \u201cCompounding Machines\u201d",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/forget-diversification-dev-kantesaria-bets-190131115.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T19:01:31+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Portfolio strategy profile; Amazon one of five holdings mentioned",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Amazon Stock Is Down 9% From Its High. Here's the Price at Which I'd Buy.",
+     "url": "https://www.fool.com/investing/2026/12/09/amazon-stock-is-down-9-from-its-high-here-s-the-price-at-which-i-d-buy/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T19:01:04+00:00",
+     "sentiment": 0.2,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Opinion: stock down but still a buy; subjective valuation guidance",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Michael Burry Gives Big Tech \u20183 Years of Crazy\u2019 Before the AI Spending Stops",
+     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-gives-big-tech-190007643.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T19:00:07+00:00",
+     "sentiment": -0.2,
+     "materiality": 2,
+     "event": "macro_sector",
+     "reason": "Michael Burry: AI spending may decline in 3 years; risk to tech valuations",
+     "impact": -0.02,
+     "driver": true
+    },
+    {
+     "title": "Autonomous Last-Mile Delivery Market Forecast to Grow from $2.01 Billion (2026) to $6.82 Billion by 2032, Profiling Amazon, Starship Technologies, Nuro, Zipline, Wing & 27 Other Key Players",
+     "url": "https://finance.yahoo.com/technology/articles/autonomous-last-mile-delivery-market-184600166.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T18:46:00+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "macro_sector",
+     "reason": "Autonomous delivery market forecast; Amazon one of many profiled",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Chewy Is Only 3% of This Online Retail ETF. It Drove Most of the Fund\u2019s Gain Today",
+     "url": "https://247wallst.com/investing/etf/2026/12/09/chewy-is-only-3-of-this-online-retail-etf-it-drove-most-of-the-funds-gain-today/?.tsrc=rss",
+     "source": "247wallst.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T17:53:30+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "ETF performance commentary; Amazon mentioned but Chewy drove gains",
+     "impact": 0.0,
+     "driver": false
+    }
+   ]
+  },
+  {
    "ticker": "WMT",
    "name": "Walmart",
    "sector": "Consumer",
-   "score": 52.2,
-   "prev_score": 58.4,
-   "n_articles": 6,
+   "score": 52.1,
+   "prev_score": 58.2,
+   "n_articles": 5,
    "n_scanned": 447,
    "buzz": 0.4,
-   "price": 122.27,
-   "change_5d": 1.59,
+   "price": 122.94,
+   "change_5d": 2.14,
    "prices": [
     [
      "2026-09-29",
@@ -3938,20 +2589,20 @@
     ],
     [
      "2026-12-22",
-     122.27
+     122.94
     ]
    ],
    "events": {
     "deal_mna": {
      "count": 2,
-     "impact": 0.1
+     "impact": 0.09
     },
     "macro_sector": {
      "count": 1,
      "impact": -0.05
     },
     "analyst_rating": {
-     "count": 2,
+     "count": 1,
      "impact": -0.01
     },
     "product": {
@@ -4024,512 +2675,310 @@
      "reason": "Walmart Pay by Bank launch; positive fintech expansion but mainly about Fiserv partnership.",
      "impact": 0.04,
      "driver": true
-    },
-    {
-     "title": "Home Depot vs. Walmart: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/08/home-depot-vs-walmart-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T22:19:44+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion listicle comparing Home Depot vs Walmart stock",
-     "impact": 0.0,
-     "driver": false
     }
    ]
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "sector": "Technology",
-   "score": 51.4,
-   "prev_score": 51.7,
-   "n_articles": 16,
-   "n_scanned": 608,
-   "buzz": 1.3,
-   "price": 457.42,
-   "change_5d": 8.32,
+   "ticker": "DIS",
+   "name": "Disney",
+   "sector": "Communication",
+   "score": 52.0,
+   "prev_score": 59.4,
+   "n_articles": 3,
+   "n_scanned": 216,
+   "buzz": 0.2,
+   "price": 132.15,
+   "change_5d": 1.87,
    "prices": [
     [
      "2026-09-29",
-     508.96
+     105.41
     ],
     [
      "2026-09-30",
-     512.9
+     104.9
     ],
     [
      "2026-10-01",
-     512.8
+     101.33
     ],
     [
      "2026-10-02",
-     517.53
+     102.19
     ],
     [
      "2026-10-05",
-     525.18
+     103.61
     ],
     [
      "2026-10-06",
-     529.3
+     104.03
     ],
     [
      "2026-10-07",
-     529.76
+     104.75
     ],
     [
      "2026-10-08",
-     522.61
+     107.02
     ],
     [
      "2026-10-09",
-     535.07
+     108.05
     ],
     [
      "2026-10-12",
-     541.15
+     108.49
     ],
     [
      "2026-10-13",
-     543.45
+     108.58
     ],
     [
      "2026-10-14",
-     533.69
+     108.99
     ],
     [
      "2026-10-15",
-     539.44
+     110.68
     ],
     [
      "2026-10-16",
-     529.05
+     110.59
     ],
     [
      "2026-10-19",
-     533.52
+     109.59
     ],
     [
      "2026-10-20",
-     531.87
+     111.67
     ],
     [
      "2026-10-21",
-     532.95
+     111.83
     ],
     [
      "2026-10-22",
-     521.08
+     113.13
     ],
     [
      "2026-10-23",
-     524.51
+     112.52
     ],
     [
      "2026-10-26",
-     532.6
+     110.4
     ],
     [
      "2026-10-27",
-     531.33
+     110.23
     ],
     [
      "2026-10-28",
-     531.01
+     109.04
     ],
     [
      "2026-10-29",
-     530.14
+     110.91
     ],
     [
      "2026-10-30",
-     521.91
+     110.94
     ],
     [
      "2026-11-02",
-     507.12
+     113.11
     ],
     [
      "2026-11-03",
-     520.99
+     114.18
     ],
     [
      "2026-11-04",
-     555.8
+     118.95
     ],
     [
      "2026-11-05",
-     535.93
+     117.22
     ],
     [
      "2026-11-06",
-     530.61
+     116.75
     ],
     [
      "2026-11-09",
-     545.18
+     119.12
     ],
     [
      "2026-11-10",
-     533.16
+     119.21
     ],
     [
      "2026-11-11",
-     521.13
+     119.65
     ],
     [
      "2026-11-12",
-     523.0
+     118.23
     ],
     [
      "2026-11-13",
-     523.88
+     118.97
     ],
     [
      "2026-11-16",
-     517.99
+     118.7
     ],
     [
      "2026-11-17",
-     506.24
+     116.94
     ],
     [
      "2026-11-18",
-     508.29
+     122.36
     ],
     [
      "2026-11-19",
-     498.3
+     120.25
     ],
     [
      "2026-11-20",
-     484.52
+     117.98
     ],
     [
      "2026-11-23",
-     492.5
+     120.27
     ],
     [
      "2026-11-24",
-     496.13
+     122.51
     ],
     [
      "2026-11-25",
-     489.93
+     125.6
     ],
     [
      "2026-11-27",
-     492.85
+     127.24
     ],
     [
      "2026-11-30",
-     487.2
+     128.59
     ],
     [
      "2026-12-01",
-     475.46
+     130.98
     ],
     [
      "2026-12-02",
-     476.54
+     131.35
     ],
     [
      "2026-12-03",
-     467.11
+     129.95
     ],
     [
      "2026-12-04",
-     450.0
+     130.03
     ],
     [
      "2026-12-07",
-     458.57
+     132.94
     ],
     [
      "2026-12-08",
-     476.88
+     133.07
     ],
     [
      "2026-12-09",
-     457.89
+     133.17
     ],
     [
      "2026-12-10",
-     441.6
+     132.41
     ],
     [
      "2026-12-11",
-     439.91
+     131.7
     ],
     [
      "2026-12-14",
-     428.19
+     132.21
     ],
     [
      "2026-12-15",
-     422.28
+     129.72
     ],
     [
      "2026-12-16",
-     422.29
+     126.24
     ],
     [
      "2026-12-17",
-     439.2
+     126.37
     ],
     [
      "2026-12-18",
-     452.15
+     129.12
     ],
     [
      "2026-12-21",
-     458.76
+     130.73
     ],
     [
      "2026-12-22",
-     457.42
+     132.15
     ]
    ],
    "events": {
-    "product": {
-     "count": 3,
-     "impact": 0.16
-    },
-    "legal_regulatory": {
-     "count": 5,
-     "impact": -0.14
-    },
     "other": {
-     "count": 3,
-     "impact": -0.08
-    },
-    "filing_routine": {
-     "count": 1,
-     "impact": 0.0
-    },
-    "analyst_rating": {
      "count": 2,
-     "impact": 0.11
+     "impact": 0.04
     },
-    "macro_sector": {
+    "management": {
      "count": 1,
-     "impact": 0.01
-    },
-    "capital_return": {
-     "count": 1,
-     "impact": 0.0
+     "impact": 0.02
     }
    },
    "articles": [
     {
-     "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-10T01:17:06+00:00",
+     "title": "Netflix\u2019s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
+     "url": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/?.tsrc=rss",
+     "source": "247wallst.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T15:45:26+00:00",
      "sentiment": 0.5,
      "materiality": 2,
-     "event": "product",
-     "reason": "GTA VI on Samsung TVs via Xbox cloud gaming; expands MSFT cloud gaming distribution",
-     "impact": 0.05,
-     "driver": false
-    },
-    {
-     "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
-     "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "source": "marketbeat.com",
-     "source_type": "news",
-     "date": "2026-12-10T00:13:39+00:00",
-     "sentiment": 0.7,
-     "materiality": 3,
-     "event": "product",
-     "reason": "Copilot deployments up eightfold; indicates strong enterprise AI adoption momentum",
-     "impact": 0.11,
+     "event": "other",
+     "reason": "Netflix downturn mentioned as positive for Disney and Spotify competitors.",
+     "impact": 0.02,
      "driver": true
     },
     {
-     "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
+     "title": "6 Dow Giants Quietly Turn October Breakouts Into Solid Gains",
+     "url": "https://finance.yahoo.com/m/4723fe8f-96d7-35dd-8db1-a5be1d84b512/6-dow-giants-quietly-turn.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-09T22:11:00+00:00",
-     "sentiment": -0.8,
-     "materiality": 4,
-     "event": "legal_regulatory",
-     "reason": ".NET Framework security vulnerability; regulators demand immediate action; material cyber risk",
-     "impact": -0.16,
+     "date": "2026-12-09T13:04:58+00:00",
+     "sentiment": 0.4,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Disney highlighted as profit leader in Dow group; mildly positive commentary.",
+     "impact": 0.02,
      "driver": true
     },
     {
-     "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
+     "title": "Analyst Upgrades Might Change The Case For Investing In Disney (DIS)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-upgrades-might-change-case-020700634.html?.tsrc=rss",
      "source": "finance.yahoo.com",
      "source_type": "news",
-     "date": "2026-12-09T21:45:05+00:00",
-     "sentiment": -0.3,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Stock price movement reporting; no news content; purely technical observation",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "8-K: Shareholder vote",
-     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
-     "source": "SEC EDGAR",
-     "source_type": "sec_filing",
-     "date": "2026-12-09T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "filing_routine",
-     "reason": "Routine SEC 8-K shareholder vote filing; standard governance matter",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
-     "url": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-09T20:30:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "product",
-     "reason": "Product feature correction; Power Apps update; minor technical documentation",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
-     "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-09T19:23:08+00:00",
-     "sentiment": 0.5,
+     "date": "2026-12-09T02:07:00+00:00",
+     "sentiment": 0.3,
      "materiality": 2,
-     "event": "analyst_rating",
-     "reason": "Analyst pick for 2027; valuations discussed; bullish call backed by $677B cloud revenue",
-     "impact": 0.05,
-     "driver": false
-    },
-    {
-     "title": "Satya Nadella Says \u201cAI Safety Can\u2019t Wait.\u201d Microsoft Can Afford Rules That Slow OpenAI and Anthropic",
-     "url": "https://www.tikr.com/blog/satya-nadella-says-ai-safety-cant-wait-microsoft-can-afford-rules-that-slow-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261208-vpmmj5rx&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:35:26+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "MSFT calls for AI safety rules; stock rose 4% same day",
-     "impact": 0.04,
-     "driver": false
-    },
-    {
-     "title": "Anthony Scaramucci Once Called Microsoft's $300 Billion Market Cap 'Ridiculous,' Now Says He 'Knows a Thing or Two About Getting Markets Wrong'",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthony-scaramucci-once-called-microsofts-223006984.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:30:06+00:00",
-     "sentiment": 0.2,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Opinion piece; retrospective commentary on past valuation call",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Big Tech needs to distribute responsibility of AI safety: Microsoft president",
-     "url": "https://finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:30:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "Brad Smith discusses AI safety regulations; policy position statement",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T22:11:03+00:00",
-     "sentiment": 0.5,
-     "materiality": 1,
-     "event": "macro_sector",
-     "reason": "Market roundup; MSFT surged 4% but mainly stock market commentary",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Microsoft (MSFT) Urges Congress To Pass A Bipartisan AI Safety Law",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-urges-congress-pass-220827046.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:08:27+00:00",
-     "sentiment": 0.1,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "MSFT urges Congress on AI safety law; policy advocacy",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Chance of an AI accident 'is growing,' Microsoft president explains",
-     "url": "https://finance.yahoo.com/video/chance-of-an-ai-accident-is-growing-microsoft-president-explains-214550924.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:45:50+00:00",
-     "sentiment": -0.3,
-     "materiality": 2,
-     "event": "legal_regulatory",
-     "reason": "Brad Smith warns AI slipping from control; calls for stricter regulations",
-     "impact": -0.02,
-     "driver": false
-    },
-    {
-     "title": "Microsoft Pays Its Next Dividend on Dec. 10. Here's What $10,000 in the Stock Pays a Year.",
-     "url": "https://www.fool.com/investing/2026/12/08/microsoft-pays-its-next-dividend-on-dec-10-here-s-what-usd10-000-in-the-stock-pays-a-year/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T21:07:02+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "capital_return",
-     "reason": "Routine dividend payment announcement; informational",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Microsoft's Expanding AI Ecosystem to Drive Long-Term Growth, Tigress Says",
-     "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-apos-expanding-ai-ecosystem-210054028.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:00:54+00:00",
-     "sentiment": 0.7,
-     "materiality": 2,
-     "event": "analyst_rating",
-     "reason": "Analyst bullish on MSFT AI ecosystem driving long-term growth",
-     "impact": 0.06,
-     "driver": false
-    },
-    {
-     "title": "OpenAI Says an 80% Price Cut Sparked \u201c10x Usage.\u201d Its Run Rate Stalled Anyway. That\u2019s Microsoft\u2019s Problem",
-     "url": "https://www.tikr.com/blog/openai-says-an-80-price-cut-sparked-10x-usage-its-run-rate-stalled-anyway-thats-microsofts-problem?ref=yahoofinance&tlnk=yf-261208-rwqjr5j2&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:23:55+00:00",
-     "sentiment": -0.6,
-     "materiality": 3,
-     "event": "other",
-     "reason": "OpenAI revenue growth stalls despite price cuts; impacts Microsoft's OpenAI investment returns",
-     "impact": -0.07,
+     "event": "management",
+     "reason": "Doug McMillon joins board as Audit Committee member; moderate positive governance signal.",
+     "impact": 0.02,
      "driver": true
     }
    ]
@@ -4538,13 +2987,13 @@
    "ticker": "NFLX",
    "name": "Netflix",
    "sector": "Communication",
-   "score": 51.0,
-   "prev_score": 54.1,
-   "n_articles": 10,
+   "score": 51.6,
+   "prev_score": 54.0,
+   "n_articles": 9,
    "n_scanned": 243,
-   "buzz": 0.8,
-   "price": 63.33,
-   "change_5d": 8.12,
+   "buzz": 0.7,
+   "price": 63.2,
+   "change_5d": 7.91,
    "prices": [
     [
      "2026-09-29",
@@ -4784,7 +3233,7 @@
     ],
     [
      "2026-12-22",
-     63.33
+     63.2
     ]
    ],
    "events": {
@@ -4794,7 +3243,7 @@
     },
     "analyst_rating": {
      "count": 3,
-     "impact": 0.11
+     "impact": 0.1
     },
     "other": {
      "count": 1,
@@ -4809,8 +3258,8 @@
      "impact": -0.13
     },
     "macro_sector": {
-     "count": 2,
-     "impact": -0.03
+     "count": 1,
+     "impact": -0.01
     }
    },
    "articles": [
@@ -4889,7 +3338,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "UBS maintains Buy, $100 target; validates upside potential but valuation-based",
-     "impact": 0.07,
+     "impact": 0.06,
      "driver": true
     },
     {
@@ -4930,18 +3379,696 @@
      "reason": "Las Vegas Strip expansion; new diversification effort; speculative revenue potential",
      "impact": 0.03,
      "driver": false
+    }
+   ]
+  },
+  {
+   "ticker": "V",
+   "name": "Visa",
+   "sector": "Financials",
+   "score": 51.3,
+   "prev_score": 64.6,
+   "n_articles": 4,
+   "n_scanned": 334,
+   "buzz": 0.3,
+   "price": 438.72,
+   "change_5d": 5.19,
+   "prices": [
+    [
+     "2026-09-29",
+     365.88
+    ],
+    [
+     "2026-09-30",
+     359.33
+    ],
+    [
+     "2026-10-01",
+     359.85
+    ],
+    [
+     "2026-10-02",
+     360.66
+    ],
+    [
+     "2026-10-05",
+     369.71
+    ],
+    [
+     "2026-10-06",
+     370.64
+    ],
+    [
+     "2026-10-07",
+     372.1
+    ],
+    [
+     "2026-10-08",
+     375.1
+    ],
+    [
+     "2026-10-09",
+     385.45
+    ],
+    [
+     "2026-10-12",
+     389.27
+    ],
+    [
+     "2026-10-13",
+     396.06
+    ],
+    [
+     "2026-10-14",
+     391.43
+    ],
+    [
+     "2026-10-15",
+     399.75
+    ],
+    [
+     "2026-10-16",
+     402.61
+    ],
+    [
+     "2026-10-19",
+     402.92
+    ],
+    [
+     "2026-10-20",
+     406.57
+    ],
+    [
+     "2026-10-21",
+     407.85
+    ],
+    [
+     "2026-10-22",
+     414.34
+    ],
+    [
+     "2026-10-23",
+     407.92
+    ],
+    [
+     "2026-10-26",
+     404.16
+    ],
+    [
+     "2026-10-27",
+     401.86
+    ],
+    [
+     "2026-10-28",
+     400.6
+    ],
+    [
+     "2026-10-29",
+     410.54
+    ],
+    [
+     "2026-10-30",
+     413.59
+    ],
+    [
+     "2026-11-02",
+     425.51
+    ],
+    [
+     "2026-11-03",
+     420.42
+    ],
+    [
+     "2026-11-04",
+     436.57
+    ],
+    [
+     "2026-11-05",
+     422.59
+    ],
+    [
+     "2026-11-06",
+     422.65
+    ],
+    [
+     "2026-11-09",
+     422.16
+    ],
+    [
+     "2026-11-10",
+     423.0
+    ],
+    [
+     "2026-11-11",
+     425.55
+    ],
+    [
+     "2026-11-12",
+     420.31
+    ],
+    [
+     "2026-11-13",
+     425.76
+    ],
+    [
+     "2026-11-16",
+     426.46
+    ],
+    [
+     "2026-11-17",
+     416.77
+    ],
+    [
+     "2026-11-18",
+     415.22
+    ],
+    [
+     "2026-11-19",
+     402.25
+    ],
+    [
+     "2026-11-20",
+     401.87
+    ],
+    [
+     "2026-11-23",
+     409.4
+    ],
+    [
+     "2026-11-24",
+     416.78
+    ],
+    [
+     "2026-11-25",
+     424.39
+    ],
+    [
+     "2026-11-27",
+     429.56
+    ],
+    [
+     "2026-11-30",
+     428.75
+    ],
+    [
+     "2026-12-01",
+     424.97
+    ],
+    [
+     "2026-12-02",
+     433.11
+    ],
+    [
+     "2026-12-03",
+     430.33
+    ],
+    [
+     "2026-12-04",
+     430.97
+    ],
+    [
+     "2026-12-07",
+     433.56
+    ],
+    [
+     "2026-12-08",
+     437.47
+    ],
+    [
+     "2026-12-09",
+     439.72
+    ],
+    [
+     "2026-12-10",
+     430.51
+    ],
+    [
+     "2026-12-11",
+     429.4
+    ],
+    [
+     "2026-12-14",
+     428.69
+    ],
+    [
+     "2026-12-15",
+     417.06
+    ],
+    [
+     "2026-12-16",
+     418.96
+    ],
+    [
+     "2026-12-17",
+     423.64
+    ],
+    [
+     "2026-12-18",
+     428.21
+    ],
+    [
+     "2026-12-21",
+     432.7
+    ],
+    [
+     "2026-12-22",
+     438.72
+    ]
+   ],
+   "events": {
+    "other": {
+     "count": 2,
+     "impact": 0.01
+    },
+    "product": {
+     "count": 1,
+     "impact": 0.05
+    },
+    "legal_regulatory": {
+     "count": 1,
+     "impact": -0.02
+    }
+   },
+   "articles": [
+    {
+     "title": "Here\u2019s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T23:01:23+00:00",
+     "sentiment": 0.3,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Listicle mentioning V in billionaire portfolio. Trivial, opinion-based.",
+     "impact": 0.01,
+     "driver": true
     },
     {
-     "title": "Musk Says AI Will Be \u201cVery Good at Succeeding in the Attention Economy.\u201d So Where Does That Leave Netflix and Meta?",
-     "url": "https://www.tikr.com/blog/musk-says-ai-will-be-very-good-at-succeeding-in-the-attention-economy-so-where-does-that-leave-netflix-and-meta?ref=yahoofinance&tlnk=yf-261208-mmv7xp46&.tsrc=rss",
+     "title": "Visa (V) Stock Looks Near Fair Value Today",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T17:11:28+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Opinion piece on V valuation relative to capital returns. Not material.",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Visa (V) Powers New AI Agent Payments Layer",
+     "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T16:10:07+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "product",
+     "reason": "V partners on AI payments layer. New product initiative, early-stage.",
+     "impact": 0.05,
+     "driver": true
+    },
+    {
+     "title": "Visa CEO rips card rate cap idea",
+     "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/?.tsrc=rss",
+     "source": "paymentsdive.com",
+     "source_type": "news",
+     "date": "2026-12-09T14:36:00+00:00",
+     "sentiment": -0.2,
+     "materiality": 2,
+     "event": "legal_regulatory",
+     "reason": "V CEO opposes card rate cap; regulatory risk but position statement.",
+     "impact": -0.02,
+     "driver": true
+    }
+   ]
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector": "Technology",
+   "score": 50.8,
+   "prev_score": 51.7,
+   "n_articles": 7,
+   "n_scanned": 608,
+   "buzz": 0.7,
+   "price": 458.91,
+   "change_5d": 8.67,
+   "prices": [
+    [
+     "2026-09-29",
+     508.96
+    ],
+    [
+     "2026-09-30",
+     512.9
+    ],
+    [
+     "2026-10-01",
+     512.8
+    ],
+    [
+     "2026-10-02",
+     517.53
+    ],
+    [
+     "2026-10-05",
+     525.18
+    ],
+    [
+     "2026-10-06",
+     529.3
+    ],
+    [
+     "2026-10-07",
+     529.76
+    ],
+    [
+     "2026-10-08",
+     522.61
+    ],
+    [
+     "2026-10-09",
+     535.07
+    ],
+    [
+     "2026-10-12",
+     541.15
+    ],
+    [
+     "2026-10-13",
+     543.45
+    ],
+    [
+     "2026-10-14",
+     533.69
+    ],
+    [
+     "2026-10-15",
+     539.44
+    ],
+    [
+     "2026-10-16",
+     529.05
+    ],
+    [
+     "2026-10-19",
+     533.52
+    ],
+    [
+     "2026-10-20",
+     531.87
+    ],
+    [
+     "2026-10-21",
+     532.95
+    ],
+    [
+     "2026-10-22",
+     521.08
+    ],
+    [
+     "2026-10-23",
+     524.51
+    ],
+    [
+     "2026-10-26",
+     532.6
+    ],
+    [
+     "2026-10-27",
+     531.33
+    ],
+    [
+     "2026-10-28",
+     531.01
+    ],
+    [
+     "2026-10-29",
+     530.14
+    ],
+    [
+     "2026-10-30",
+     521.91
+    ],
+    [
+     "2026-11-02",
+     507.12
+    ],
+    [
+     "2026-11-03",
+     520.99
+    ],
+    [
+     "2026-11-04",
+     555.8
+    ],
+    [
+     "2026-11-05",
+     535.93
+    ],
+    [
+     "2026-11-06",
+     530.61
+    ],
+    [
+     "2026-11-09",
+     545.18
+    ],
+    [
+     "2026-11-10",
+     533.16
+    ],
+    [
+     "2026-11-11",
+     521.13
+    ],
+    [
+     "2026-11-12",
+     523.0
+    ],
+    [
+     "2026-11-13",
+     523.88
+    ],
+    [
+     "2026-11-16",
+     517.99
+    ],
+    [
+     "2026-11-17",
+     506.24
+    ],
+    [
+     "2026-11-18",
+     508.29
+    ],
+    [
+     "2026-11-19",
+     498.3
+    ],
+    [
+     "2026-11-20",
+     484.52
+    ],
+    [
+     "2026-11-23",
+     492.5
+    ],
+    [
+     "2026-11-24",
+     496.13
+    ],
+    [
+     "2026-11-25",
+     489.93
+    ],
+    [
+     "2026-11-27",
+     492.85
+    ],
+    [
+     "2026-11-30",
+     487.2
+    ],
+    [
+     "2026-12-01",
+     475.46
+    ],
+    [
+     "2026-12-02",
+     476.54
+    ],
+    [
+     "2026-12-03",
+     467.11
+    ],
+    [
+     "2026-12-04",
+     450.0
+    ],
+    [
+     "2026-12-07",
+     458.57
+    ],
+    [
+     "2026-12-08",
+     476.88
+    ],
+    [
+     "2026-12-09",
+     457.89
+    ],
+    [
+     "2026-12-10",
+     441.6
+    ],
+    [
+     "2026-12-11",
+     439.91
+    ],
+    [
+     "2026-12-14",
+     428.19
+    ],
+    [
+     "2026-12-15",
+     422.28
+    ],
+    [
+     "2026-12-16",
+     422.29
+    ],
+    [
+     "2026-12-17",
+     439.2
+    ],
+    [
+     "2026-12-18",
+     452.15
+    ],
+    [
+     "2026-12-21",
+     458.76
+    ],
+    [
+     "2026-12-22",
+     458.91
+    ]
+   ],
+   "events": {
+    "product": {
+     "count": 3,
+     "impact": 0.15
+    },
+    "legal_regulatory": {
+     "count": 1,
+     "impact": -0.16
+    },
+    "other": {
+     "count": 1,
+     "impact": -0.01
+    },
+    "filing_routine": {
+     "count": 1,
+     "impact": 0.0
+    },
+    "analyst_rating": {
+     "count": 1,
+     "impact": 0.05
+    }
+   },
+   "articles": [
+    {
+     "title": "Take Two Interactive Software (TTWO) Is Bringing Grand Theft Auto VI To Smart TVs",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-bringing-011706996.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-10T01:17:06+00:00",
+     "sentiment": 0.5,
+     "materiality": 2,
+     "event": "product",
+     "reason": "GTA VI on Samsung TVs via Xbox cloud gaming; expands MSFT cloud gaming distribution",
+     "impact": 0.05,
+     "driver": true
+    },
+    {
+     "title": "Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI",
+     "url": "https://www.marketbeat.com/instant-alerts/event-microsoft-says-large-copilot-deployments-rose-eightfold-as-companies-embrace-ai-2026-12-09/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+     "source": "marketbeat.com",
+     "source_type": "news",
+     "date": "2026-12-10T00:13:39+00:00",
+     "sentiment": 0.7,
+     "materiality": 3,
+     "event": "product",
+     "reason": "Copilot deployments up eightfold; indicates strong enterprise AI adoption momentum",
+     "impact": 0.1,
+     "driver": true
+    },
+    {
+     "title": "Microsoft Security Shock Puts Check Point Stock In Focus",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-security-shock-puts-check-221100798.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T22:11:00+00:00",
+     "sentiment": -0.8,
+     "materiality": 4,
+     "event": "legal_regulatory",
+     "reason": ".NET Framework security vulnerability; regulators demand immediate action; material cyber risk",
+     "impact": -0.16,
+     "driver": true
+    },
+    {
+     "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-stock-dips-while-214505207.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T21:45:05+00:00",
+     "sentiment": -0.3,
+     "materiality": 1,
+     "event": "other",
+     "reason": "Stock price movement reporting; no news content; purely technical observation",
+     "impact": -0.01,
+     "driver": false
+    },
+    {
+     "title": "8-K: Shareholder vote",
+     "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+     "source": "SEC EDGAR",
+     "source_type": "sec_filing",
+     "date": "2026-12-09T21:00:00+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "filing_routine",
+     "reason": "Routine SEC 8-K shareholder vote filing; standard governance matter",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Correction: Power Apps for Manufacturers: Custom Shop-Floor Apps Built Inside Microsoft 365",
+     "url": "https://finance.yahoo.com/technology/articles/correction-power-apps-manufacturers-custom-203000494.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T20:30:00+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "product",
+     "reason": "Product feature correction; Power Apps update; minor technical documentation",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Microsoft, Alphabet or Amazon: The One Cloud Stock I\u2019d Own Through 2027",
+     "url": "https://www.tikr.com/blog/microsoft-alphabet-or-amazon-the-one-cloud-stock-id-own-through-2027?ref=yahoofinance&tlnk=yf-261209-mq5qchq6&.tsrc=rss",
      "source": "tikr.com",
      "source_type": "news",
-     "date": "2026-12-08T20:54:40+00:00",
-     "sentiment": -0.3,
+     "date": "2026-12-09T19:23:08+00:00",
+     "sentiment": 0.5,
      "materiality": 2,
-     "event": "macro_sector",
-     "reason": "AI competition in attention economy; indirect threat to streaming model; speculative risk",
-     "impact": -0.02,
+     "event": "analyst_rating",
+     "reason": "Analyst pick for 2027; valuations discussed; bullish call backed by $677B cloud revenue",
+     "impact": 0.05,
      "driver": false
     }
    ]
@@ -4950,13 +4077,13 @@
    "ticker": "GOOGL",
    "name": "Alphabet",
    "sector": "Communication",
-   "score": 50.2,
+   "score": 50.5,
    "prev_score": 51.8,
-   "n_articles": 9,
+   "n_articles": 6,
    "n_scanned": 614,
-   "buzz": 0.9,
-   "price": 289.43,
-   "change_5d": 10.23,
+   "buzz": 0.6,
+   "price": 289.92,
+   "change_5d": 10.42,
    "prices": [
     [
      "2026-09-29",
@@ -5196,17 +4323,13 @@
     ],
     [
      "2026-12-22",
-     289.43
+     289.92
     ]
    ],
    "events": {
     "product": {
      "count": 6,
      "impact": 0.02
-    },
-    "other": {
-     "count": 3,
-     "impact": -0.01
     }
    },
    "articles": [
@@ -5221,7 +4344,7 @@
      "event": "product",
      "reason": "Google quantum research on Bitcoin security; contextual for quantum strategy",
      "impact": -0.02,
-     "driver": false
+     "driver": true
     },
     {
      "title": "Musk Jealous? He Calls YouTube \u201cthe Best Dataset\u201d for AI Training. That\u2019s Alphabet\u2019s Edge as Grok Imagine Gains Traction",
@@ -5287,45 +4410,6 @@
      "reason": "Google quantum research mentioned; impact on crypto tangential",
      "impact": 0.0,
      "driver": false
-    },
-    {
-     "title": "Optical Character Recognition (OCR) Market Forecast to Grow from $16.8 Billion (2025) to $56.8 Billion by 2032, Profiling ABBYY, Adobe, Google, IBM, Microsoft & Other Key Players",
-     "url": "https://finance.yahoo.com/technology/ai/articles/optical-character-recognition-ocr-market-210100468.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:01:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Market forecast includes Google as OCR player; positions Alphabet in growing sector.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Machine Translation Market Forecast to Grow from $1.1 Billion (2025) to $2.5 Billion by 2032, Profiling Google, Microsoft, AWS, DeepL & Other Key Players",
-     "url": "https://finance.yahoo.com/technology/ai/articles/machine-translation-market-forecast-grow-210000642.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:00:00+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "other",
-     "reason": "Machine translation market forecast includes Google; positions in growing AI market.",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Google Is \u201cNot Monetizing Those Searches\u201d Like Web Searches, Warns M.G. Siegler. That\u2019s a Problem for Alphabet",
-     "url": "https://www.tikr.com/blog/google-is-not-monetizing-those-searches-like-web-searches-warns-m-g-siegler-thats-a-problem-for-alphabet?ref=yahoofinance&tlnk=yf-261208-pv29h7c3&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:13:35+00:00",
-     "sentiment": -0.5,
-     "materiality": 3,
-     "event": "other",
-     "reason": "Google Search monetization concerns; analyst warns of revenue growth slowdown.",
-     "impact": -0.06,
-     "driver": true
     }
    ]
   },
@@ -5337,9 +4421,9 @@
    "prev_score": 52.3,
    "n_articles": 4,
    "n_scanned": 296,
-   "buzz": 0.3,
-   "price": 26.26,
-   "change_5d": -1.24,
+   "buzz": 0.2,
+   "price": 26.27,
+   "change_5d": -1.2,
    "prices": [
     [
      "2026-09-29",
@@ -5579,7 +4663,7 @@
     ],
     [
      "2026-12-22",
-     26.26
+     26.27
     ]
    ],
    "events": {
@@ -5589,7 +4673,7 @@
     },
     "analyst_rating": {
      "count": 2,
-     "impact": -0.03
+     "impact": -0.02
     },
     "product": {
      "count": 1,
@@ -5652,16 +4736,334 @@
    ]
   },
   {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "sector": "Technology",
+   "score": 48.7,
+   "prev_score": 55.9,
+   "n_articles": 4,
+   "n_scanned": 529,
+   "buzz": 0.3,
+   "price": 341.54,
+   "change_5d": 4.23,
+   "prices": [
+    [
+     "2026-09-29",
+     329.4
+    ],
+    [
+     "2026-09-30",
+     333.02
+    ],
+    [
+     "2026-10-01",
+     330.32
+    ],
+    [
+     "2026-10-02",
+     333.69
+    ],
+    [
+     "2026-10-05",
+     332.89
+    ],
+    [
+     "2026-10-06",
+     333.63
+    ],
+    [
+     "2026-10-07",
+     336.67
+    ],
+    [
+     "2026-10-08",
+     340.42
+    ],
+    [
+     "2026-10-09",
+     336.64
+    ],
+    [
+     "2026-10-12",
+     340.97
+    ],
+    [
+     "2026-10-13",
+     341.27
+    ],
+    [
+     "2026-10-14",
+     342.96
+    ],
+    [
+     "2026-10-15",
+     342.0
+    ],
+    [
+     "2026-10-16",
+     343.46
+    ],
+    [
+     "2026-10-19",
+     342.94
+    ],
+    [
+     "2026-10-20",
+     339.5
+    ],
+    [
+     "2026-10-21",
+     343.99
+    ],
+    [
+     "2026-10-22",
+     348.22
+    ],
+    [
+     "2026-10-23",
+     347.73
+    ],
+    [
+     "2026-10-26",
+     343.91
+    ],
+    [
+     "2026-10-27",
+     347.1
+    ],
+    [
+     "2026-10-28",
+     343.83
+    ],
+    [
+     "2026-10-29",
+     348.91
+    ],
+    [
+     "2026-10-30",
+     344.63
+    ],
+    [
+     "2026-11-02",
+     338.32
+    ],
+    [
+     "2026-11-03",
+     331.9
+    ],
+    [
+     "2026-11-04",
+     349.51
+    ],
+    [
+     "2026-11-05",
+     344.17
+    ],
+    [
+     "2026-11-06",
+     342.37
+    ],
+    [
+     "2026-11-09",
+     350.69
+    ],
+    [
+     "2026-11-10",
+     348.51
+    ],
+    [
+     "2026-11-11",
+     355.63
+    ],
+    [
+     "2026-11-12",
+     354.88
+    ],
+    [
+     "2026-11-13",
+     356.27
+    ],
+    [
+     "2026-11-16",
+     352.78
+    ],
+    [
+     "2026-11-17",
+     351.91
+    ],
+    [
+     "2026-11-18",
+     352.45
+    ],
+    [
+     "2026-11-19",
+     349.21
+    ],
+    [
+     "2026-11-20",
+     342.56
+    ],
+    [
+     "2026-11-23",
+     349.08
+    ],
+    [
+     "2026-11-24",
+     354.07
+    ],
+    [
+     "2026-11-25",
+     355.58
+    ],
+    [
+     "2026-11-27",
+     358.54
+    ],
+    [
+     "2026-11-30",
+     354.0
+    ],
+    [
+     "2026-12-01",
+     351.19
+    ],
+    [
+     "2026-12-02",
+     350.95
+    ],
+    [
+     "2026-12-03",
+     346.85
+    ],
+    [
+     "2026-12-04",
+     345.87
+    ],
+    [
+     "2026-12-07",
+     349.46
+    ],
+    [
+     "2026-12-08",
+     354.05
+    ],
+    [
+     "2026-12-09",
+     352.27
+    ],
+    [
+     "2026-12-10",
+     341.43
+    ],
+    [
+     "2026-12-11",
+     338.65
+    ],
+    [
+     "2026-12-14",
+     332.67
+    ],
+    [
+     "2026-12-15",
+     327.68
+    ],
+    [
+     "2026-12-16",
+     326.57
+    ],
+    [
+     "2026-12-17",
+     328.73
+    ],
+    [
+     "2026-12-18",
+     337.76
+    ],
+    [
+     "2026-12-21",
+     342.01
+    ],
+    [
+     "2026-12-22",
+     341.54
+    ]
+   ],
+   "events": {
+    "legal_regulatory": {
+     "count": 3,
+     "impact": -0.04
+    },
+    "analyst_rating": {
+     "count": 1,
+     "impact": 0.0
+    }
+   },
+   "articles": [
+    {
+     "title": "A $2 Billion Reason Why Apple Stock In Focus Today",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/2-billion-reason-why-apple-204155747.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T20:41:55+00:00",
+     "sentiment": 0.3,
+     "materiality": 2,
+     "event": "legal_regulatory",
+     "reason": "EU appeal hearing; AAPL argues no credible harm found.",
+     "impact": 0.03,
+     "driver": true
+    },
+    {
+     "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+     "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+     "source": "fool.com",
+     "source_type": "opinion",
+     "date": "2026-12-09T19:05:01+00:00",
+     "sentiment": 0.0,
+     "materiality": 1,
+     "event": "analyst_rating",
+     "reason": "Opinion piece on valuation; no new material facts.",
+     "impact": 0.0,
+     "driver": false
+    },
+    {
+     "title": "Apple Stocks Edge Lower as EU Court Hears Its $2 Billion Fine Appeal",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-edge-lower-eu-181736215.html?.tsrc=rss",
+     "source": "finance.yahoo.com",
+     "source_type": "news",
+     "date": "2026-12-09T18:17:36+00:00",
+     "sentiment": -0.6,
+     "materiality": 2,
+     "event": "legal_regulatory",
+     "reason": "EU fine appeal hearing; material but familiar issue, modest risk.",
+     "impact": -0.06,
+     "driver": true
+    },
+    {
+     "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+     "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
+     "source": "usatoday.com",
+     "source_type": "news",
+     "date": "2026-12-09T17:01:04+00:00",
+     "sentiment": -0.3,
+     "materiality": 1,
+     "event": "legal_regulatory",
+     "reason": "Class action settlement deadline; already reserved, low impact.",
+     "impact": -0.01,
+     "driver": true
+    }
+   ]
+  },
+  {
    "ticker": "UNH",
    "name": "UnitedHealth",
    "sector": "Healthcare",
-   "score": 47.0,
-   "prev_score": 48.4,
+   "score": 47.1,
+   "prev_score": 45.4,
    "n_articles": 3,
    "n_scanned": 228,
    "buzz": 0.2,
-   "price": 345.36,
-   "change_5d": 2.25,
+   "price": 344.11,
+   "change_5d": 1.88,
    "prices": [
     [
      "2026-09-29",
@@ -5901,7 +5303,7 @@
     ],
     [
      "2026-12-22",
-     345.36
+     344.11
     ]
    ],
    "events": {
@@ -5960,13 +5362,13 @@
    "ticker": "INTC",
    "name": "Intel",
    "sector": "Semiconductors",
-   "score": 43.7,
-   "prev_score": 36.4,
-   "n_articles": 13,
+   "score": 46.3,
+   "prev_score": 36.7,
+   "n_articles": 10,
    "n_scanned": 472,
-   "buzz": 1.2,
-   "price": 56.83,
-   "change_5d": 10.73,
+   "buzz": 0.8,
+   "price": 56.87,
+   "change_5d": 10.81,
    "prices": [
     [
      "2026-09-29",
@@ -6206,7 +5608,7 @@
     ],
     [
      "2026-12-22",
-     56.83
+     56.87
     ]
    ],
    "events": {
@@ -6215,12 +5617,12 @@
      "impact": -0.02
     },
     "guidance": {
-     "count": 4,
-     "impact": -0.13
+     "count": 3,
+     "impact": -0.03
     },
     "macro_sector": {
      "count": 2,
-     "impact": -0.09
+     "impact": -0.08
     },
     "filing_routine": {
      "count": 1,
@@ -6229,14 +5631,6 @@
     "analyst_rating": {
      "count": 2,
      "impact": -0.0
-    },
-    "product": {
-     "count": 1,
-     "impact": 0.02
-    },
-    "legal_regulatory": {
-     "count": 1,
-     "impact": -0.05
     }
    },
    "articles": [
@@ -6277,7 +5671,7 @@
      "event": "macro_sector",
      "reason": "Fed rate hike pressures AI sector debt-funded capex cycle",
      "impact": -0.05,
-     "driver": false
+     "driver": true
     },
     {
      "title": "BC-Most Active Stocks",
@@ -6354,7 +5748,7 @@
      "materiality": 2,
      "event": "macro_sector",
      "reason": "Big Tech AI spending spike vs historical telecom warning; valuation concern",
-     "impact": -0.04,
+     "impact": -0.03,
      "driver": false
     },
     {
@@ -6369,45 +5763,6 @@
      "reason": "Intel losing AI server CPU share to Nvidia; bets on AI agents for growth",
      "impact": -0.06,
      "driver": true
-    },
-    {
-     "title": "Intel Sees PC Weakness Into 2027 as Server Demand Outruns Supply",
-     "url": "https://www.marketbeat.com/instant-alerts/event-intel-sees-pc-weakness-into-2027-as-server-demand-outruns-supply-2026-12-08/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-     "source": "marketbeat.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:12:16+00:00",
-     "sentiment": -0.6,
-     "materiality": 4,
-     "event": "guidance",
-     "reason": "Intel expects PC weakness into 2027; material forward-looking disclosure",
-     "impact": -0.1,
-     "driver": true
-    },
-    {
-     "title": "What Is Intel (INTC) Bringing To Sovereign AI For Regulated Cloud Use?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/intel-intc-bringing-sovereign-ai-211133195.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:11:33+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Intel sovereign AI collaboration announcement for regulated deployments",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "\u2018It\u2019s like Tom Brady calling Raiders games\u2019: The conflict in government stock ownership",
-     "url": "https://www.cnn.com/2026/12/08/business/video/tom-brady-raiders-bid-vod-hrzn?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
-     "source": "cnn.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:55:51+00:00",
-     "sentiment": -0.4,
-     "materiality": 3,
-     "event": "legal_regulatory",
-     "reason": "Government ownership stake raises regulatory conflict concerns for Intel",
-     "impact": -0.05,
-     "driver": false
     }
    ]
   },
@@ -6415,13 +5770,13 @@
    "ticker": "NVDA",
    "name": "NVIDIA",
    "sector": "Semiconductors",
-   "score": 40.5,
-   "prev_score": 22.7,
-   "n_articles": 15,
+   "score": 43.3,
+   "prev_score": 23.0,
+   "n_articles": 7,
    "n_scanned": 1112,
-   "buzz": 1.5,
-   "price": 135.49,
-   "change_5d": 13.65,
+   "buzz": 0.8,
+   "price": 134.93,
+   "change_5d": 13.18,
    "prices": [
     [
      "2026-09-29",
@@ -6661,37 +6016,29 @@
     ],
     [
      "2026-12-22",
-     135.49
+     134.93
     ]
    ],
    "events": {
     "other": {
-     "count": 2,
+     "count": 1,
      "impact": 0.0
     },
     "filing_routine": {
-     "count": 4,
+     "count": 2,
      "impact": -0.14
     },
     "macro_sector": {
-     "count": 3,
-     "impact": -0.02
+     "count": 2,
+     "impact": -0.05
     },
     "legal_regulatory": {
-     "count": 3,
-     "impact": -0.3
+     "count": 1,
+     "impact": -0.07
     },
     "management": {
      "count": 1,
      "impact": 0.0
-    },
-    "analyst_rating": {
-     "count": 1,
-     "impact": 0.01
-    },
-    "deal_mna": {
-     "count": 1,
-     "impact": 0.02
     }
    },
    "articles": [
@@ -6744,8 +6091,8 @@
      "materiality": 3,
      "event": "legal_regulatory",
      "reason": "Background on Chinese executive charged with smuggling NVDA chips; reinforces legal risk",
-     "impact": -0.08,
-     "driver": false
+     "impact": -0.07,
+     "driver": true
     },
     {
      "title": "U.S. stock futures turn sharply lower as Nscale delay sparks AI funding fears",
@@ -6758,7 +6105,7 @@
      "event": "macro_sector",
      "reason": "neocloud Nscale delay impacts AI funding sentiment; indirect risk to NVDA demand",
      "impact": -0.04,
-     "driver": false
+     "driver": true
     },
     {
      "title": "Nvidia just issued a slew of new warnings about problems with its business",
@@ -6785,110 +6132,6 @@
      "reason": "Executive or board change at NVDA; impact depends on identity and role",
      "impact": 0.0,
      "driver": false
-    },
-    {
-     "title": "Dow Jones Futures: Stocks Bounce But Watch These Levels With Fed Rate Hike, Nvidia 10-Q Ahead",
-     "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures%3A-stocks.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T23:38:56+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "filing_routine",
-     "reason": "NVDA 10-Q filing expected; market awaits disclosure; Fed rate decision context",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "1 Metric That Makes Nvidia a Screaming Buy for 2027",
-     "url": "https://www.fool.com/investing/2026/12/08/1-metric-that-makes-nvidia-a-screaming-buy-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T23:20:02+00:00",
-     "sentiment": 0.6,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece; NVDA presented as cheap valuation opportunity for 2027",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
-     "url": "https://finance.yahoo.com/m/d4e50bad-a9a1-3017-ba57-0ce446ef5b59/china-chip-smuggling.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:17:35+00:00",
-     "sentiment": -0.7,
-     "materiality": 4,
-     "event": "legal_regulatory",
-     "reason": "Export control violation indictment directly impacts NVDA chip sales to China",
-     "impact": -0.11,
-     "driver": true
-    },
-    {
-     "title": "Update: US Equity Indexes Rise as Tech Shares Jump Ahead of Nvidia's Quarterly Filing Deadline",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-tech-220543141.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:05:43+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "filing_routine",
-     "reason": "Market roundup mentioning NVDA quarterly filing deadline; neutral market update",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today\u2019s Market",
-     "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-micron%2C-spacex%2C.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:31:00+00:00",
-     "sentiment": -0.7,
-     "materiality": 4,
-     "event": "legal_regulatory",
-     "reason": "US charges Chinese executive for smuggling NVDA chips; material export compliance risk",
-     "impact": -0.11,
-     "driver": true
-    },
-    {
-     "title": "Inside the $10B funding round for Jeff Bezos\u2019 Blue Origin \u2013 and the big names backing it",
-     "url": "https://www.foxbusiness.com/markets/inside-10b-funding-round-jeff-bezos-blue-origin-and-big-names-backing?.tsrc=rss",
-     "source": "foxbusiness.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:08:03+00:00",
-     "sentiment": 0.2,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "NVDA minor investor in Blue Origin $10B funding round; secondary participant",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "A Historically Bad Month For Nvidia. It Was The Most Bought Stock.",
-     "url": "https://finance.yahoo.com/m/2e0bb157-3334-3194-9163-8a306820527a/a-historically-bad-month-for.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:54:24+00:00",
-     "sentiment": 0.3,
-     "materiality": 2,
-     "event": "macro_sector",
-     "reason": "Retail investor buying during NVDA selloff; positive sentiment but macro-driven noise",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "\u201cThe Number One Headwind for Anthropic and OpenAI Is Open Source,\u201d Says Jason Calacanis. Its Champion Runs Nvidia",
-     "url": "https://www.tikr.com/blog/the-number-one-headwind-for-anthropic-and-openai-is-open-source-says-jason-calacanis-its-champion-runs-nvidia?ref=yahoofinance&tlnk=yf-261208-9v7fx2rw&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:17:40+00:00",
-     "sentiment": 0.1,
-     "materiality": 1,
-     "event": "other",
-     "reason": "Jensen Huang mentioned as open-source AI defender; neutral narrative, immaterial",
-     "impact": 0.0,
-     "driver": false
     }
    ]
   },
@@ -6896,13 +6139,13 @@
    "ticker": "META",
    "name": "Meta Platforms",
    "sector": "Communication",
-   "score": 39.7,
-   "prev_score": 46.2,
-   "n_articles": 14,
+   "score": 38.2,
+   "prev_score": 46.3,
+   "n_articles": 10,
    "n_scanned": 519,
-   "buzz": 1.6,
-   "price": 733.5,
-   "change_5d": 11.52,
+   "buzz": 1.4,
+   "price": 732.04,
+   "change_5d": 11.3,
    "prices": [
     [
      "2026-09-29",
@@ -7142,13 +6385,13 @@
     ],
     [
      "2026-12-22",
-     733.5
+     732.04
     ]
    ],
    "events": {
     "legal_regulatory": {
      "count": 5,
-     "impact": -0.71
+     "impact": -0.68
     },
     "other": {
      "count": 2,
@@ -7159,16 +6402,12 @@
      "impact": 0.04
     },
     "product": {
-     "count": 2,
-     "impact": 0.13
+     "count": 1,
+     "impact": 0.09
     },
     "analyst_rating": {
-     "count": 3,
-     "impact": 0.08
-    },
-    "filing_routine": {
      "count": 1,
-     "impact": 0.0
+     "impact": 0.05
     }
    },
    "articles": [
@@ -7182,7 +6421,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK antitrust probe on WhatsApp AI restrictions; serious regulatory threat to Muse strategy",
-     "impact": -0.15,
+     "impact": -0.14,
      "driver": true
     },
     {
@@ -7195,7 +6434,7 @@
      "materiality": 1,
      "event": "other",
      "reason": "Stock price movement reporting; no material news catalyst disclosed",
-     "impact": -0.02,
+     "impact": -0.01,
      "driver": false
     },
     {
@@ -7234,7 +6473,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "EU court restricts user data usage; threatens Meta's core advertising model materially",
-     "impact": -0.16,
+     "impact": -0.15,
      "driver": true
     },
     {
@@ -7247,7 +6486,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK CMA formal antitrust investigation on WhatsApp AI restrictions; regulatory threat",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": true
     },
     {
@@ -7260,7 +6499,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "European court ruling threatens advertising model; major cash cow under scrutiny",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -7286,7 +6525,7 @@
      "materiality": 4,
      "event": "legal_regulatory",
      "reason": "UK antitrust probe into WhatsApp AI restrictions; formal investigation initiated",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": false
     },
     {
@@ -7299,59 +6538,7 @@
      "materiality": 2,
      "event": "analyst_rating",
      "reason": "Stifel initiation Buy with $765 target; positive analyst view but EPS estimate cut",
-     "impact": 0.06,
-     "driver": false
-    },
-    {
-     "title": "How Meta's Muse Ember 1.1 compares to Anthropic's Haiku & OpenAI's GPT-6",
-     "url": "https://finance.yahoo.com/video/how-metas-muse-ember-11-compares-to-anthropics-haiku--openais-gpt-6-215051870.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:50:51+00:00",
-     "sentiment": 0.5,
-     "materiality": 2,
-     "event": "product",
-     "reason": "Meta Muse Ember 1.1 AI agent release; competitive positioning update.",
-     "impact": 0.04,
-     "driver": false
-    },
-    {
-     "title": "8-K: Executive / board change",
-     "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
-     "source": "SEC EDGAR",
-     "source_type": "sec_filing",
-     "date": "2026-12-08T21:00:00+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "filing_routine",
-     "reason": "Meta 8-K executive/board change filing; routine governance disclosure.",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Stifel\u2019s $550 Target Says AppLovin\u2019s Selloff Went Too Far. A Short Seller Disagrees",
-     "url": "https://www.tikr.com/blog/stifels-550-target-says-applovins-selloff-went-too-far-a-short-seller-disagrees?ref=yahoofinance&tlnk=yf-261208-942jvjp9&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:33:37+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Stifel names AppLovin and META as top picks; indirect positive mention.",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "AppLovin Soars 10% on Stifel Top-Pick Call as CEO Touts Model Update: \u201cA New Period of Prosperity\u201d",
-     "url": "https://www.tikr.com/blog/applovin-soars-10-on-stifel-top-pick-call-as-ceo-touts-model-update-a-new-period-of-prosperity?ref=yahoofinance&tlnk=yf-261208-c7fpwp95&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:08:26+00:00",
-     "sentiment": 0.3,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Analyst names META top pick alongside AppLovin; indirect positive sentiment.",
-     "impact": 0.01,
+     "impact": 0.05,
      "driver": false
     }
    ]
@@ -7360,13 +6547,13 @@
    "ticker": "TSLA",
    "name": "Tesla",
    "sector": "Consumer",
-   "score": 34.1,
-   "prev_score": 21.0,
-   "n_articles": 19,
+   "score": 36.9,
+   "prev_score": 21.3,
+   "n_articles": 11,
    "n_scanned": 506,
-   "buzz": 2.1,
-   "price": 392.58,
-   "change_5d": 7.21,
+   "buzz": 1.2,
+   "price": 392.16,
+   "change_5d": 7.09,
    "prices": [
     [
      "2026-09-29",
@@ -7606,21 +6793,21 @@
     ],
     [
      "2026-12-22",
-     392.58
+     392.16
     ]
    ],
    "events": {
     "deal_mna": {
-     "count": 10,
-     "impact": -0.75
+     "count": 4,
+     "impact": -0.54
     },
     "other": {
-     "count": 4,
-     "impact": -0.1
+     "count": 3,
+     "impact": 0.0
     },
     "product": {
-     "count": 2,
-     "impact": 0.07
+     "count": 1,
+     "impact": 0.04
     },
     "macro_sector": {
      "count": 1,
@@ -7628,7 +6815,7 @@
     },
     "filing_routine": {
      "count": 2,
-     "impact": 0.03
+     "impact": 0.02
     }
    },
    "articles": [
@@ -7642,7 +6829,7 @@
      "materiality": 5,
      "event": "deal_mna",
      "reason": "TSLA stock fell 4%; analyst signals major valuation gap for merger restart",
-     "impact": -0.21,
+     "impact": -0.2,
      "driver": true
     },
     {
@@ -7746,7 +6933,7 @@
      "materiality": 1,
      "event": "filing_routine",
      "reason": "ARK bought TSLA shares; routine fund positioning, minor significance",
-     "impact": 0.02,
+     "impact": 0.01,
      "driver": false
     },
     {
@@ -7774,110 +6961,6 @@
      "reason": "Opinion on Musk statements about future products; speculative commentary",
      "impact": 0.0,
      "driver": false
-    },
-    {
-     "title": "Tesla\u2019s China Business Was \u201cat the Epicenter\u201d of the SpaceX Deal\u2019s Collapse, per William Blair. Gary Black Disagrees",
-     "url": "https://www.tikr.com/blog/teslas-china-business-was-at-the-epicenter-of-the-spacex-deals-collapse-per-william-blair-gary-black-disagrees?ref=yahoofinance&tlnk=yf-261208-vmffc5g5&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:35:28+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Analysis of merger collapse reasons; China business cited as factor",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Tesla-SpaceX Merger Fallout An Arithmetic Problem, Sequoia\u2019s Maguire Says",
-     "url": "https://stocktwits.com/news-articles/markets/equity/tesla-space-x-merger-fallout-an-arithmetic-problem-sequoia-s-maguire-says/cN5KcpeR9Hy?.tsrc=rss",
-     "source": "stocktwits.com",
-     "source_type": "news",
-     "date": "2026-12-08T22:11:01+00:00",
-     "sentiment": 0.0,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Expert analysis on merger collapse mechanics; share conversion impasse",
-     "impact": 0.0,
-     "driver": false
-    },
-    {
-     "title": "Tesla Is Selling a $29,990 Robotaxi With a $299 Monthly Fee. Here's the Math That Matters for Shareholders.",
-     "url": "https://www.fool.com/investing/2026/12/08/tesla-is-selling-a-29990-robotaxi-with-a-299-monthly-fee-heres-the-math-that-matters-for-shareholders/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T21:50:01+00:00",
-     "sentiment": 0.5,
-     "materiality": 3,
-     "event": "product",
-     "reason": "Tesla robotaxi pricing and revenue model; potential shareholder value creation",
-     "impact": 0.03,
-     "driver": false
-    },
-    {
-     "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead",
-     "url": "https://finance.yahoo.com/m/4019a448-3752-308e-b976-c98802e94664/why-tesla-stock-could-drop-to.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:10:00+00:00",
-     "sentiment": -0.8,
-     "materiality": 3,
-     "event": "other",
-     "reason": "Analyst downside target $300 post-merger collapse; sell recommendation",
-     "impact": -0.1,
-     "driver": false
-    },
-    {
-     "title": "Tesla-SpaceX Merger Talks Collapse \u2013 Dan Ives Still Expects a Deal at Some Point",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-talks-collapse-210820615.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T21:08:20+00:00",
-     "sentiment": 0.2,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Analyst expects future merger; temporary delay narrative; pricing hurdle cited",
-     "impact": 0.02,
-     "driver": false
-    },
-    {
-     "title": "Jim Chanos Sizes SpaceX\u2019s Funding Needs: \u201cThat\u2019s $1T.\u201d Its 2027 Capex Alone Could Reach $240 Billion",
-     "url": "https://www.tikr.com/blog/jim-chanos-sizes-spacexs-funding-needs-thats-1t-its-2027-capex-alone-could-reach-240-billion?ref=yahoofinance&tlnk=yf-261208-gh2vrhm2&.tsrc=rss",
-     "source": "tikr.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:54:27+00:00",
-     "sentiment": -0.7,
-     "materiality": 4,
-     "event": "deal_mna",
-     "reason": "SpaceX-Tesla merger talks ended; massive funding gap threatens Tesla shareholder value",
-     "impact": -0.11,
-     "driver": false
-    },
-    {
-     "title": "The Tesla-SpaceX Merger Is Delayed, Not Dead. What It Means for Both Stocks.",
-     "url": "https://finance.yahoo.com/m/650d98de-fcd2-3f6e-8f1d-83dccd226d0c/the-tesla-spacex-merger-is.html?.tsrc=rss",
-     "source": "finance.yahoo.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:53:00+00:00",
-     "sentiment": 0.1,
-     "materiality": 2,
-     "event": "deal_mna",
-     "reason": "Merger delayed not dead framing; potential future deal; investor psychology",
-     "impact": 0.01,
-     "driver": false
-    },
-    {
-     "title": "Elon Musk's $3.4 trillion ambition hits a major roadblock",
-     "url": "https://www.thestreet.com/investing/elon-musks-3-4-trillion-ambition-hits-a-major-roadblock?.tsrc=rss",
-     "source": "thestreet.com",
-     "source_type": "news",
-     "date": "2026-12-08T20:37:00+00:00",
-     "sentiment": -0.6,
-     "materiality": 4,
-     "event": "deal_mna",
-     "reason": "Musk's $3.4T ambition blocked; Tesla investors facing difficult outlook",
-     "impact": -0.1,
-     "driver": false
     }
    ]
   },
@@ -7885,13 +6968,13 @@
    "ticker": "BA",
    "name": "Boeing",
    "sector": "Industrials",
-   "score": 32.2,
-   "prev_score": 25.8,
-   "n_articles": 10,
+   "score": 32.6,
+   "prev_score": 26.1,
+   "n_articles": 9,
    "n_scanned": 280,
    "buzz": 1.2,
-   "price": 161.28,
-   "change_5d": 7.4,
+   "price": 161.02,
+   "change_5d": 7.23,
    "prices": [
     [
      "2026-09-29",
@@ -8131,13 +7214,13 @@
     ],
     [
      "2026-12-22",
-     161.28
+     161.02
     ]
    ],
    "events": {
     "management": {
      "count": 6,
-     "impact": -0.76
+     "impact": -0.73
     },
     "product": {
      "count": 1,
@@ -8148,7 +7231,7 @@
      "impact": 0.01
     },
     "analyst_rating": {
-     "count": 2,
+     "count": 1,
      "impact": 0.0
     }
    },
@@ -8163,7 +7246,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Layoffs signal production struggles; impacts near-term margins and execution",
-     "impact": -0.11,
+     "impact": -0.1,
      "driver": false
     },
     {
@@ -8189,7 +7272,7 @@
      "materiality": 3,
      "event": "management",
      "reason": "Cost-cutting risks creating operational problems; creates near-term uncertainty",
-     "impact": -0.1,
+     "impact": -0.09,
      "driver": false
     },
     {
@@ -8267,21 +7350,8 @@
      "materiality": 4,
      "event": "management",
      "reason": "2,500 redundancy notices in commercial division; material headcount reduction event",
-     "impact": -0.14,
+     "impact": -0.13,
      "driver": true
-    },
-    {
-     "title": "Boeing vs. GE Aerospace: Which Stock Is a Better Buy for 2027?",
-     "url": "https://www.fool.com/coverage/better-buy/2026/12/08/boeing-vs-ge-aerospace-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-     "source": "fool.com",
-     "source_type": "opinion",
-     "date": "2026-12-08T20:05:01+00:00",
-     "sentiment": 0.0,
-     "materiality": 1,
-     "event": "analyst_rating",
-     "reason": "Opinion piece comparing Boeing to GE Aerospace for investment",
-     "impact": 0.0,
-     "driver": false
     }
    ]
   }
