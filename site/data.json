@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T23:29:55.698574+00:00",
+ "generated_at": "2026-12-28T23:08:20.345673+00:00",
  "method": "Scorer agent: plain math, no AI. Turns analysed articles into a 0-100 News Score.\n\nFor every relevant article in the lookback window:\n    weight = time_decay(age) * source_weight * materiality\n    signal = sum(weight * sentiment) / (sum(weight) + PRIOR_STRENGTH)\n    score  = 50 + 50 * tanh(2 * signal)\n50 = neutral news flow. PRIOR_STRENGTH pulls stocks with only a few articles toward 50,\nso one stray headline can't send a quiet stock to 95.",
  "stocks": [
   {
@@ -7,17 +7,13 @@
    "name": "Apple",
    "sector": "Technology",
    "score": 50.0,
-   "prev_score": 48.7,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 529,
    "buzz": 0.0,
-   "price": 345.67,
-   "change_5d": 5.15,
+   "price": 343.76,
+   "change_5d": 1.78,
    "prices": [
-    [
-     "2026-10-01",
-     330.32
-    ],
     [
      "2026-10-02",
      333.69
@@ -253,6 +249,10 @@
     [
      "2026-12-24",
      345.67
+    ],
+    [
+     "2026-12-28",
+     343.76
     ]
    ],
    "events": {},
@@ -263,17 +263,13 @@
    "name": "Microsoft",
    "sector": "Technology",
    "score": 50.0,
-   "prev_score": 50.9,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 608,
    "buzz": 0.0,
-   "price": 466.63,
-   "change_5d": 6.25,
+   "price": 463.73,
+   "change_5d": 2.56,
    "prices": [
-    [
-     "2026-10-01",
-     512.8
-    ],
     [
      "2026-10-02",
      517.53
@@ -509,6 +505,10 @@
     [
      "2026-12-24",
      466.63
+    ],
+    [
+     "2026-12-28",
+     463.73
     ]
    ],
    "events": {},
@@ -519,17 +519,13 @@
    "name": "NVIDIA",
    "sector": "Semiconductors",
    "score": 50.0,
-   "prev_score": 43.4,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 1112,
    "buzz": 0.0,
-   "price": 141.83,
-   "change_5d": 2.95,
+   "price": 141.85,
+   "change_5d": 0.45,
    "prices": [
-    [
-     "2026-10-01",
-     230.86
-    ],
     [
      "2026-10-02",
      233.95
@@ -765,6 +761,10 @@
     [
      "2026-12-24",
      141.83
+    ],
+    [
+     "2026-12-28",
+     141.85
     ]
    ],
    "events": {},
@@ -775,17 +775,13 @@
    "name": "AMD",
    "sector": "Semiconductors",
    "score": 50.0,
-   "prev_score": 60.0,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 583,
    "buzz": 0.0,
-   "price": 481.1,
-   "change_5d": -5.14,
+   "price": 484.13,
+   "change_5d": -5.6,
    "prices": [
-    [
-     "2026-10-01",
-     615.73
-    ],
     [
      "2026-10-02",
      633.91
@@ -1021,6 +1017,10 @@
     [
      "2026-12-24",
      481.1
+    ],
+    [
+     "2026-12-28",
+     484.13
     ]
    ],
    "events": {},
@@ -1031,17 +1031,13 @@
    "name": "Intel",
    "sector": "Semiconductors",
    "score": 50.0,
-   "prev_score": 46.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 472,
    "buzz": 0.0,
-   "price": 57.07,
-   "change_5d": -2.59,
+   "price": 58.44,
+   "change_5d": -0.61,
    "prices": [
-    [
-     "2026-10-01",
-     120.0
-    ],
     [
      "2026-10-02",
      119.33
@@ -1277,6 +1273,10 @@
     [
      "2026-12-24",
      57.07
+    ],
+    [
+     "2026-12-28",
+     58.44
     ]
    ],
    "events": {},
@@ -1287,17 +1287,13 @@
    "name": "Amazon",
    "sector": "Consumer",
    "score": 50.0,
-   "prev_score": 52.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 605,
    "buzz": 0.0,
-   "price": 274.21,
-   "change_5d": 5.7,
+   "price": 274.04,
+   "change_5d": 3.65,
    "prices": [
-    [
-     "2026-10-01",
-     248.23
-    ],
     [
      "2026-10-02",
      251.52
@@ -1533,6 +1529,10 @@
     [
      "2026-12-24",
      274.21
+    ],
+    [
+     "2026-12-28",
+     274.04
     ]
    ],
    "events": {},
@@ -1543,17 +1543,13 @@
    "name": "Alphabet",
    "sector": "Communication",
    "score": 50.0,
-   "prev_score": 50.5,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 614,
    "buzz": 0.0,
-   "price": 292.91,
-   "change_5d": 4.64,
+   "price": 290.16,
+   "change_5d": 2.72,
    "prices": [
-    [
-     "2026-10-01",
-     338.24
-    ],
     [
      "2026-10-02",
      343.5
@@ -1789,6 +1785,10 @@
     [
      "2026-12-24",
      292.91
+    ],
+    [
+     "2026-12-28",
+     290.16
     ]
    ],
    "events": {},
@@ -1799,17 +1799,13 @@
    "name": "Meta Platforms",
    "sector": "Communication",
    "score": 50.0,
-   "prev_score": 38.1,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 519,
    "buzz": 0.0,
-   "price": 736.89,
-   "change_5d": 4.7,
+   "price": 729.11,
+   "change_5d": 2.34,
    "prices": [
-    [
-     "2026-10-01",
-     725.93
-    ],
     [
      "2026-10-02",
      728.08
@@ -2045,6 +2041,10 @@
     [
      "2026-12-24",
      736.89
+    ],
+    [
+     "2026-12-28",
+     729.11
     ]
    ],
    "events": {},
@@ -2055,17 +2055,13 @@
    "name": "Netflix",
    "sector": "Communication",
    "score": 50.0,
-   "prev_score": 51.6,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 243,
    "buzz": 0.0,
-   "price": 65.59,
-   "change_5d": 8.45,
+   "price": 64.6,
+   "change_5d": 4.99,
    "prices": [
-    [
-     "2026-10-01",
-     67.85
-    ],
     [
      "2026-10-02",
      67.06
@@ -2301,6 +2297,10 @@
     [
      "2026-12-24",
      65.59
+    ],
+    [
+     "2026-12-28",
+     64.6
     ]
    ],
    "events": {},
@@ -2311,17 +2311,13 @@
    "name": "Disney",
    "sector": "Communication",
    "score": 50.0,
-   "prev_score": 52.1,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 216,
    "buzz": 0.0,
-   "price": 136.27,
-   "change_5d": 7.83,
+   "price": 135.3,
+   "change_5d": 4.79,
    "prices": [
-    [
-     "2026-10-01",
-     101.33
-    ],
     [
      "2026-10-02",
      102.19
@@ -2557,6 +2553,10 @@
     [
      "2026-12-24",
      136.27
+    ],
+    [
+     "2026-12-28",
+     135.3
     ]
    ],
    "events": {},
@@ -2567,17 +2567,13 @@
    "name": "Tesla",
    "sector": "Consumer",
    "score": 50.0,
-   "prev_score": 36.8,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 506,
    "buzz": 0.0,
-   "price": 393.52,
-   "change_5d": 4.65,
+   "price": 385.83,
+   "change_5d": -1.91,
    "prices": [
-    [
-     "2026-10-01",
-     354.11
-    ],
     [
      "2026-10-02",
      370.59
@@ -2813,6 +2809,10 @@
     [
      "2026-12-24",
      393.52
+    ],
+    [
+     "2026-12-28",
+     385.83
     ]
    ],
    "events": {},
@@ -2823,17 +2823,13 @@
    "name": "Walmart",
    "sector": "Consumer",
    "score": 50.0,
-   "prev_score": 52.1,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 447,
    "buzz": 0.0,
-   "price": 124.71,
-   "change_5d": 3.82,
+   "price": 124.33,
+   "change_5d": 2.09,
    "prices": [
-    [
-     "2026-10-01",
-     104.26
-    ],
     [
      "2026-10-02",
      104.26
@@ -3069,6 +3065,10 @@
     [
      "2026-12-24",
      124.71
+    ],
+    [
+     "2026-12-28",
+     124.33
     ]
    ],
    "events": {},
@@ -3079,17 +3079,13 @@
    "name": "Coca-Cola",
    "sector": "Consumer",
    "score": 50.0,
-   "prev_score": 52.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 319,
    "buzz": 0.0,
-   "price": 94.07,
-   "change_5d": 1.38,
+   "price": 94.86,
+   "change_5d": 1.58,
    "prices": [
-    [
-     "2026-10-01",
-     86.1
-    ],
     [
      "2026-10-02",
      85.65
@@ -3325,6 +3321,10 @@
     [
      "2026-12-24",
      94.07
+    ],
+    [
+     "2026-12-28",
+     94.86
     ]
    ],
    "events": {},
@@ -3335,17 +3335,13 @@
    "name": "JPMorgan Chase",
    "sector": "Financials",
    "score": 50.0,
-   "prev_score": 52.9,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 415,
    "buzz": 0.0,
-   "price": 311.5,
-   "change_5d": 3.52,
+   "price": 311.42,
+   "change_5d": 2.36,
    "prices": [
-    [
-     "2026-10-01",
-     333.18
-    ],
     [
      "2026-10-02",
      332.38
@@ -3581,6 +3577,10 @@
     [
      "2026-12-24",
      311.5
+    ],
+    [
+     "2026-12-28",
+     311.42
     ]
    ],
    "events": {},
@@ -3591,17 +3591,13 @@
    "name": "Visa",
    "sector": "Financials",
    "score": 50.0,
-   "prev_score": 51.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 334,
    "buzz": 0.0,
-   "price": 447.41,
-   "change_5d": 5.61,
+   "price": 447.08,
+   "change_5d": 4.41,
    "prices": [
-    [
-     "2026-10-01",
-     359.85
-    ],
     [
      "2026-10-02",
      360.66
@@ -3837,6 +3833,10 @@
     [
      "2026-12-24",
      447.41
+    ],
+    [
+     "2026-12-28",
+     447.08
     ]
    ],
    "events": {},
@@ -3847,17 +3847,13 @@
    "name": "UnitedHealth",
    "sector": "Healthcare",
    "score": 50.0,
-   "prev_score": 47.1,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 228,
    "buzz": 0.0,
-   "price": 350.35,
-   "change_5d": 0.34,
+   "price": 355.21,
+   "change_5d": 2.28,
    "prices": [
-    [
-     "2026-10-01",
-     365.2
-    ],
     [
      "2026-10-02",
      371.9
@@ -4093,6 +4089,10 @@
     [
      "2026-12-24",
      350.35
+    ],
+    [
+     "2026-12-28",
+     355.21
     ]
    ],
    "events": {},
@@ -4103,17 +4103,13 @@
    "name": "Eli Lilly",
    "sector": "Healthcare",
    "score": 50.0,
-   "prev_score": 59.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 367,
    "buzz": 0.0,
-   "price": 1349.81,
-   "change_5d": 1.87,
+   "price": 1346.24,
+   "change_5d": 2.38,
    "prices": [
-    [
-     "2026-10-01",
-     1149.85
-    ],
     [
      "2026-10-02",
      1142.85
@@ -4349,6 +4345,10 @@
     [
      "2026-12-24",
      1349.81
+    ],
+    [
+     "2026-12-28",
+     1346.24
     ]
    ],
    "events": {},
@@ -4359,17 +4359,13 @@
    "name": "Pfizer",
    "sector": "Healthcare",
    "score": 50.0,
-   "prev_score": 49.5,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 296,
    "buzz": 0.0,
-   "price": 26.71,
-   "change_5d": 2.69,
+   "price": 26.72,
+   "change_5d": 3.61,
    "prices": [
-    [
-     "2026-10-01",
-     28.12
-    ],
     [
      "2026-10-02",
      27.8
@@ -4605,6 +4601,10 @@
     [
      "2026-12-24",
      26.71
+    ],
+    [
+     "2026-12-28",
+     26.72
     ]
    ],
    "events": {},
@@ -4615,17 +4615,13 @@
    "name": "ExxonMobil",
    "sector": "Energy",
    "score": 50.0,
-   "prev_score": 52.3,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 275,
    "buzz": 0.0,
-   "price": 160.16,
-   "change_5d": 6.68,
+   "price": 161.4,
+   "change_5d": 4.59,
    "prices": [
-    [
-     "2026-10-01",
-     163.82
-    ],
     [
      "2026-10-02",
      164.01
@@ -4861,6 +4857,10 @@
     [
      "2026-12-24",
      160.16
+    ],
+    [
+     "2026-12-28",
+     161.4
     ]
    ],
    "events": {},
@@ -4871,17 +4871,13 @@
    "name": "Boeing",
    "sector": "Industrials",
    "score": 50.0,
-   "prev_score": 32.6,
+   "prev_score": 50.0,
    "n_articles": 0,
    "n_scanned": 280,
    "buzz": 0.0,
-   "price": 162.22,
-   "change_5d": 6.58,
+   "price": 161.74,
+   "change_5d": 3.45,
    "prices": [
-    [
-     "2026-10-01",
-     192.28
-    ],
     [
      "2026-10-02",
      193.56
@@ -5117,6 +5113,10 @@
     [
      "2026-12-24",
      162.22
+    ],
+    [
+     "2026-12-28",
+     161.74
     ]
    ],
    "events": {},
