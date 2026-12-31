@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:00:00.249653+00:00",
+ "generated_at": "2026-12-31T00:56:10.110952+00:00",
  "method": "Scorer agent: plain math, no AI. Turns analysed articles into a 0-100 News Score.\n\nFor every relevant article in the lookback window:\n    weight = time_decay(age) * source_weight * materiality\n    signal = sum(weight * sentiment) / (sum(weight) + PRIOR_STRENGTH)\n    score  = 50 + 50 * tanh(2 * signal)\n50 = neutral news flow. PRIOR_STRENGTH pulls stocks with only a few articles toward 50,\nso one stray headline can't send a quiet stock to 95.",
  "stocks": [
   {
@@ -11,8 +11,8 @@
    "n_articles": 0,
    "n_scanned": 529,
    "buzz": 0.0,
-   "price": 338.75,
-   "change_5d": -0.82,
+   "price": 339.98,
+   "change_5d": -0.46,
    "prices": [
     [
      "2026-10-06",
@@ -252,7 +252,7 @@
     ],
     [
      "2026-12-30",
-     338.75
+     339.98
     ]
    ],
    "events": {},
@@ -267,8 +267,8 @@
    "n_articles": 0,
    "n_scanned": 608,
    "buzz": 0.0,
-   "price": 459.63,
-   "change_5d": 0.16,
+   "price": 462.17,
+   "change_5d": 0.71,
    "prices": [
     [
      "2026-10-06",
@@ -508,7 +508,7 @@
     ],
     [
      "2026-12-30",
-     459.63
+     462.17
     ]
    ],
    "events": {},
@@ -523,8 +523,8 @@
    "n_articles": 0,
    "n_scanned": 1112,
    "buzz": 0.0,
-   "price": 136.11,
-   "change_5d": 0.87,
+   "price": 136.67,
+   "change_5d": 1.29,
    "prices": [
     [
      "2026-10-06",
@@ -764,7 +764,7 @@
     ],
     [
      "2026-12-30",
-     136.11
+     136.67
     ]
    ],
    "events": {},
@@ -779,8 +779,8 @@
    "n_articles": 0,
    "n_scanned": 583,
    "buzz": 0.0,
-   "price": 472.49,
-   "change_5d": -0.66,
+   "price": 473.05,
+   "change_5d": -0.54,
    "prices": [
     [
      "2026-10-06",
@@ -1020,7 +1020,7 @@
     ],
     [
      "2026-12-30",
-     472.49
+     473.05
     ]
    ],
    "events": {},
@@ -1035,8 +1035,8 @@
    "n_articles": 0,
    "n_scanned": 472,
    "buzz": 0.0,
-   "price": 56.54,
-   "change_5d": -0.58,
+   "price": 56.57,
+   "change_5d": -0.53,
    "prices": [
     [
      "2026-10-06",
@@ -1276,7 +1276,7 @@
     ],
     [
      "2026-12-30",
-     56.54
+     56.57
     ]
    ],
    "events": {},
@@ -1291,8 +1291,8 @@
    "n_articles": 0,
    "n_scanned": 605,
    "buzz": 0.0,
-   "price": 270.88,
-   "change_5d": -0.71,
+   "price": 271.84,
+   "change_5d": -0.36,
    "prices": [
     [
      "2026-10-06",
@@ -1532,7 +1532,7 @@
     ],
     [
      "2026-12-30",
-     270.88
+     271.84
     ]
    ],
    "events": {},
@@ -1547,8 +1547,8 @@
    "n_articles": 0,
    "n_scanned": 614,
    "buzz": 0.0,
-   "price": 281.26,
-   "change_5d": -2.99,
+   "price": 282.05,
+   "change_5d": -2.71,
    "prices": [
     [
      "2026-10-06",
@@ -1788,7 +1788,7 @@
     ],
     [
      "2026-12-30",
-     281.26
+     282.05
     ]
    ],
    "events": {},
@@ -1803,8 +1803,8 @@
    "n_articles": 0,
    "n_scanned": 519,
    "buzz": 0.0,
-   "price": 701.96,
-   "change_5d": -4.11,
+   "price": 705.19,
+   "change_5d": -3.67,
    "prices": [
     [
      "2026-10-06",
@@ -2044,7 +2044,7 @@
     ],
     [
      "2026-12-30",
-     701.96
+     705.19
     ]
    ],
    "events": {},
@@ -2059,8 +2059,8 @@
    "n_articles": 0,
    "n_scanned": 243,
    "buzz": 0.0,
-   "price": 62.36,
-   "change_5d": -1.33,
+   "price": 62.28,
+   "change_5d": -1.46,
    "prices": [
     [
      "2026-10-06",
@@ -2300,7 +2300,7 @@
     ],
     [
      "2026-12-30",
-     62.36
+     62.28
     ]
    ],
    "events": {},
@@ -2315,8 +2315,8 @@
    "n_articles": 0,
    "n_scanned": 216,
    "buzz": 0.0,
-   "price": 134.71,
-   "change_5d": 1.94,
+   "price": 134.86,
+   "change_5d": 2.05,
    "prices": [
     [
      "2026-10-06",
@@ -2556,7 +2556,7 @@
     ],
     [
      "2026-12-30",
-     134.71
+     134.86
     ]
    ],
    "events": {},
@@ -2571,8 +2571,8 @@
    "n_articles": 0,
    "n_scanned": 506,
    "buzz": 0.0,
-   "price": 385.08,
-   "change_5d": -1.81,
+   "price": 387.54,
+   "change_5d": -1.18,
    "prices": [
     [
      "2026-10-06",
@@ -2812,7 +2812,7 @@
     ],
     [
      "2026-12-30",
-     385.08
+     387.54
     ]
    ],
    "events": {},
@@ -2827,8 +2827,8 @@
    "n_articles": 0,
    "n_scanned": 447,
    "buzz": 0.0,
-   "price": 123.43,
-   "change_5d": 0.4,
+   "price": 123.3,
+   "change_5d": 0.29,
    "prices": [
     [
      "2026-10-06",
@@ -3068,7 +3068,7 @@
     ],
     [
      "2026-12-30",
-     123.43
+     123.3
     ]
    ],
    "events": {},
@@ -3083,8 +3083,8 @@
    "n_articles": 0,
    "n_scanned": 319,
    "buzz": 0.0,
-   "price": 94.24,
-   "change_5d": 1.02,
+   "price": 94.11,
+   "change_5d": 0.89,
    "prices": [
     [
      "2026-10-06",
@@ -3324,7 +3324,7 @@
     ],
     [
      "2026-12-30",
-     94.24
+     94.11
     ]
    ],
    "events": {},
@@ -3339,8 +3339,8 @@
    "n_articles": 0,
    "n_scanned": 415,
    "buzz": 0.0,
-   "price": 307.94,
-   "change_5d": 0.14,
+   "price": 308.22,
+   "change_5d": 0.23,
    "prices": [
     [
      "2026-10-06",
@@ -3580,7 +3580,7 @@
     ],
     [
      "2026-12-30",
-     307.94
+     308.22
     ]
    ],
    "events": {},
@@ -3595,8 +3595,8 @@
    "n_articles": 0,
    "n_scanned": 334,
    "buzz": 0.0,
-   "price": 443.26,
-   "change_5d": 1.03,
+   "price": 443.11,
+   "change_5d": 1.0,
    "prices": [
     [
      "2026-10-06",
@@ -3836,7 +3836,7 @@
     ],
     [
      "2026-12-30",
-     443.26
+     443.11
     ]
    ],
    "events": {},
@@ -3851,8 +3851,8 @@
    "n_articles": 0,
    "n_scanned": 228,
    "buzz": 0.0,
-   "price": 349.89,
-   "change_5d": 1.68,
+   "price": 349.5,
+   "change_5d": 1.57,
    "prices": [
     [
      "2026-10-06",
@@ -4092,7 +4092,7 @@
     ],
     [
      "2026-12-30",
-     349.89
+     349.5
     ]
    ],
    "events": {},
@@ -4107,8 +4107,8 @@
    "n_articles": 0,
    "n_scanned": 367,
    "buzz": 0.0,
-   "price": 1340.74,
-   "change_5d": 1.44,
+   "price": 1339.25,
+   "change_5d": 1.33,
    "prices": [
     [
      "2026-10-06",
@@ -4348,7 +4348,7 @@
     ],
     [
      "2026-12-30",
-     1340.74
+     1339.25
     ]
    ],
    "events": {},
@@ -4363,8 +4363,8 @@
    "n_articles": 0,
    "n_scanned": 296,
    "buzz": 0.0,
-   "price": 26.58,
-   "change_5d": 1.16,
+   "price": 26.55,
+   "change_5d": 1.07,
    "prices": [
     [
      "2026-10-06",
@@ -4604,7 +4604,7 @@
     ],
     [
      "2026-12-30",
-     26.58
+     26.55
     ]
    ],
    "events": {},
@@ -4619,8 +4619,8 @@
    "n_articles": 0,
    "n_scanned": 275,
    "buzz": 0.0,
-   "price": 161.86,
-   "change_5d": 2.01,
+   "price": 161.81,
+   "change_5d": 1.98,
    "prices": [
     [
      "2026-10-06",
@@ -4860,7 +4860,7 @@
     ],
     [
      "2026-12-30",
-     161.86
+     161.81
     ]
    ],
    "events": {},
@@ -4875,8 +4875,8 @@
    "n_articles": 0,
    "n_scanned": 280,
    "buzz": 0.0,
-   "price": 161.01,
-   "change_5d": -0.01,
+   "price": 160.59,
+   "change_5d": -0.27,
    "prices": [
     [
      "2026-10-06",
@@ -5116,7 +5116,7 @@
     ],
     [
      "2026-12-30",
-     161.01
+     160.59
     ]
    ],
    "events": {},
