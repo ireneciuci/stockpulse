@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:38:15.267883+00:00",
+ "generated_at": "2027-01-02T01:46:58.946833+00:00",
  "method": "Scorer agent: plain math, no AI. Turns analysed articles into a 0-100 News Score.\n\nFor every relevant article in the lookback window:\n    weight = time_decay(age) * source_weight * materiality\n    signal = sum(weight * sentiment) / (sum(weight) + PRIOR_STRENGTH)\n    score  = 50 + 50 * tanh(2 * signal)\n50 = neutral news flow. PRIOR_STRENGTH pulls stocks with only a few articles toward 50,\nso one stray headline can't send a quiet stock to 95.",
  "stocks": [
   {
